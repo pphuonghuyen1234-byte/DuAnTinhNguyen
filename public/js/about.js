@@ -8,7 +8,7 @@ export async function about(main) {
       <li>Đây là bản MVP thử nghiệm, chưa có trường pilot xác nhận.</li>
       <li>Chưa có số liệu về hiệu quả học tập.</li>
       <li>Mỗi môn mới có một bài mẫu cho lớp 1–2. Các lớp 3, 4, 5 chưa có bài.</li>
-      <li>Bài mẫu chưa được giáo viên tiểu học duyệt. Giọng đọc hiện là giọng máy.</li>
+      <li>Bài mẫu chưa được giáo viên tiểu học duyệt. Giọng đọc hiện là giọng máy: bài Tiếng Việt tạo bằng ElevenLabs (elevenlabs.io), các bài khác bằng Supertonic 3.</li>
       <li>Không có AI chấm chữa. Nội dung song ngữ chỉ bật khi có người bản ngữ kiểm duyệt.</li></ul></section>
     <section><h2>Đưa bài học đến lớp bằng hai cách</h2><div class="cols">
       <div><h3>Mạng LAN xanh</h3><p>Một máy của trường làm Local Hub. Các máy cùng mạng nội bộ nhận bài và gửi kết quả về, không cần Internet.</p></div>

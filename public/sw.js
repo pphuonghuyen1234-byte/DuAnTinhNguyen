@@ -1,6 +1,6 @@
 // Service worker: cache toàn bộ app shell + bài mẫu, ưu tiên cache để chạy không cần mạng.
 /* BUILD:START (npm run build tự ghi lại phần này) */
-const REV = 'a5fe6ff3b698';
+const REV = 'd19ee89d8d52';
 const FILES = [
  "./",
  "audio/ky-nang-song.mp3",
