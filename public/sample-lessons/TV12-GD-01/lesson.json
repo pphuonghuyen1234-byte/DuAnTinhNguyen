@@ -4,6 +4,8 @@
   "subject_id": "tieng-viet",
   "subject": "Tiếng Việt",
   "title": "Gia đình em",
+  "order": 1,
+  "cover": "images/me.svg",
   "grade": "1-2",
   "objectives": [
     "Nhận ra và đọc đúng 6 từ chỉ người trong gia đình",

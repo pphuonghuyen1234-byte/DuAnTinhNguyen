@@ -5,7 +5,7 @@ import { readZip, validateBundle, writeZip, cmpVersion, BundleError } from './bu
 import { buildReport } from './report.js';
 import * as lan from './lan.js';
 import { forget } from './audio.js';
-import { state, loadLessons, setSyncing, fetchSample, sampleIds, seedSamples, render } from './app.js';
+import { state, loadLessons, byOrder, setSyncing, fetchSample, sampleIds, seedSamples, render } from './app.js';
 import { allSubjects, subjectOf } from './subjects.js';
 import { playAll } from './student.js';
 
@@ -33,7 +33,7 @@ export async function teacher(main, alive) {
 
 /* ---------- Nạp học liệu ---------- */
 async function paneLoad(el, alive) {
-  const lessons = (await db.all('lessons')).sort((a, b) => allSubjects.indexOf(subjectOf(a.lesson)) - allSubjects.indexOf(subjectOf(b.lesson))), queue = await db.all('queue');
+  const lessons = byOrder(await db.all('lessons')).sort((a, b) => allSubjects.indexOf(subjectOf(a.lesson)) - allSubjects.indexOf(subjectOf(b.lesson))), queue = await db.all('queue');
   const samples = await sampleIds().catch(() => []);
   hub = await lan.findHub();
   if (!alive()) return;

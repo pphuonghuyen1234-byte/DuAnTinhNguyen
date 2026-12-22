@@ -55,7 +55,7 @@ const saveProgress = () => db.setProgress(state.student, state.lesson.bundle_id,
 
 export async function leaveStudent(goHome = true) {
   await save();
-  ses = null; state.student = null; state.lesson = null;
+  ses = null; state.student = null; state.lesson = null; state.subject = null;
   quietPush();
   if (goHome) go('#/'); else paintBar();
 }
@@ -100,30 +100,39 @@ export async function home(main, alive) {
 }
 
 /* ---------- 2. Chọn môn, chọn bài ---------- */
+const star = '<i class="star" aria-label="Đã học">★</i>';
+async function doneToday() {
+  const today = new Date().toDateString();
+  return new Set((await db.all('sessions')).filter((s) => s.student === state.student && s.completed && !s.demo && new Date(s.ts).toDateString() === today).map((s) => s.bundle_id));
+}
+const inSubject = (s) => state.lessons.filter((l) => subjectOf(l.lesson) === s);   // đã xếp theo thứ tự bài
+
 export async function choose(main, alive) {
   await closeLesson();
-  const a = animalOf(state.student), today = new Date().toDateString();
-  const done = new Set((await db.all('sessions')).filter((s) => s.student === state.student && s.completed && !s.demo && new Date(s.ts).toDateString() === today).map((s) => s.bundle_id));
+  state.subject = null;
+  const done = await doneToday();
   if (!alive()) return;
-  const groups = allSubjects.map((s) => ({ s, list: state.lessons.filter((l) => subjectOf(l.lesson) === s) })).filter((g) => g.list.length);
-  const star = '<i class="star" aria-label="Đã học">★</i>';
-  const open = async (l) => { await startSession(l); go('#/hoc'); };
-  const all = () => {
-    main.innerHTML = `<section class="choose"><h1>Em học gì nào?</h1><div class="tiles k${Math.min(groups.length, 5)}">${groups.map(({ s, list }, i) => `<button class="tile" data-i="${i}" data-subject="${s.id}">${s.icon}<b>${esc(s.name)}</b>${list.every((l) => done.has(l.bundle_id)) ? star : ''}</button>`).join('')}</div></section>`;
-    $$('.tile', main).forEach((el) => {
-      const g = groups[el.dataset.i];
-      el.style.background = g.s.bg;
-      el.onclick = () => (g.list.length === 1 ? open(g.list[0]) : lessonsOf(g));
-    });
-  };
-  // Môn có từ hai bài trở lên thì mới hiện thêm một bước chọn bài.
-  const lessonsOf = ({ s, list }) => {
-    if (s.id !== 'khac') audio.playApp(`audio/${s.id}.mp3`);
-    main.innerHTML = `<section class="choose"><h1>${esc(s.name)}</h1><div class="list">${list.map((l, i) => `<button class="tile" data-i="${i}" data-id="${esc(l.bundle_id)}"><b>${esc(l.lesson.title)}</b>${done.has(l.bundle_id) ? star : ''}</button>`).join('')}</div><div class="row center"><button class="btn round dark" id="up" aria-label="Chọn môn khác">${ICON.back}</button></div></section>`;
-    $$('.tile', main).forEach((el) => { el.style.background = s.bg; el.onclick = () => open(list[el.dataset.i]); });
-    $('#up').onclick = () => { audio.stop(); all(); };
-  };
-  all();
+  const groups = allSubjects.map((s) => ({ s, list: inSubject(s) })).filter((g) => g.list.length);
+  main.innerHTML = `<section class="choose"><h1>Em học gì nào?</h1><div class="tiles k${Math.min(groups.length, 5)}">${groups.map(({ s, list }, i) => `<button class="tile" data-i="${i}" data-subject="${s.id}">${s.icon}<b>${esc(s.name)}</b>${list.every((l) => done.has(l.bundle_id)) ? star : ''}</button>`).join('')}</div></section>`;
+  $$('.tile', main).forEach((el) => {
+    const { s } = groups[el.dataset.i];
+    el.style.background = s.bg;
+    el.onclick = () => { state.subject = s.id; go('#/mon'); };
+  });
+}
+
+/** Trang riêng của môn: kéo xuống để chọn bài. */
+export async function subject(main, alive) {
+  await closeLesson();
+  const s = allSubjects.find((x) => x.id === state.subject), list = inSubject(s), done = await doneToday();
+  const pics = await Promise.all(list.map(async (l) => {
+    const u = await audio.fileUrl(l.bundle_id, l.lesson.cover) || await audio.fileUrl(l.bundle_id, l.lesson.vocabulary[0]?.image);
+    return u ? `<img src="${u}" alt="" draggable="false">` : s.icon;
+  }));
+  if (!alive()) return;
+  main.innerHTML = `<section class="choose"><h1>${esc(s.name)}</h1><div class="list">${list.map((l, i) => `<button class="les" data-i="${i}" data-id="${esc(l.bundle_id)}"><span class="pic">${pics[i]}</span><span class="nm"><small>Bài ${i + 1}</small><b>${esc(l.lesson.title)}</b></span>${done.has(l.bundle_id) ? star : ''}</button>`).join('')}</div></section>`;
+  $$('.les', main).forEach((el) => { el.style.background = s.bg; el.onclick = async () => { await startSession(list[el.dataset.i]); go('#/hoc'); }; });
+  if (s.id !== 'khac') audio.playApp(`audio/${s.id}.mp3`).catch(() => {});
 }
 
 /* ---------- 3. Học thẻ ---------- */
@@ -272,7 +281,7 @@ export async function quiz(main, alive) {
       <div class="row center"><button class="btn primary big" id="more">Học tiếp</button><button class="btn ghost big" id="hand">Đưa máy cho bạn</button></div></section>`;
     $('.pic', main).style.background = a.bg;
     $('#hand').onclick = () => leaveStudent();
-    $('#more').onclick = () => go('#/chon-bai');
+    $('#more').onclick = () => go('#/mon');
     quietPush();
   };
   await show();

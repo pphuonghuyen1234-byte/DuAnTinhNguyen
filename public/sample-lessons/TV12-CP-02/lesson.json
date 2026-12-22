@@ -1,0 +1,211 @@
+{
+  "schema_version": "1.0",
+  "bundle_id": "TV12-CP-02",
+  "subject_id": "tieng-viet",
+  "subject": "Tiếng Việt",
+  "title": "Đi chợ phiên",
+  "order": 2,
+  "cover": "images/cam.svg",
+  "grade": "1-2",
+  "objectives": [
+    "Nghe và gọi tên 5 thứ ở chợ",
+    "Nói được câu ngắn: “Mẹ mua quả cam.”"
+  ],
+  "estimated_minutes": 15,
+  "vocabulary": [
+    {
+      "id": "rau",
+      "word": "rổ rau",
+      "meaning": "Rổ rau có ở chợ.",
+      "example": "Mẹ bán rổ rau.",
+      "img": "rau",
+      "image": "images/rau.svg",
+      "audio": "audio/rau.mp3",
+      "audio_slow": "audio/rau_cham.mp3",
+      "audio_example": "audio/rau_cau.mp3",
+      "ethnic_meaning": "",
+      "ethnic_audio": ""
+    },
+    {
+      "id": "ga",
+      "word": "con gà",
+      "meaning": "Con gà có ở chợ.",
+      "example": "Mai thấy con gà.",
+      "img": "ga",
+      "image": "images/ga.svg",
+      "audio": "audio/ga.mp3",
+      "audio_slow": "audio/ga_cham.mp3",
+      "audio_example": "audio/ga_cau.mp3",
+      "ethnic_meaning": "",
+      "ethnic_audio": ""
+    },
+    {
+      "id": "cam",
+      "word": "quả cam",
+      "meaning": "Quả cam có ở chợ.",
+      "example": "Mẹ mua quả cam.",
+      "img": "cam",
+      "image": "images/cam.svg",
+      "audio": "audio/cam.mp3",
+      "audio_slow": "audio/cam_cham.mp3",
+      "audio_example": "audio/cam_cau.mp3",
+      "ethnic_meaning": "",
+      "ethnic_audio": ""
+    },
+    {
+      "id": "trung",
+      "word": "quả trứng",
+      "meaning": "Quả trứng có ở chợ.",
+      "example": "Mẹ mua hai quả trứng.",
+      "img": "trung",
+      "image": "images/trung.svg",
+      "audio": "audio/trung.mp3",
+      "audio_slow": "audio/trung_cham.mp3",
+      "audio_example": "audio/trung_cau.mp3",
+      "ethnic_meaning": "",
+      "ethnic_audio": ""
+    },
+    {
+      "id": "ngo",
+      "word": "bắp ngô",
+      "meaning": "Bắp ngô có ở chợ.",
+      "example": "Mẹ mua hai bắp ngô.",
+      "img": "ngo",
+      "image": "images/ngo.svg",
+      "audio": "audio/ngo.mp3",
+      "audio_slow": "audio/ngo_cham.mp3",
+      "audio_example": "audio/ngo_cau.mp3",
+      "ethnic_meaning": "",
+      "ethnic_audio": ""
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single_choice",
+      "prompt": "Đâu là con gà?",
+      "audio": "audio/q1.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "rổ rau",
+          "image": "images/rau.svg"
+        },
+        {
+          "id": "b",
+          "text": "con gà",
+          "image": "images/ga.svg"
+        },
+        {
+          "id": "c",
+          "text": "quả cam",
+          "image": "images/cam.svg"
+        },
+        {
+          "id": "d",
+          "text": "quả trứng",
+          "image": "images/trung.svg"
+        }
+      ],
+      "correct": "b",
+      "explain_right": "Đây là con gà.",
+      "audio_right": "audio/q1_dung.mp3",
+      "explain_wrong": {
+        "a": "Đây là rổ rau. Em tìm con gà nhé!",
+        "c": "Đây là quả cam. Em tìm con gà nhé!",
+        "d": "Đây là quả trứng. Em tìm con gà nhé!"
+      },
+      "explain_audio": {
+        "a": "audio/q1_a.mp3",
+        "c": "audio/q1_c.mp3",
+        "d": "audio/q1_d.mp3"
+      },
+      "teacher_tip": "Cho hai em chơi mua bán: “Bạn mua gì?” “Mình mua con gà.”"
+    },
+    {
+      "id": "q2",
+      "type": "single_choice",
+      "prompt": "Đâu là quả trứng?",
+      "audio": "audio/q2.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "quả trứng",
+          "image": "images/trung.svg"
+        },
+        {
+          "id": "b",
+          "text": "bắp ngô",
+          "image": "images/ngo.svg"
+        },
+        {
+          "id": "c",
+          "text": "quả cam",
+          "image": "images/cam.svg"
+        },
+        {
+          "id": "d",
+          "text": "rổ rau",
+          "image": "images/rau.svg"
+        }
+      ],
+      "correct": "a",
+      "explain_right": "Đây là quả trứng.",
+      "audio_right": "audio/q2_dung.mp3",
+      "explain_wrong": {
+        "b": "Đây là bắp ngô. Em tìm quả trứng nhé!",
+        "c": "Đây là quả cam. Em tìm quả trứng nhé!",
+        "d": "Đây là rổ rau. Em tìm quả trứng nhé!"
+      },
+      "explain_audio": {
+        "b": "audio/q2_b.mp3",
+        "c": "audio/q2_c.mp3",
+        "d": "audio/q2_d.mp3"
+      },
+      "teacher_tip": "Hỏi thêm: “Nhà em có nuôi gà không? Gà đẻ gì?”"
+    },
+    {
+      "id": "q3",
+      "type": "single_choice",
+      "prompt": "Đâu là bắp ngô?",
+      "audio": "audio/q3.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "quả cam",
+          "image": "images/cam.svg"
+        },
+        {
+          "id": "b",
+          "text": "con gà",
+          "image": "images/ga.svg"
+        },
+        {
+          "id": "c",
+          "text": "bắp ngô",
+          "image": "images/ngo.svg"
+        },
+        {
+          "id": "d",
+          "text": "rổ rau",
+          "image": "images/rau.svg"
+        }
+      ],
+      "correct": "c",
+      "explain_right": "Đây là bắp ngô.",
+      "audio_right": "audio/q3_dung.mp3",
+      "explain_wrong": {
+        "a": "Đây là quả cam. Em tìm bắp ngô nhé!",
+        "b": "Đây là con gà. Em tìm bắp ngô nhé!",
+        "d": "Đây là rổ rau. Em tìm bắp ngô nhé!"
+      },
+      "explain_audio": {
+        "a": "audio/q3_a.mp3",
+        "b": "audio/q3_b.mp3",
+        "d": "audio/q3_d.mp3"
+      },
+      "teacher_tip": "Hỏi: “Chợ quê em còn bán gì nữa?” Cho học sinh nói bằng tiếng mẹ đẻ trước cũng được."
+    }
+  ],
+  "pdf_fallback": "pdf/TV12-CP-02_A4.pdf"
+}

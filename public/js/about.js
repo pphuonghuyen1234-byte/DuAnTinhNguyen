@@ -7,7 +7,7 @@ export async function about(main) {
     <section class="status"><h2>Dự án đang ở đâu</h2><ul>
       <li>Đây là bản MVP thử nghiệm, chưa có trường pilot xác nhận.</li>
       <li>Chưa có số liệu về hiệu quả học tập.</li>
-      <li>Mỗi môn mới có một bài mẫu cho lớp 1–2. Các lớp 3, 4, 5 chưa có bài.</li>
+      <li>Tiếng Việt mới có hai bài mẫu, ba môn còn lại mỗi môn một bài, đều cho lớp 1–2. Các lớp 3, 4, 5 chưa có bài.</li>
       <li>Bài mẫu chưa được giáo viên tiểu học duyệt. Giọng đọc hiện là giọng máy: bài Tiếng Việt tạo bằng ElevenLabs (elevenlabs.io), các bài khác bằng Supertonic 3.</li>
       <li>Không có AI chấm chữa. Nội dung song ngữ chỉ bật khi có người bản ngữ kiểm duyệt.</li></ul></section>
     <section><h2>Đưa bài học đến lớp bằng hai cách</h2><div class="cols">

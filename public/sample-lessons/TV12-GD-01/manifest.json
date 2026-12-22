@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "bundle_id": "TV12-GD-01",
-  "bundle_version": "1.4.0",
+  "bundle_version": "1.5.0",
   "created_at": "2026-12-22",
   "title": "Gia đình em",
   "subject": "Tiếng Việt",
@@ -246,14 +246,14 @@
     {
       "path": "lesson.json",
       "type": "lesson",
-      "size_bytes": 6091,
-      "sha256": "cbebad0bee0ebd260f65c468027355a4cae7647fa39a052e8473c46feb5d58e2"
+      "size_bytes": 6133,
+      "sha256": "09deea45b5bafa6a48261e586b45826e08475644ee3f890ec001811cd3f4feef"
     },
     {
       "path": "pdf/TV12-GD-01_A4.pdf",
       "type": "pdf",
       "size_bytes": 93721,
-      "sha256": "2e05aa8eb35b85bda3fcc25bde9fcaab9da55c77c25d41e7f92f350c615fb5c4"
+      "sha256": "586281383a5d8d74e8d53ab624276ad6d056def2b55cae06d1d4e9e685af4e18"
     }
   ],
   "qa": {

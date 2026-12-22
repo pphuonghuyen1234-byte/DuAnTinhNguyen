@@ -3,13 +3,13 @@ import { $, ask, toast, esc } from './util.js';
 import * as db from './db.js';
 import { validateBundle, cmpVersion } from './bundle.js';
 import { stop as stopAudio } from './audio.js';
-import { home, choose, learn, quiz, leaveStudent, inSession, animalOf } from './student.js';
+import { home, choose, subject, learn, quiz, leaveStudent, inSession, animalOf } from './student.js';
 import { teacher, lockTeacher } from './teacher.js';
 import { about } from './about.js';
 
 export const SAMPLES = 'sample-lessons/';
 /** lessons: mọi bài trong máy; lesson/manifest: bài học sinh đang mở. */
-export const state = { student: null, lessons: [], lesson: null, manifest: null, offlineReady: false, syncing: false };
+export const state = { student: null, subject: null, lessons: [], lesson: null, manifest: null, offlineReady: false, syncing: false };
 
 /* ---------- Thanh trạng thái ---------- */
 export function paintBar() {
@@ -34,7 +34,7 @@ export function dots(list, label = '') {
   el.innerHTML = list.map((c) => `<i class="${c}"></i>`).join('');
   if (label) el.setAttribute('aria-label', label); else el.removeAttribute('aria-label');
 }
-$('#home').onclick = () => { stopAudio(); go(state.lesson ? '#/chon-bai' : '#/'); };
+$('#home').onclick = () => { stopAudio(); go(state.lesson ? '#/mon' : state.subject ? '#/chon-bai' : '#/'); };
 export const setSyncing = (v) => { state.syncing = v; paintBar(); };
 
 $('#who').onclick = async () => {
@@ -44,8 +44,10 @@ $('#who').onclick = async () => {
 };
 
 /* ---------- Bài học ---------- */
+/** Bài có "order" nhỏ đứng trước. */
+export const byOrder = (list) => list.sort((a, b) => (a.lesson.order ?? 99) - (b.lesson.order ?? 99) || (a.bundle_id < b.bundle_id ? -1 : 1));
 export async function loadLessons() {
-  state.lessons = await db.all('lessons');
+  state.lessons = byOrder(await db.all('lessons'));
   paintBar();
 }
 /** Lấy bài mẫu đi kèm app, qua đúng bộ kiểm tra như gói nạp bằng USB. */
@@ -72,15 +74,15 @@ export async function seedSamples(force = false) {
 }
 
 /* ---------- Định tuyến ---------- */
-const routes = { '': home, 'chon-bai': choose, hoc: learn, 'bai-tap': quiz, 'giao-vien': teacher, 'gioi-thieu': about };
+const routes = { '': home, 'chon-bai': choose, mon: subject, hoc: learn, 'bai-tap': quiz, 'giao-vien': teacher, 'gioi-thieu': about };
 let rendering = 0;
 export async function render() {
   const my = ++rendering;
   stopAudio();
   const name = location.hash.replace(/^#\/?/, '').split('/')[0];
   if (name !== 'giao-vien') lockTeacher();
-  if (/^(chon-bai|hoc|bai-tap)$/.test(name) && !state.student) return void location.replace('#/');
-  if (/^(hoc|bai-tap)$/.test(name) && !inSession()) return void location.replace('#/chon-bai');
+  if (/^(chon-bai|mon|hoc|bai-tap)$/.test(name) && !state.student) return void location.replace('#/');
+  if ((name === 'mon' && !state.subject) || (/^(hoc|bai-tap)$/.test(name) && !inSession())) return void location.replace('#/chon-bai');
   if ((name === 'giao-vien' || name === 'gioi-thieu') && state.student) await leaveStudent(false);
   const main = $('#main');
   try {
