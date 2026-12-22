@@ -120,8 +120,11 @@ export async function importZip(file, out, done) {
 /* ---------- Báo cáo Điểm mù ---------- */
 async function paneReport(el, alive) {
   if (!state.lessons.length) { el.innerHTML = '<div class="card"><p>Cần nạp bài học trước khi xem báo cáo.</p></div>'; return; }
-  const cur = (state.lessons.find((l) => l.bundle_id === picked) || state.lessons.find((l) => subjectOf(l.lesson) === allSubjects[0]) || state.lessons[0]).lesson;
   const [ses, att] = [await db.all('sessions'), await db.all('attempts')];
+  // Chưa chọn bài thì mở bài vừa có học sinh học gần nhất.
+  const recent = ses.filter((x) => !x.demo).sort((a, b) => b.ts - a.ts)[0]?.bundle_id;
+  const byId = (id) => state.lessons.find((l) => l.bundle_id === id);
+  const cur = (byId(picked) || byId(recent) || state.lessons.find((l) => subjectOf(l.lesson) === allSubjects[0]) || state.lessons[0]).lesson;
   const demo = ses.some((s) => s.demo && s.bundle_id === cur.bundle_id);      // có dữ liệu giả lập thì xem riêng, không trộn với dữ liệu thật
   const pick = (r) => !!r.demo === demo;
   const r = buildReport(cur, ses.filter(pick), att.filter(pick), since ? Date.now() - since * 86400000 : 0);

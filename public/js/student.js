@@ -135,8 +135,50 @@ export async function subject(main, alive) {
   if (s.id !== 'khac') audio.playApp(`audio/${s.id}.mp3`).catch(() => {});
 }
 
+/* ---------- Chữ cái, ghép chữ, ghép từ ---------- */
+const TONE = { huyen: 'M18 20L42 40', sac: 'M42 20L18 40' };
+const NAMES = { huyền: 'huyen', sắc: 'sac' };
+const glyph = (t) => { const k = TONE[t] ? t : NAMES[t]; return k ? `<svg class="tone" viewBox="8 8 44 44" role="img" aria-label="dấu ${k === 'sac' ? 'sắc' : 'huyền'}"><path d="${TONE[k]}"/></svg>` : esc(t); };
+/** Các ô ghép: ["b","a","huyền"]. Ô "?" là chỗ em cần chọn. */
+const frame = (parts, join) => `<div class="frame${parts.some((x) => x.length > 1 && !NAMES[x]) ? ' wide' : ''}">${parts.map((x) => `<span class="slot${x === '?' ? ' gap' : ''}">${x === '?' ? '?' : glyph(x)}</span>`).join(join ? `<i>${esc(join)}</i>` : '')}</div>`;
+const bare = (c) => c.normalize('NFD').replace(/[\u0300\u0301\u0303\u0309\u0323]/g, '').normalize('NFC');   // bỏ dấu thanh, giữ ă â ê ô ơ ư
+/** Tô nổi chữ đang học trong từ, ví dụ chữ a trong "áo". */
+function mark(word, letter) {
+  const cs = [...word.normalize('NFC')], k = cs.findIndex((c) => bare(c) === letter);
+  return cs.map((c, i) => (i === k ? `<mark>${esc(c)}</mark>` : esc(c))).join('');
+}
+const big = (l) => `${esc(l.toUpperCase())} ${esc(l)}`;
+
+/** Bảng chữ cái: chạm chữ nào cũng nghe được, không bắt buộc chạm hết. */
+async function alphabet(main, alive) {
+  const L = state.lesson, words = L.vocabulary, P = ses.progress;
+  audio.preload(L.bundle_id, words.map((v) => v.audio)).catch(() => {});
+  dots([]);
+  main.innerHTML = `<section class="abc"><h1>${esc(L.title)}</h1><div class="keys">${words.map((v, i) => `<button class="key${P.heard.includes(v.id) ? ' heard' : ''}" data-i="${i}" aria-label="Chữ ${esc(v.letter)}">${esc(v.letter)}</button>`).join('')}</div>
+    <div class="show" id="show" aria-live="polite"></div></section>`;
+  let taps = {};
+  const open = async (i, quiet) => {
+    const v = words[i], pic = await imgTag(v.image, v.word);
+    if (!alive()) return;
+    P.word = i;
+    $$('.key', main).forEach((k, n) => k.classList.toggle('cur', n === i));
+    $('#show').innerHTML = `<button class="pic" id="see" aria-label="Nghe từ ${esc(v.word)}">${pic}</button><p><b>${big(v.letter)}</b><span>${mark(v.word, v.letter)}</span></p><button class="btn round dark" id="next" aria-label="Làm bài tập">${ICON.next}</button>`;
+    const hear = () => { taps[i] = (taps[i] || 0) + 1; const odd = taps[i] % 2; return say({ path: v.audio, slow: v.audio_slow, text: v.word, rate: odd ? 1 : 0.7 }); };
+    $('#see').onclick = hear;
+    $('#next').onclick = async () => { audio.stop(); await touch(); await saveProgress(); go('#/bai-tap'); };
+    if (quiet) return;
+    hear();
+    $$('.key', main)[i].classList.add('heard');
+    if (!P.heard.includes(v.id)) P.heard.push(v.id);
+    await touch(); await saveProgress();
+  };
+  $$('.key', main).forEach((k, i) => { k.onclick = () => open(i); });
+  await open(Math.min(P.word, words.length - 1), true);
+}
+
 /* ---------- 3. Học thẻ ---------- */
 export async function learn(main, alive) {
+  if (state.lesson.kind === 'alphabet') return alphabet(main, alive);
   const L = state.lesson, words = L.vocabulary, P = ses.progress;
   audio.preload(L.bundle_id, [...words.flatMap((v) => [v.audio_slow || v.audio, v.audio_example]), ...L.questions.flatMap((q) => [q.audio, q.audio_right, ...Object.values(q.explain_audio || {})])]).catch(() => {});
   // Phần tiếng dân tộc chỉ hiện khi gói ghi rõ người bản ngữ đã duyệt.
@@ -149,7 +191,8 @@ export async function learn(main, alive) {
     dots(words.map((w, k) => (k === P.word ? 'now' : P.heard.includes(w.id) ? 'done' : '')), `Thẻ ${P.word + 1} trên ${words.length}`);
     main.innerHTML = `<section class="learn"><div class="card1">
       <button class="pic" id="see" aria-label="Nghe từ ${esc(v.word)}">${pic}</button>
-      <div class="txt"><h1 class="word${v.word.length > 6 ? ' long' : ''}" lang="${esc(lang)}">${esc(v.word)}</h1>
+      <div class="txt">${v.parts ? frame(v.parts, v.join) : ''}<h1 class="word${v.word.length > 6 && !v.letter ? ' long' : ''}" lang="${esc(lang)}">${v.letter ? big(v.letter) : esc(v.word)}</h1>
+        ${v.letter ? `<p class="inword">${mark(v.word, v.letter)}</p>` : ''}
         ${lang === 'vi' ? '' : `<p class="mean">${esc(v.meaning)}</p>`}
         ${eth ? `<p class="ethnic">${esc(v.ethnic_meaning)}${v.ethnic_audio ? ` <button class="btn small ghost" id="eth">${ICON.play}Nghe</button>` : ''}</p>` : ''}
         ${v.example ? `<button class="example" id="ex" lang="${esc(lang)}">${esc(v.example)}</button>` : ''}
@@ -205,9 +248,9 @@ async function handsFree(main, alive, done) {
     for (const v of words) {
       const pic = await imgTag(v.image, v.word);
       if (!running()) return;
-      $('#fp').innerHTML = pic; $('#fw').textContent = v.word;
+      $('#fp').innerHTML = pic; $('#fw').textContent = v.letter ? `${v.letter} – ${v.word}` : v.word;
       const lang = v.lang || 'vi', word = { path: v.audio, slow: v.audio_slow, text: v.word, rate: 0.7, lang };
-      $('#fw').className = 'word' + (v.word.length > 6 ? ' long' : '');
+      $('#fw').className = 'word' + (v.letter || v.word.length > 6 ? ' long' : '');
       for (const [opt, label] of [[word, 'Nghe'], [word, 'Nghe lần nữa'], [{ path: v.audio_example, text: v.example, rate: 1, lang }, v.example]]) {
         if (!opt.text) continue;
         $('#fs').textContent = label;
@@ -235,8 +278,9 @@ export async function quiz(main, alive) {
     dots(L.questions.map((x, k) => (k === i ? 'now' : P.done.includes(x.id) ? 'done' : '')), `Câu ${i + 1} trên ${L.questions.length}`);
     main.innerHTML = `<section class="quiz">
       <div class="ask"><button class="btn primary round" id="hq" aria-label="Nghe câu hỏi">${ICON.play}</button><h1>${esc(q.prompt)}</h1></div>
-      ${hint ? `<div class="qpic">${hint}</div>` : ''}
-      <div class="opts n${q.options.length}">${q.options.map((o, k) => `<button class="opt${pics[k] ? '' : ' plain'}" data-id="${esc(o.id)}">${pics[k] ? `<span class="pic">${pics[k]}</span>` : ''}<b>${esc(o.text)}</b></button>`).join('')}</div>
+      ${hint ? `<div class="qpic${q.frame || q.options.every((o) => !o.image) && L.subject_id === 'tieng-viet' ? ' sq' : ''}">${hint}</div>` : ''}
+      ${q.frame ? frame(q.frame, q.join) : ''}
+      <div class="opts n${q.options.length}">${q.options.map((o, k) => `<button class="opt${pics[k] ? '' : ' plain'}" data-id="${esc(o.id)}">${pics[k] ? `<span class="pic">${pics[k]}</span>` : ''}<b>${o.tone ? `${glyph(o.tone)}<small>${esc(o.text)}</small>` : esc(o.text)}</b></button>`).join('')}</div>
       <div id="fb" aria-live="polite"></div></section>`;
     const ask_ = () => say({ path: q.audio, text: q.prompt, rate: 1 });
     $('#hq').onclick = ask_;
@@ -254,6 +298,8 @@ export async function quiz(main, alive) {
       if (correct) {
         P.done.push(q.id); await saveProgress();
         b.classList.add('right');
+        const gap = $('.gap', main), right = q.options.find((o) => o.id === choice);
+        if (gap) { gap.innerHTML = glyph(right.tone || right.text); gap.classList.add('full'); }
         $$('.opt', main).forEach((x) => { x.disabled = true; });
         const lastOne = nextQ() < 0;
         fb.innerHTML = `<div class="fb ok"><p><b>Đúng rồi!</b>${q.explain_right ? ` ${esc(q.explain_right)}` : ''}</p><button class="btn round dark" id="go" aria-label="${lastOne ? 'Hoàn thành' : 'Câu tiếp theo'}">${ICON.next}</button></div>`;

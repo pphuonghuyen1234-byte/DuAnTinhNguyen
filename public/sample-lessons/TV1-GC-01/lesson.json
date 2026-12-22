@@ -1,0 +1,227 @@
+{
+  "schema_version": "1.0",
+  "bundle_id": "TV1-GC-01",
+  "subject_id": "tieng-viet",
+  "subject": "Tiếng Việt",
+  "title": "Ghép chữ",
+  "order": 0.3,
+  "cover": "images/baf.svg",
+  "grade": "1",
+  "objectives": [
+    "Ghép chữ và dấu thành tiếng: ba, bà, cá, bé, bế"
+  ],
+  "estimated_minutes": 15,
+  "vocabulary": [
+    {
+      "id": "ba",
+      "word": "ba",
+      "parts": [
+        "b",
+        "a"
+      ],
+      "join": "+",
+      "meaning": "Số ba.",
+      "image": "images/ba.svg",
+      "audio": "audio/ba.mp3",
+      "audio_slow": "audio/ba_cham.mp3"
+    },
+    {
+      "id": "baf",
+      "word": "bà",
+      "parts": [
+        "b",
+        "a",
+        "huyền"
+      ],
+      "join": "+",
+      "meaning": "Bà của em.",
+      "image": "images/baf.svg",
+      "audio": "audio/baf.mp3",
+      "audio_slow": "audio/baf_cham.mp3"
+    },
+    {
+      "id": "cas",
+      "word": "cá",
+      "parts": [
+        "c",
+        "a",
+        "sắc"
+      ],
+      "join": "+",
+      "meaning": "Con cá.",
+      "image": "images/cas.svg",
+      "audio": "audio/cas.mp3",
+      "audio_slow": "audio/cas_cham.mp3"
+    },
+    {
+      "id": "bes",
+      "word": "bé",
+      "parts": [
+        "b",
+        "e",
+        "sắc"
+      ],
+      "join": "+",
+      "meaning": "Em bé.",
+      "image": "images/bes.svg",
+      "audio": "audio/bes.mp3",
+      "audio_slow": "audio/bes_cham.mp3"
+    },
+    {
+      "id": "bees",
+      "word": "bế",
+      "parts": [
+        "b",
+        "ê",
+        "sắc"
+      ],
+      "join": "+",
+      "meaning": "Mẹ bế bé.",
+      "image": "images/bees.svg",
+      "audio": "audio/bees.mp3",
+      "audio_slow": "audio/bees_cham.mp3"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single_choice",
+      "prompt": "Em chọn chữ còn thiếu.",
+      "label": "ba",
+      "image": "images/ba.svg",
+      "frame": [
+        "?",
+        "a"
+      ],
+      "join": "+",
+      "audio": "audio/q1.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "c"
+        },
+        {
+          "id": "b",
+          "text": "b"
+        }
+      ],
+      "correct": "b",
+      "explain_right": "Ba.",
+      "audio_right": "audio/q1_dung.mp3",
+      "explain_wrong": {
+        "a": "Ghép vậy thành ca. Em tìm ba nhé!"
+      },
+      "explain_audio": {
+        "a": "audio/q1_a.mp3"
+      },
+      "teacher_tip": "Cho ghép bằng thẻ chữ thật."
+    },
+    {
+      "id": "q2",
+      "type": "single_choice",
+      "prompt": "Em chọn dấu còn thiếu.",
+      "label": "bà",
+      "image": "images/baf.svg",
+      "frame": [
+        "b",
+        "a",
+        "?"
+      ],
+      "join": "+",
+      "audio": "audio/q2.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "huyền",
+          "tone": "huyen"
+        },
+        {
+          "id": "b",
+          "text": "sắc",
+          "tone": "sac"
+        }
+      ],
+      "correct": "a",
+      "explain_right": "Bà.",
+      "audio_right": "audio/q2_dung.mp3",
+      "explain_wrong": {
+        "b": "Ghép vậy thành bá. Em tìm bà nhé!"
+      },
+      "explain_audio": {
+        "b": "audio/q2_b.mp3"
+      },
+      "teacher_tip": "Đưa tay đi xuống theo dấu huyền."
+    },
+    {
+      "id": "q3",
+      "type": "single_choice",
+      "prompt": "Em chọn dấu còn thiếu.",
+      "label": "cá",
+      "image": "images/cas.svg",
+      "frame": [
+        "c",
+        "a",
+        "?"
+      ],
+      "join": "+",
+      "audio": "audio/q3.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "huyền",
+          "tone": "huyen"
+        },
+        {
+          "id": "b",
+          "text": "sắc",
+          "tone": "sac"
+        }
+      ],
+      "correct": "b",
+      "explain_right": "Cá.",
+      "audio_right": "audio/q3_dung.mp3",
+      "explain_wrong": {
+        "a": "Ghép vậy thành cà. Em tìm cá nhé!"
+      },
+      "explain_audio": {
+        "a": "audio/q3_a.mp3"
+      },
+      "teacher_tip": "Đưa tay đi lên theo dấu sắc."
+    },
+    {
+      "id": "q4",
+      "type": "single_choice",
+      "prompt": "Em chọn chữ còn thiếu.",
+      "label": "bé",
+      "image": "images/bes.svg",
+      "frame": [
+        "b",
+        "?",
+        "sắc"
+      ],
+      "join": "+",
+      "audio": "audio/q4.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "e"
+        },
+        {
+          "id": "b",
+          "text": "ê"
+        }
+      ],
+      "correct": "a",
+      "explain_right": "Bé.",
+      "audio_right": "audio/q4_dung.mp3",
+      "explain_wrong": {
+        "b": "Ghép vậy thành bế. Em tìm bé nhé!"
+      },
+      "explain_audio": {
+        "b": "audio/q4_b.mp3"
+      },
+      "teacher_tip": "Cho so bé và bế, chỉ vào dấu mũ."
+    }
+  ],
+  "pdf_fallback": "pdf/TV1-GC-01_A4.pdf"
+}

@@ -34,7 +34,7 @@ export function buildReport(lesson, sessions, attempts, since = 0) {
       answered++; st.total++;
       if (!a.correct) {
         st.wrong++; st.picks[a.choice] = (st.picks[a.choice] || 0) + 1;
-        wrongWords.push(q.options.find((o) => o.id === q.correct).text);
+        wrongWords.push(q.label || q.options.find((o) => o.id === q.correct).text);
       }
     }
     const low = answered > 0 && (answered - wrongWords.length) / answered < 0.5;
@@ -45,7 +45,7 @@ export function buildReport(lesson, sessions, attempts, since = 0) {
   const top = lesson.questions
     .map((q) => {
       const st = stats.get(q.id), pick = Object.entries(st.picks).sort((a, b) => b[1] - a[1])[0];
-      return { id: q.id, prompt: q.prompt, answer: q.options.find((o) => o.id === q.correct).text, wrong: st.wrong, total: st.total,
+      return { id: q.id, prompt: q.label ? `${q.prompt} (${q.label})` : q.prompt, answer: q.options.find((o) => o.id === q.correct).text, wrong: st.wrong, total: st.total,
         confused: pick ? q.options.find((o) => o.id === pick[0])?.text || '' : '', tip: q.teacher_tip || '' };
     })
     .filter((q) => q.wrong > 0).sort((a, b) => b.wrong - a.wrong || b.wrong / b.total - a.wrong / a.total).slice(0, 3);

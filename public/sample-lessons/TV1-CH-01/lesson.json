@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0",
+  "bundle_id": "TV1-CH-01",
+  "subject_id": "tieng-viet",
+  "subject": "Tiếng Việt",
+  "title": "a, b, c, e, ê",
+  "order": 0.2,
+  "cover": "images/b.svg",
+  "grade": "1",
+  "objectives": [
+    "Nhận ra 5 chữ a, b, c, e, ê",
+    "Chọn được chữ đứng đầu một từ quen"
+  ],
+  "estimated_minutes": 15,
+  "vocabulary": [
+    {
+      "id": "a",
+      "letter": "a",
+      "word": "áo",
+      "meaning": "Từ “áo” có chữ a.",
+      "image": "images/a.svg",
+      "audio": "audio/a.mp3",
+      "audio_slow": "audio/a_cham.mp3"
+    },
+    {
+      "id": "b",
+      "letter": "b",
+      "word": "bò",
+      "meaning": "Từ “bò” có chữ b.",
+      "image": "images/b.svg",
+      "audio": "audio/b.mp3",
+      "audio_slow": "audio/b_cham.mp3"
+    },
+    {
+      "id": "c",
+      "letter": "c",
+      "word": "cá",
+      "meaning": "Từ “cá” có chữ c.",
+      "image": "images/c.svg",
+      "audio": "audio/c.mp3",
+      "audio_slow": "audio/c_cham.mp3"
+    },
+    {
+      "id": "e",
+      "letter": "e",
+      "word": "em bé",
+      "meaning": "Từ “em bé” có chữ e.",
+      "image": "images/e.svg",
+      "audio": "audio/e.mp3",
+      "audio_slow": "audio/e_cham.mp3"
+    },
+    {
+      "id": "ee",
+      "letter": "ê",
+      "word": "ghế",
+      "meaning": "Từ “ghế” có chữ ê.",
+      "image": "images/ee.svg",
+      "audio": "audio/ee.mp3",
+      "audio_slow": "audio/ee_cham.mp3"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single_choice",
+      "prompt": "Chữ nào đứng đầu?",
+      "label": "bò",
+      "image": "images/b.svg",
+      "audio": "audio/q1.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "c"
+        },
+        {
+          "id": "b",
+          "text": "b"
+        },
+        {
+          "id": "c",
+          "text": "a"
+        }
+      ],
+      "correct": "b",
+      "explain_right": "Bò.",
+      "audio_right": "audio/q1_dung.mp3",
+      "explain_wrong": {
+        "a": "Chưa đúng. Em nghe lại nhé: bò.",
+        "c": "Chưa đúng. Em nghe lại nhé: bò."
+      },
+      "explain_audio": {
+        "a": "audio/q1_a.mp3",
+        "c": "audio/q1_c.mp3"
+      },
+      "teacher_tip": "Cho các em nói “bò” rồi nhìn môi."
+    },
+    {
+      "id": "q2",
+      "type": "single_choice",
+      "prompt": "Chữ nào đứng đầu?",
+      "label": "cá",
+      "image": "images/c.svg",
+      "audio": "audio/q2.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "c"
+        },
+        {
+          "id": "b",
+          "text": "e"
+        },
+        {
+          "id": "c",
+          "text": "b"
+        }
+      ],
+      "correct": "a",
+      "explain_right": "Cá.",
+      "audio_right": "audio/q2_dung.mp3",
+      "explain_wrong": {
+        "b": "Chưa đúng. Em nghe lại nhé: cá.",
+        "c": "Chưa đúng. Em nghe lại nhé: cá."
+      },
+      "explain_audio": {
+        "b": "audio/q2_b.mp3",
+        "c": "audio/q2_c.mp3"
+      },
+      "teacher_tip": "Cho các em nói “cá” và tô chữ c trên không."
+    },
+    {
+      "id": "q3",
+      "type": "single_choice",
+      "prompt": "Chữ nào đứng đầu?",
+      "label": "em bé",
+      "image": "images/e.svg",
+      "audio": "audio/q3.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "a"
+        },
+        {
+          "id": "b",
+          "text": "ê"
+        },
+        {
+          "id": "c",
+          "text": "e"
+        }
+      ],
+      "correct": "c",
+      "explain_right": "Em bé.",
+      "audio_right": "audio/q3_dung.mp3",
+      "explain_wrong": {
+        "a": "Chưa đúng. Em nghe lại nhé: em bé.",
+        "b": "Chưa đúng. Em nghe lại nhé: em bé."
+      },
+      "explain_audio": {
+        "a": "audio/q3_a.mp3",
+        "b": "audio/q3_b.mp3"
+      },
+      "teacher_tip": "Cho so e với ê, chỉ vào dấu mũ của ê."
+    }
+  ],
+  "pdf_fallback": "pdf/TV1-CH-01_A4.pdf"
+}

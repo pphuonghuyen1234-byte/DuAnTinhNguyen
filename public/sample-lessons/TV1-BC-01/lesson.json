@@ -1,0 +1,393 @@
+{
+  "schema_version": "1.0",
+  "bundle_id": "TV1-BC-01",
+  "subject_id": "tieng-viet",
+  "subject": "Tiếng Việt",
+  "title": "Bảng chữ cái",
+  "kind": "alphabet",
+  "order": 0.1,
+  "cover": "images/abc.svg",
+  "grade": "1",
+  "objectives": [
+    "Làm quen mặt 29 chữ cái",
+    "Nghe từ có chữ đó"
+  ],
+  "estimated_minutes": 15,
+  "vocabulary": [
+    {
+      "id": "a",
+      "letter": "a",
+      "word": "áo",
+      "meaning": "Từ “áo” có chữ a.",
+      "image": "images/a.svg",
+      "audio": "audio/a.mp3",
+      "audio_slow": "audio/a_cham.mp3"
+    },
+    {
+      "id": "aw",
+      "letter": "ă",
+      "word": "rắn",
+      "meaning": "Từ “rắn” có chữ ă.",
+      "image": "images/aw.svg",
+      "audio": "audio/aw.mp3",
+      "audio_slow": "audio/aw_cham.mp3"
+    },
+    {
+      "id": "aa",
+      "letter": "â",
+      "word": "ấm",
+      "meaning": "Từ “ấm” có chữ â.",
+      "image": "images/aa.svg",
+      "audio": "audio/aa.mp3",
+      "audio_slow": "audio/aa_cham.mp3"
+    },
+    {
+      "id": "b",
+      "letter": "b",
+      "word": "bò",
+      "meaning": "Từ “bò” có chữ b.",
+      "image": "images/b.svg",
+      "audio": "audio/b.mp3",
+      "audio_slow": "audio/b_cham.mp3"
+    },
+    {
+      "id": "c",
+      "letter": "c",
+      "word": "cá",
+      "meaning": "Từ “cá” có chữ c.",
+      "image": "images/c.svg",
+      "audio": "audio/c.mp3",
+      "audio_slow": "audio/c_cham.mp3"
+    },
+    {
+      "id": "d",
+      "letter": "d",
+      "word": "dừa",
+      "meaning": "Từ “dừa” có chữ d.",
+      "image": "images/d.svg",
+      "audio": "audio/d.mp3",
+      "audio_slow": "audio/d_cham.mp3"
+    },
+    {
+      "id": "dd",
+      "letter": "đ",
+      "word": "đèn",
+      "meaning": "Từ “đèn” có chữ đ.",
+      "image": "images/dd.svg",
+      "audio": "audio/dd.mp3",
+      "audio_slow": "audio/dd_cham.mp3"
+    },
+    {
+      "id": "e",
+      "letter": "e",
+      "word": "em bé",
+      "meaning": "Từ “em bé” có chữ e.",
+      "image": "images/e.svg",
+      "audio": "audio/e.mp3",
+      "audio_slow": "audio/e_cham.mp3"
+    },
+    {
+      "id": "ee",
+      "letter": "ê",
+      "word": "ghế",
+      "meaning": "Từ “ghế” có chữ ê.",
+      "image": "images/ee.svg",
+      "audio": "audio/ee.mp3",
+      "audio_slow": "audio/ee_cham.mp3"
+    },
+    {
+      "id": "g",
+      "letter": "g",
+      "word": "gà",
+      "meaning": "Từ “gà” có chữ g.",
+      "image": "images/g.svg",
+      "audio": "audio/g.mp3",
+      "audio_slow": "audio/g_cham.mp3"
+    },
+    {
+      "id": "h",
+      "letter": "h",
+      "word": "hoa",
+      "meaning": "Từ “hoa” có chữ h.",
+      "image": "images/h.svg",
+      "audio": "audio/h.mp3",
+      "audio_slow": "audio/h_cham.mp3"
+    },
+    {
+      "id": "i",
+      "letter": "i",
+      "word": "chim",
+      "meaning": "Từ “chim” có chữ i.",
+      "image": "images/i.svg",
+      "audio": "audio/i.mp3",
+      "audio_slow": "audio/i_cham.mp3"
+    },
+    {
+      "id": "k",
+      "letter": "k",
+      "word": "kéo",
+      "meaning": "Từ “kéo” có chữ k.",
+      "image": "images/k.svg",
+      "audio": "audio/k.mp3",
+      "audio_slow": "audio/k_cham.mp3"
+    },
+    {
+      "id": "l",
+      "letter": "l",
+      "word": "lá",
+      "meaning": "Từ “lá” có chữ l.",
+      "image": "images/l.svg",
+      "audio": "audio/l.mp3",
+      "audio_slow": "audio/l_cham.mp3"
+    },
+    {
+      "id": "m",
+      "letter": "m",
+      "word": "mèo",
+      "meaning": "Từ “mèo” có chữ m.",
+      "image": "images/m.svg",
+      "audio": "audio/m.mp3",
+      "audio_slow": "audio/m_cham.mp3"
+    },
+    {
+      "id": "n",
+      "letter": "n",
+      "word": "nơ",
+      "meaning": "Từ “nơ” có chữ n.",
+      "image": "images/n.svg",
+      "audio": "audio/n.mp3",
+      "audio_slow": "audio/n_cham.mp3"
+    },
+    {
+      "id": "o",
+      "letter": "o",
+      "word": "chó",
+      "meaning": "Từ “chó” có chữ o.",
+      "image": "images/o.svg",
+      "audio": "audio/o.mp3",
+      "audio_slow": "audio/o_cham.mp3"
+    },
+    {
+      "id": "oo",
+      "letter": "ô",
+      "word": "ô",
+      "meaning": "Từ “ô” có chữ ô.",
+      "image": "images/oo.svg",
+      "audio": "audio/oo.mp3",
+      "audio_slow": "audio/oo_cham.mp3"
+    },
+    {
+      "id": "ow",
+      "letter": "ơ",
+      "word": "cờ",
+      "meaning": "Từ “cờ” có chữ ơ.",
+      "image": "images/ow.svg",
+      "audio": "audio/ow.mp3",
+      "audio_slow": "audio/ow_cham.mp3"
+    },
+    {
+      "id": "p",
+      "letter": "p",
+      "word": "pin",
+      "meaning": "Từ “pin” có chữ p.",
+      "image": "images/p.svg",
+      "audio": "audio/p.mp3",
+      "audio_slow": "audio/p_cham.mp3"
+    },
+    {
+      "id": "q",
+      "letter": "q",
+      "word": "quả cam",
+      "meaning": "Từ “quả cam” có chữ q.",
+      "image": "images/q.svg",
+      "audio": "audio/q.mp3",
+      "audio_slow": "audio/q_cham.mp3"
+    },
+    {
+      "id": "r",
+      "letter": "r",
+      "word": "rau",
+      "meaning": "Từ “rau” có chữ r.",
+      "image": "images/r.svg",
+      "audio": "audio/r.mp3",
+      "audio_slow": "audio/r_cham.mp3"
+    },
+    {
+      "id": "s",
+      "letter": "s",
+      "word": "sóc",
+      "meaning": "Từ “sóc” có chữ s.",
+      "image": "images/s.svg",
+      "audio": "audio/s.mp3",
+      "audio_slow": "audio/s_cham.mp3"
+    },
+    {
+      "id": "t",
+      "letter": "t",
+      "word": "táo",
+      "meaning": "Từ “táo” có chữ t.",
+      "image": "images/t.svg",
+      "audio": "audio/t.mp3",
+      "audio_slow": "audio/t_cham.mp3"
+    },
+    {
+      "id": "u",
+      "letter": "u",
+      "word": "mũ",
+      "meaning": "Từ “mũ” có chữ u.",
+      "image": "images/u.svg",
+      "audio": "audio/u.mp3",
+      "audio_slow": "audio/u_cham.mp3"
+    },
+    {
+      "id": "uw",
+      "letter": "ư",
+      "word": "sư tử",
+      "meaning": "Từ “sư tử” có chữ ư.",
+      "image": "images/uw.svg",
+      "audio": "audio/uw.mp3",
+      "audio_slow": "audio/uw_cham.mp3"
+    },
+    {
+      "id": "v",
+      "letter": "v",
+      "word": "voi",
+      "meaning": "Từ “voi” có chữ v.",
+      "image": "images/v.svg",
+      "audio": "audio/v.mp3",
+      "audio_slow": "audio/v_cham.mp3"
+    },
+    {
+      "id": "x",
+      "letter": "x",
+      "word": "xe",
+      "meaning": "Từ “xe” có chữ x.",
+      "image": "images/x.svg",
+      "audio": "audio/x.mp3",
+      "audio_slow": "audio/x_cham.mp3"
+    },
+    {
+      "id": "y",
+      "letter": "y",
+      "word": "y tá",
+      "meaning": "Từ “y tá” có chữ y.",
+      "image": "images/y.svg",
+      "audio": "audio/y.mp3",
+      "audio_slow": "audio/y_cham.mp3"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single_choice",
+      "prompt": "Em tìm chữ giống chữ này.",
+      "label": "m",
+      "frame": [
+        "m"
+      ],
+      "join": "",
+      "audio": "audio/q1.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "n"
+        },
+        {
+          "id": "b",
+          "text": "m"
+        },
+        {
+          "id": "c",
+          "text": "h"
+        }
+      ],
+      "correct": "b",
+      "explain_right": "Đúng chữ này.",
+      "audio_right": "audio/q1_dung.mp3",
+      "explain_wrong": {
+        "a": "Chưa giống. Em nhìn lại nhé!",
+        "c": "Chưa giống. Em nhìn lại nhé!"
+      },
+      "explain_audio": {
+        "a": "audio/q1_a.mp3",
+        "c": "audio/q1_c.mp3"
+      },
+      "teacher_tip": "Cho các em đếm số nét móc của m và n."
+    },
+    {
+      "id": "q2",
+      "type": "single_choice",
+      "prompt": "Em tìm chữ giống chữ này.",
+      "label": "ô",
+      "frame": [
+        "ô"
+      ],
+      "join": "",
+      "audio": "audio/q2.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "o"
+        },
+        {
+          "id": "b",
+          "text": "ơ"
+        },
+        {
+          "id": "c",
+          "text": "ô"
+        }
+      ],
+      "correct": "c",
+      "explain_right": "Đúng chữ này.",
+      "audio_right": "audio/q2_dung.mp3",
+      "explain_wrong": {
+        "a": "Chưa giống. Em nhìn lại nhé!",
+        "b": "Chưa giống. Em nhìn lại nhé!"
+      },
+      "explain_audio": {
+        "a": "audio/q2_a.mp3",
+        "b": "audio/q2_b.mp3"
+      },
+      "teacher_tip": "Chỉ vào dấu mũ của ô và dấu râu của ơ."
+    },
+    {
+      "id": "q3",
+      "type": "single_choice",
+      "prompt": "Em tìm chữ giống chữ này.",
+      "label": "đ",
+      "frame": [
+        "đ"
+      ],
+      "join": "",
+      "audio": "audio/q3.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "đ"
+        },
+        {
+          "id": "b",
+          "text": "d"
+        },
+        {
+          "id": "c",
+          "text": "b"
+        }
+      ],
+      "correct": "a",
+      "explain_right": "Đúng chữ này.",
+      "audio_right": "audio/q3_dung.mp3",
+      "explain_wrong": {
+        "b": "Chưa giống. Em nhìn lại nhé!",
+        "c": "Chưa giống. Em nhìn lại nhé!"
+      },
+      "explain_audio": {
+        "b": "audio/q3_b.mp3",
+        "c": "audio/q3_c.mp3"
+      },
+      "teacher_tip": "Chỉ vào nét ngang của đ."
+    }
+  ],
+  "pdf_fallback": "pdf/TV1-BC-01_A4.pdf"
+}

@@ -1,0 +1,223 @@
+{
+  "schema_version": "1.0",
+  "bundle_id": "TV1-GT-01",
+  "subject_id": "tieng-viet",
+  "subject": "Tiếng Việt",
+  "title": "Ghép từ",
+  "order": 0.4,
+  "cover": "images/baba.svg",
+  "grade": "1",
+  "objectives": [
+    "Ghép hai tiếng thành từ: ba ba, bế bé, ba bà, cá bé"
+  ],
+  "estimated_minutes": 15,
+  "vocabulary": [
+    {
+      "id": "baba",
+      "word": "ba ba",
+      "parts": [
+        "ba",
+        "ba"
+      ],
+      "meaning": "Con ba ba.",
+      "image": "images/baba.svg",
+      "audio": "audio/baba.mp3",
+      "audio_slow": "audio/baba_cham.mp3"
+    },
+    {
+      "id": "bees",
+      "word": "bế bé",
+      "parts": [
+        "bế",
+        "bé"
+      ],
+      "meaning": "Mẹ bế bé.",
+      "image": "images/bees.svg",
+      "audio": "audio/bees.mp3",
+      "audio_slow": "audio/bees_cham.mp3"
+    },
+    {
+      "id": "babaf",
+      "word": "ba bà",
+      "parts": [
+        "ba",
+        "bà"
+      ],
+      "meaning": "Có ba bà.",
+      "image": "images/babaf.svg",
+      "audio": "audio/babaf.mp3",
+      "audio_slow": "audio/babaf_cham.mp3"
+    },
+    {
+      "id": "cabe",
+      "word": "cá bé",
+      "parts": [
+        "cá",
+        "bé"
+      ],
+      "meaning": "Con cá bé.",
+      "image": "images/cabe.svg",
+      "audio": "audio/cabe.mp3",
+      "audio_slow": "audio/cabe_cham.mp3"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single_choice",
+      "prompt": "Em chọn tiếng còn thiếu.",
+      "label": "ba ba",
+      "image": "images/baba.svg",
+      "frame": [
+        "ba",
+        "?"
+      ],
+      "join": "",
+      "audio": "audio/q1.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "bà"
+        },
+        {
+          "id": "b",
+          "text": "ba"
+        },
+        {
+          "id": "c",
+          "text": "bé"
+        }
+      ],
+      "correct": "b",
+      "explain_right": "Ba ba.",
+      "audio_right": "audio/q1_dung.mp3",
+      "explain_wrong": {
+        "a": "Đây là bà. Em tìm ba nhé!",
+        "c": "Đây là bé. Em tìm ba nhé!"
+      },
+      "explain_audio": {
+        "a": "audio/q1_a.mp3",
+        "c": "audio/q1_c.mp3"
+      },
+      "teacher_tip": "Cho vỗ tay hai cái theo hai tiếng."
+    },
+    {
+      "id": "q2",
+      "type": "single_choice",
+      "prompt": "Em chọn tiếng còn thiếu.",
+      "label": "bế bé",
+      "image": "images/bees.svg",
+      "frame": [
+        "?",
+        "bé"
+      ],
+      "join": "",
+      "audio": "audio/q2.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "bế"
+        },
+        {
+          "id": "b",
+          "text": "cá"
+        },
+        {
+          "id": "c",
+          "text": "bà"
+        }
+      ],
+      "correct": "a",
+      "explain_right": "Bế bé.",
+      "audio_right": "audio/q2_dung.mp3",
+      "explain_wrong": {
+        "b": "Đây là cá. Em tìm bế nhé!",
+        "c": "Đây là bà. Em tìm bế nhé!"
+      },
+      "explain_audio": {
+        "b": "audio/q2_b.mp3",
+        "c": "audio/q2_c.mp3"
+      },
+      "teacher_tip": "Cho các em làm động tác bế bé."
+    },
+    {
+      "id": "q3",
+      "type": "single_choice",
+      "prompt": "Em chọn tiếng còn thiếu.",
+      "label": "ba bà",
+      "image": "images/babaf.svg",
+      "frame": [
+        "ba",
+        "?"
+      ],
+      "join": "",
+      "audio": "audio/q3.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "bé"
+        },
+        {
+          "id": "b",
+          "text": "cá"
+        },
+        {
+          "id": "c",
+          "text": "bà"
+        }
+      ],
+      "correct": "c",
+      "explain_right": "Ba bà.",
+      "audio_right": "audio/q3_dung.mp3",
+      "explain_wrong": {
+        "a": "Đây là bé. Em tìm bà nhé!",
+        "b": "Đây là cá. Em tìm bà nhé!"
+      },
+      "explain_audio": {
+        "a": "audio/q3_a.mp3",
+        "b": "audio/q3_b.mp3"
+      },
+      "teacher_tip": "Cho đếm ba bà trong hình."
+    },
+    {
+      "id": "q4",
+      "type": "single_choice",
+      "prompt": "Em chọn tiếng còn thiếu.",
+      "label": "cá bé",
+      "image": "images/cabe.svg",
+      "frame": [
+        "cá",
+        "?"
+      ],
+      "join": "",
+      "audio": "audio/q4.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "ba"
+        },
+        {
+          "id": "b",
+          "text": "bé"
+        },
+        {
+          "id": "c",
+          "text": "bà"
+        }
+      ],
+      "correct": "b",
+      "explain_right": "Cá bé.",
+      "audio_right": "audio/q4_dung.mp3",
+      "explain_wrong": {
+        "a": "Đây là ba. Em tìm bé nhé!",
+        "c": "Đây là bà. Em tìm bé nhé!"
+      },
+      "explain_audio": {
+        "a": "audio/q4_a.mp3",
+        "c": "audio/q4_c.mp3"
+      },
+      "teacher_tip": "Cho so cá to và cá bé trong hình."
+    }
+  ],
+  "pdf_fallback": "pdf/TV1-GT-01_A4.pdf"
+}

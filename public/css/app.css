@@ -98,6 +98,17 @@ a{color:var(--leaf)}
 .fb{background:#FFE9BF;border-radius:24px;padding:16px 20px;margin-top:20px;display:flex;align-items:center;gap:18px}.fb p{font-size:25px;line-height:1.35;flex:1}.fb.ok{background:#D6EEE3}
 .done{text-align:center;padding-top:20px}.done .pic{width:210px;height:210px;border-radius:50%;margin:0 auto 20px;padding:24px}.done h1{font-size:38px;margin-bottom:26px}
 
+/* chữ cái, ghép chữ, ghép từ */
+.tone{width:.72em;height:.72em;fill:none;stroke:currentColor;stroke-width:9;stroke-linecap:round;display:inline-block;vertical-align:middle}
+.frame{display:flex;align-items:center;justify-content:center;gap:12px;margin:4px 0 14px}.frame i{font-style:normal;font-size:34px;font-weight:800;color:var(--amber)}
+.slot{min-width:92px;height:96px;padding:0 14px 6px;border-radius:20px;background:#CFE6DA;color:var(--moss);display:flex;align-items:center;justify-content:center;font-size:60px;font-weight:800;line-height:1}.wide .slot{min-width:136px}
+.gap{background:#fff;border:4px dashed var(--amber);color:#B85A04}.gap.full{border-style:solid;border-color:var(--leaf);background:#E3F2EC;color:var(--moss)}
+.inword{font-size:44px;font-weight:700;line-height:1.3;color:#2B443C}mark{background:none;color:#B85A04}
+.abc{max-width:900px;margin:0 auto;text-align:center}.abc h1{margin-bottom:14px}.keys{display:grid;grid-template-columns:repeat(10,1fr);gap:10px}
+.key{height:78px;border:0;border-radius:18px;background:#EFEBE1;color:var(--moss);font-size:42px;font-weight:800;line-height:1;padding:0 0 5px}.key.heard{background:#CFE6DA}.key.cur{background:var(--moss);color:#fff}.key:active{transform:scale(.95)}
+.show{position:sticky;bottom:10px;margin-top:16px;background:#fff;border-radius:26px;box-shadow:0 0 0 3px var(--line);display:flex;align-items:center;gap:18px;padding:10px 16px 10px 10px}.show .pic{border:0;padding:0;background:none;width:150px;height:150px;border-radius:20px;overflow:hidden;flex:none}.show img{display:block;width:100%}.show p{flex:1;text-align:center}.show b{display:block;font-size:64px;font-weight:800;line-height:1.1;color:var(--moss)}.show span{font-size:32px;font-weight:700;line-height:1.3}
+.opt small{display:block;font-size:22px;font-weight:600;color:var(--mute);margin-top:4px}.qpic.sq{width:min(210px,46vw)}.qpic.sq img{height:auto}
+
 /* giáo viên */
 .teacher h1{margin-right:auto}.card{background:#fff;border-radius:var(--r);padding:22px 24px;margin-top:18px}.card h2+p,.card p+p{margin-top:8px}.card .row{margin-top:16px}
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}.grid2 .card{margin:0}
@@ -131,6 +142,8 @@ dialog{border:0;border-radius:22px;padding:26px;max-width:460px;width:calc(100% 
  .list{gap:12px}.les{gap:14px;padding:10px;border-radius:24px}.les .pic{width:118px;height:118px}.les small{font-size:18px}.les b{font-size:25px}.star{right:10px;top:8px;width:36px;height:36px;font-size:22px;line-height:36px}.les .nm{padding-right:30px}
  .card1{grid-template-columns:1fr;gap:6px}.card1 .pic{width:min(290px,72vw,38vh);margin:0 auto}.word{font-size:76px}.word.long{font-size:42px}.mean{font-size:23px}.example{font-size:24px}.act{gap:22px;margin-top:14px;width:100%;justify-content:space-between;max-width:360px}.act .btn.round{width:72px;height:72px}.act .speaker.btn.round{width:108px;height:108px}
  .ask{gap:12px}.ask h1{font-size:28px;text-align:left}.btn.round{width:58px;height:58px}.opts{gap:10px}.opts.n4{grid-template-columns:1fr 1fr}.opts.n4 .opt img{width:min(100%,130px)}.opt{padding:8px 6px 6px}.opt b{font-size:24px}.opt.plain{padding:22px 4px}.opt.plain b{font-size:42px}.qpic img{height:140px}.fb{padding:12px 14px;gap:12px;margin-top:14px}.fb p{font-size:20px}
+ .keys{grid-template-columns:repeat(6,1fr);gap:7px}.key{height:clamp(46px,7.4vh,62px);font-size:32px;border-radius:14px}.show{gap:10px;margin-top:10px;padding:8px 12px 8px 8px}.show .pic{width:104px;height:104px}.show b{font-size:46px}.show span{font-size:25px}
+ .frame{gap:8px;margin:2px 0 10px}.frame i{font-size:26px}.slot{min-width:68px;height:72px;font-size:46px;border-radius:16px;padding:0 10px 5px}.wide .slot{min-width:104px}.inword{font-size:34px}.qpic.sq{width:min(170px,40vw,24vh);margin-bottom:12px}.opt small{font-size:18px}
  .grid2,.cols{grid-template-columns:1fr}.kpis{grid-template-columns:1fr 1fr}.card{padding:18px}.hero{padding:28px 22px}.hero h1{font-size:30px}.hero p{font-size:18px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
