@@ -48,7 +48,7 @@ test('E07 không phải ZIP', async () => { await assert.rejects(readZip(new Uin
 test('so sánh phiên bản theo số', () => { assert.ok(cmpVersion('1.10.0', '1.9.0') > 0); assert.equal(cmpVersion('1.0.0', '1.0.0'), 0); });
 test('cả bốn bài mẫu hợp lệ, đủ bốn môn', async () => {
   const root = new URL('../public/sample-lessons/', import.meta.url), subjects = new Set();
-  for (const id of JSON.parse(await readFile(new URL('index.json', root), 'utf8'))) {
+  for (const { id } of JSON.parse(await readFile(new URL('index.json', root), 'utf8'))) {
     const d = new URL(id + '/', root), raw = new Uint8Array(await readFile(new URL('manifest.json', d))), e = new Map([['manifest.json', raw]]);
     for (const f of dec(raw).files) e.set(f.path, new Uint8Array(await readFile(new URL(f.path, d))));
     const b = await validateBundle(e);

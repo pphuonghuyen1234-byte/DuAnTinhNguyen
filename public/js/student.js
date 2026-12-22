@@ -119,6 +119,7 @@ export async function choose(main, alive) {
 /* ---------- 3. Học thẻ ---------- */
 export async function learn(main, alive) {
   const L = state.lesson, words = L.vocabulary, P = ses.progress;
+  audio.preload(L.bundle_id, [...words.flatMap((v) => [v.audio_slow || v.audio, v.audio_example]), ...L.questions.flatMap((q) => [q.audio, q.audio_right, ...Object.values(q.explain_audio || {})])]).catch(() => {});
   // Phần tiếng dân tộc chỉ hiện khi gói ghi rõ người bản ngữ đã duyệt.
   const ethnicOK = state.manifest?.qa?.reviewed_by_native_speaker === true;
   let last = null;
@@ -139,12 +140,12 @@ export async function learn(main, alive) {
         <button class="btn ghost" id="free">${ICON.ear}Nghe rảnh tay</button>
         <button class="btn dark" id="next">${P.word === words.length - 1 ? 'Làm bài tập' : 'Thẻ tiếp theo'}${ICON.next}</button></div>
     </section>`;
-    const slow = { path: v.audio, text: v.word, rate: 0.7, lang };
+    const slow = { path: v.audio, slow: v.audio_slow, text: v.word, rate: 0.7, lang };
     last = slow;
     const heard = async () => { if (!P.heard.includes(v.id)) P.heard.push(v.id); await touch(); await saveProgress(); };
     $('#hear').onclick = () => { last = slow; say(slow); heard(); };
     $('#again').onclick = () => { say(last); heard(); };
-    if ($('#ex')) $('#ex').onclick = () => { last = { path: v.audio_example, text: v.example, rate: 0.9, lang }; say(last); heard(); };
+    if ($('#ex')) $('#ex').onclick = () => { last = { path: v.audio_example, text: v.example, rate: 1, lang }; say(last); heard(); };
     if ($('#eth')) $('#eth').onclick = () => say({ path: v.ethnic_audio, text: '' });
     $('#prev').onclick = () => { audio.stop(); show(P.word - 1); };
     $('#next').onclick = async () => {
@@ -172,9 +173,9 @@ async function handsFree(main, alive, done) {
       const pic = await imgTag(v.image, v.word);
       if (!running()) return;
       $('#fp').innerHTML = pic; $('#fw').textContent = v.word;
-      const lang = v.lang || 'vi', word = { path: v.audio, text: v.word, rate: 0.7, lang };
+      const lang = v.lang || 'vi', word = { path: v.audio, slow: v.audio_slow, text: v.word, rate: 0.7, lang };
       $('#fw').className = 'word' + (v.word.length > 6 ? ' long' : '');
-      for (const [opt, label] of [[word, 'Nghe'], [word, 'Nghe lần nữa'], [{ path: v.audio_example, text: v.example, rate: 0.9, lang }, v.example]]) {
+      for (const [opt, label] of [[word, 'Nghe'], [word, 'Nghe lần nữa'], [{ path: v.audio_example, text: v.example, rate: 1, lang }, v.example]]) {
         if (!opt.text) continue;
         $('#fs').textContent = label;
         keepAwake();
@@ -207,7 +208,7 @@ export async function quiz(main, alive) {
       ${hint ? `<div class="qpic">${hint}</div>` : ''}
       <div class="opts n${q.options.length}">${q.options.map((o, k) => `<button class="opt${pics[k] ? '' : ' plain'}" data-id="${esc(o.id)}">${pics[k] ? `<span class="pic">${pics[k]}</span>` : ''}<b>${esc(o.text)}</b></button>`).join('')}</div>
       <div id="fb" aria-live="polite"></div></section>`;
-    const ask_ = () => say({ path: q.audio, text: q.prompt, rate: 0.9 });
+    const ask_ = () => say({ path: q.audio, text: q.prompt, rate: 1 });
     $('#hq').onclick = ask_;
     ask_();
     let busy = false;
@@ -226,10 +227,10 @@ export async function quiz(main, alive) {
         $$('.opt', main).forEach((x) => { x.disabled = true; });
         const lastOne = nextQ() < 0;
         fb.innerHTML = `<div class="fb ok"><div><h2>Đúng rồi!</h2>${q.explain_right ? `<p>${esc(q.explain_right)}</p>` : ''}</div><button class="btn dark big" id="go">${lastOne ? 'Hoàn thành' : 'Câu tiếp theo'}${ICON.next}</button></div>`;
-        if (q.audio_right || q.explain_right) say({ path: q.audio_right, text: q.explain_right, rate: 0.9 });
+        if (q.audio_right || q.explain_right) say({ path: q.audio_right, text: q.explain_right, rate: 1 });
         $('#go').onclick = () => { audio.stop(); show(); };
       } else {
-        const text = q.explain_wrong[choice], play = () => say({ path: q.explain_audio?.[choice], text, rate: 0.9 });
+        const text = q.explain_wrong[choice], play = () => say({ path: q.explain_audio?.[choice], text, rate: 1 });
         b.classList.add('tried'); $$('.opt', main).forEach((x) => { x.disabled = true; });
         fb.innerHTML = `<div class="fb"><h2>Cùng nhớ lại nhé!</h2><p>${esc(text)}</p><div class="row"><button class="btn primary big" id="re">${ICON.again}Chọn lại</button><button class="btn ghost big" id="he">${ICON.play}Nghe giải thích</button></div></div>`;
         play();

@@ -19,6 +19,7 @@
       "img": "bo",
       "image": "images/bo.svg",
       "audio": "audio/bo.mp3",
+      "audio_slow": "audio/bo_cham.mp3",
       "audio_example": "audio/bo_cau.mp3",
       "ethnic_meaning": "",
       "ethnic_audio": ""
@@ -31,6 +32,7 @@
       "img": "me",
       "image": "images/me.svg",
       "audio": "audio/me.mp3",
+      "audio_slow": "audio/me_cham.mp3",
       "audio_example": "audio/me_cau.mp3",
       "ethnic_meaning": "",
       "ethnic_audio": ""
@@ -43,6 +45,7 @@
       "img": "ong",
       "image": "images/ong.svg",
       "audio": "audio/ong.mp3",
+      "audio_slow": "audio/ong_cham.mp3",
       "audio_example": "audio/ong_cau.mp3",
       "ethnic_meaning": "",
       "ethnic_audio": ""
@@ -55,6 +58,7 @@
       "img": "ba",
       "image": "images/ba.svg",
       "audio": "audio/ba.mp3",
+      "audio_slow": "audio/ba_cham.mp3",
       "audio_example": "audio/ba_cau.mp3",
       "ethnic_meaning": "",
       "ethnic_audio": ""
@@ -67,6 +71,7 @@
       "img": "anh",
       "image": "images/anh.svg",
       "audio": "audio/anh.mp3",
+      "audio_slow": "audio/anh_cham.mp3",
       "audio_example": "audio/anh_cau.mp3",
       "ethnic_meaning": "",
       "ethnic_audio": ""
@@ -79,6 +84,7 @@
       "img": "chi",
       "image": "images/chi.svg",
       "audio": "audio/chi.mp3",
+      "audio_slow": "audio/chi_cham.mp3",
       "audio_example": "audio/chi_cau.mp3",
       "ethnic_meaning": "",
       "ethnic_audio": ""
@@ -111,8 +117,8 @@
       "explain_right": "Người phụ nữ sinh ra em là mẹ.",
       "audio_right": "audio/q1_dung.mp3",
       "explain_wrong": {
-        "a": "Bố là người đàn ông trong gia đình. Mẹ là người phụ nữ sinh ra em. Em chọn lại nhé.",
-        "c": "Anh là con trai, sinh trước em. Người phụ nữ sinh ra em là mẹ. Em chọn lại nhé."
+        "a": "Bố là người đàn ông trong gia đình. Mẹ là người phụ nữ sinh ra em. Em hãy chọn lại.",
+        "c": "Anh là con trai, sinh trước em. Người phụ nữ sinh ra em là mẹ. Em hãy chọn lại."
       },
       "explain_audio": {
         "a": "audio/q1_a.mp3",
@@ -146,8 +152,8 @@
       "explain_right": "Bố của bố, em gọi là ông.",
       "audio_right": "audio/q2_dung.mp3",
       "explain_wrong": {
-        "b": "Bà là mẹ của bố. Bố của bố là ông. Em chọn lại nhé.",
-        "c": "Chị là con gái, sinh trước em. Bố của bố là ông. Em chọn lại nhé."
+        "b": "Bà là mẹ của bố. Bố của bố là ông. Em hãy chọn lại.",
+        "c": "Chị là con gái, sinh trước em. Bố của bố là ông. Em hãy chọn lại."
       },
       "explain_audio": {
         "b": "audio/q2_b.mp3",
@@ -181,8 +187,8 @@
       "explain_right": "Con gái của bố mẹ, sinh trước em, em gọi là chị.",
       "audio_right": "audio/q3_dung.mp3",
       "explain_wrong": {
-        "b": "Bà là mẹ của bố hoặc mẹ của mẹ. Con gái sinh trước em là chị. Em chọn lại nhé.",
-        "c": "Mẹ là người sinh ra em. Con gái sinh trước em là chị. Em chọn lại nhé."
+        "b": "Bà là mẹ của bố hoặc mẹ của mẹ. Con gái sinh trước em là chị. Em hãy chọn lại.",
+        "c": "Mẹ là người sinh ra em. Con gái sinh trước em là chị. Em hãy chọn lại."
       },
       "explain_audio": {
         "b": "audio/q3_b.mp3",

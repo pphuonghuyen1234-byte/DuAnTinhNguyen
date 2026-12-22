@@ -33,10 +33,10 @@ for (const id of (await readdir(join(PUB, 'sample-lessons'))).sort()) {
     schema_version: '1.0', bundle_id: lesson.bundle_id, bundle_version: old.bundle_version || '1.0.0', created_at: old.created_at || new Date().toISOString().slice(0, 10),
     title: lesson.title, subject: lesson.subject, grade: lesson.grade, language: 'vi', estimated_minutes: lesson.estimated_minutes, files,
     qa: old.qa || { reviewed_by_teacher: false, reviewed_by_native_speaker: false, notes: 'Bản nháp, chưa duyệt chính thức. Giọng đọc là giọng máy, cần thu âm lại.' },
-    license: old.license || { images: 'Hình vẽ của dự án Bản Sáng', audio: 'Giọng tổng hợp Piper: vi_VN-vais1000-medium (CC BY 4.0), en_US-ljspeech-medium (public domain)' },
+    license: old.license || { images: 'Hình vẽ của dự án Bản Sáng', audio: 'Giọng tổng hợp Supertonic 3 (Supertone Inc.), giọng nữ số 1' },
   };
   await writeFile(join(dir, 'manifest.json'), JSON.stringify(m, null, 2) + '\n');
-  ids.push(id);
+  ids.push({ id, version: m.bundle_version });
   console.log(`${id}: ${files.length} tệp, ${(files.reduce((n, f) => n + f.size_bytes, 0) / 1024).toFixed(0)} KB`);
 }
 

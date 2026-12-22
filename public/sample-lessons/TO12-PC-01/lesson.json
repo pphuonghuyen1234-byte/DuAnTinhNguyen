@@ -19,6 +19,7 @@
       "img": "c21",
       "image": "images/c21.svg",
       "audio": "audio/c21.mp3",
+      "audio_slow": "audio/c21_cham.mp3",
       "audio_example": "audio/c21_cau.mp3",
       "ethnic_meaning": "",
       "ethnic_audio": ""
@@ -31,6 +32,7 @@
       "img": "c32",
       "image": "images/c32.svg",
       "audio": "audio/c32.mp3",
+      "audio_slow": "audio/c32_cham.mp3",
       "audio_example": "audio/c32_cau.mp3",
       "ethnic_meaning": "",
       "ethnic_audio": ""
@@ -43,6 +45,7 @@
       "img": "c42",
       "image": "images/c42.svg",
       "audio": "audio/c42.mp3",
+      "audio_slow": "audio/c42_cham.mp3",
       "audio_example": "audio/c42_cau.mp3",
       "ethnic_meaning": "",
       "ethnic_audio": ""
@@ -55,6 +58,7 @@
       "img": "c43",
       "image": "images/c43.svg",
       "audio": "audio/c43.mp3",
+      "audio_slow": "audio/c43_cham.mp3",
       "audio_example": "audio/c43_cau.mp3",
       "ethnic_meaning": "",
       "ethnic_audio": ""
@@ -67,6 +71,7 @@
       "img": "c53",
       "image": "images/c53.svg",
       "audio": "audio/c53.mp3",
+      "audio_slow": "audio/c53_cham.mp3",
       "audio_example": "audio/c53_cau.mp3",
       "ethnic_meaning": "",
       "ethnic_audio": ""
@@ -79,6 +84,7 @@
       "img": "c64",
       "image": "images/c64.svg",
       "audio": "audio/c64.mp3",
+      "audio_slow": "audio/c64_cham.mp3",
       "audio_example": "audio/c64_cau.mp3",
       "ethnic_meaning": "",
       "ethnic_audio": ""
@@ -109,8 +115,8 @@
       "explain_right": "Ba cộng hai bằng năm.",
       "audio_right": "audio/q1_dung.mp3",
       "explain_wrong": {
-        "a": "Mình đếm tiếp từ ba: bốn, năm. Vậy ba cộng hai bằng năm. Em chọn lại nhé.",
-        "c": "Mình đếm tiếp từ ba: bốn, năm. Vậy ba cộng hai bằng năm. Em chọn lại nhé."
+        "a": "Mình đếm tiếp từ ba: bốn, năm. Vậy ba cộng hai bằng năm. Em hãy chọn lại.",
+        "c": "Mình đếm tiếp từ ba: bốn, năm. Vậy ba cộng hai bằng năm. Em hãy chọn lại."
       },
       "explain_audio": {
         "a": "audio/q1_a.mp3",
@@ -142,8 +148,8 @@
       "explain_right": "Bốn cộng ba bằng bảy.",
       "audio_right": "audio/q2_dung.mp3",
       "explain_wrong": {
-        "b": "Mình đếm tiếp từ bốn: năm, sáu, bảy. Vậy bốn cộng ba bằng bảy. Em chọn lại nhé.",
-        "c": "Mình đếm tiếp từ bốn: năm, sáu, bảy. Vậy bốn cộng ba bằng bảy. Em chọn lại nhé."
+        "b": "Mình đếm tiếp từ bốn: năm, sáu, bảy. Vậy bốn cộng ba bằng bảy. Em hãy chọn lại.",
+        "c": "Mình đếm tiếp từ bốn: năm, sáu, bảy. Vậy bốn cộng ba bằng bảy. Em hãy chọn lại."
       },
       "explain_audio": {
         "b": "audio/q2_b.mp3",
@@ -175,8 +181,8 @@
       "explain_right": "Sáu cộng bốn bằng mười.",
       "audio_right": "audio/q3_dung.mp3",
       "explain_wrong": {
-        "a": "Mình đếm tiếp từ sáu: bảy, tám, chín, mười. Vậy sáu cộng bốn bằng mười. Em chọn lại nhé.",
-        "b": "Mình đếm tiếp từ sáu: bảy, tám, chín, mười. Vậy sáu cộng bốn bằng mười. Em chọn lại nhé."
+        "a": "Mình đếm tiếp từ sáu: bảy, tám, chín, mười. Vậy sáu cộng bốn bằng mười. Em hãy chọn lại.",
+        "b": "Mình đếm tiếp từ sáu: bảy, tám, chín, mười. Vậy sáu cộng bốn bằng mười. Em hãy chọn lại."
       },
       "explain_audio": {
         "a": "audio/q3_a.mp3",

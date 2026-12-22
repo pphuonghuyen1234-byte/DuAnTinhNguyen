@@ -53,7 +53,7 @@ function checkLesson(l, m, listed) {
     const w = `vocabulary[${i}]`;
     need(isStr(v?.id) && isStr(v.word) && isStr(v.meaning), `${w} cần id, word, meaning`);
     need(!ids.has('v' + v.id), `${w} trùng id`); ids.add('v' + v.id);
-    ref(v.image, w); ref(v.audio, w); ref(v.audio_example, w); ref(v.ethnic_audio, w);
+    ref(v.image, w); ref(v.audio, w); ref(v.audio_slow, w); ref(v.audio_example, w); ref(v.ethnic_audio, w);
   });
   l.questions.forEach((q, i) => {
     const w = `questions[${i}]`;

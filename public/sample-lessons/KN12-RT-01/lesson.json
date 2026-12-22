@@ -19,6 +19,7 @@
       "img": "uot",
       "image": "images/uot.svg",
       "audio": "audio/uot.mp3",
+      "audio_slow": "audio/uot_cham.mp3",
       "audio_example": "audio/uot_cau.mp3",
       "ethnic_meaning": "",
       "ethnic_audio": ""
@@ -31,6 +32,7 @@
       "img": "xa",
       "image": "images/xa.svg",
       "audio": "audio/xa.mp3",
+      "audio_slow": "audio/xa_cham.mp3",
       "audio_example": "audio/xa_cau.mp3",
       "ethnic_meaning": "",
       "ethnic_audio": ""
@@ -43,6 +45,7 @@
       "img": "cha",
       "image": "images/cha.svg",
       "audio": "audio/cha.mp3",
+      "audio_slow": "audio/cha_cham.mp3",
       "audio_example": "audio/cha_cau.mp3",
       "ethnic_meaning": "",
       "ethnic_audio": ""
@@ -55,6 +58,7 @@
       "img": "xar",
       "image": "images/xar.svg",
       "audio": "audio/xar.mp3",
+      "audio_slow": "audio/xar_cham.mp3",
       "audio_example": "audio/xar_cau.mp3",
       "ethnic_meaning": "",
       "ethnic_audio": ""
@@ -67,6 +71,7 @@
       "img": "lau",
       "image": "images/lau.svg",
       "audio": "audio/lau.mp3",
+      "audio_slow": "audio/lau_cham.mp3",
       "audio_example": "audio/lau_cau.mp3",
       "ethnic_meaning": "",
       "ethnic_audio": ""
@@ -79,6 +84,7 @@
       "img": "an",
       "image": "images/an.svg",
       "audio": "audio/an.mp3",
+      "audio_slow": "audio/an_cham.mp3",
       "audio_example": "audio/an_cau.mp3",
       "ethnic_meaning": "",
       "ethnic_audio": ""
@@ -111,8 +117,8 @@
       "explain_right": "Làm ướt tay xong, em lấy xà phòng.",
       "audio_right": "audio/q1_dung.mp3",
       "explain_wrong": {
-        "a": "Lau khô là bước cuối cùng. Sau khi làm ướt tay, mình lấy xà phòng. Em chọn lại nhé.",
-        "c": "Tay mới ướt thì chưa sạch. Mình lấy xà phòng trước đã. Em chọn lại nhé."
+        "a": "Lau khô là bước cuối cùng. Sau khi làm ướt tay, mình lấy xà phòng. Em hãy chọn lại.",
+        "c": "Tay mới ướt thì chưa sạch. Mình lấy xà phòng trước đã. Em hãy chọn lại."
       },
       "explain_audio": {
         "a": "audio/q1_a.mp3",
@@ -143,8 +149,8 @@
       "explain_right": "Em chà tay ít nhất hai mươi giây.",
       "audio_right": "audio/q2_dung.mp3",
       "explain_wrong": {
-        "a": "Năm giây thì nhanh quá, tay chưa sạch. Mình chà ít nhất hai mươi giây. Em chọn lại nhé.",
-        "b": "Mười giây vẫn còn ngắn. Mình chà ít nhất hai mươi giây. Em chọn lại nhé."
+        "a": "Năm giây thì nhanh quá, tay chưa sạch. Mình chà ít nhất hai mươi giây. Em hãy chọn lại.",
+        "b": "Mười giây vẫn còn ngắn. Mình chà ít nhất hai mươi giây. Em hãy chọn lại."
       },
       "explain_audio": {
         "a": "audio/q2_a.mp3",
@@ -173,7 +179,7 @@
       "explain_right": "Em rửa tay trước khi ăn và sau khi đi vệ sinh.",
       "audio_right": "audio/q3_dung.mp3",
       "explain_wrong": {
-        "b": "Tay đã sạch và khô thì chưa cần rửa ngay. Trước khi ăn, mình luôn rửa tay. Em chọn lại nhé."
+        "b": "Tay đã sạch và khô thì chưa cần rửa ngay. Trước khi ăn, mình luôn rửa tay. Em hãy chọn lại."
       },
       "explain_audio": {
         "b": "audio/q3_b.mp3"

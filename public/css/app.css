@@ -66,6 +66,10 @@ a{color:var(--leaf)}
 .sj-top{display:flex;align-items:center;gap:16px;margin-bottom:14px}.sj-ic svg{display:block;width:76px;height:76px}.sj-top h2{flex:1;font-size:28px}.small-round.btn.round{width:54px;height:54px;background:#fff}
 .sj-go{width:100%;justify-content:space-between;text-align:left;min-height:66px;font-size:21px;margin-top:10px;border-radius:18px;background:var(--moss);color:#fff}.sj-go:hover{background:#1C4338}.sj-go small{display:block;font-size:16px;font-weight:400;color:#CFE0D8}.sj-go em{font-style:normal;font-size:16px;background:#fff;color:#1F6656;border-radius:99px;padding:4px 12px;white-space:nowrap}
 
+/* loa sáng lên khi đang phát */
+.speaking #hear .ic,.speaking #hq .ic,.speaking #he .ic{animation:talk .5s infinite alternate}
+@keyframes talk{to{transform:scale(1.18)}}
+
 /* học và bài tập */
 .steps{display:flex;gap:8px;justify-content:center;margin-bottom:18px}.steps i{width:44px;height:10px;border-radius:6px;background:var(--line)}.steps .done{background:var(--leaf)}.steps .now{background:var(--amber)}
 .flash{display:grid;grid-template-columns:minmax(220px,5fr) 7fr;gap:32px;align-items:center;background:#fff;border-radius:24px;padding:24px;margin-bottom:20px}

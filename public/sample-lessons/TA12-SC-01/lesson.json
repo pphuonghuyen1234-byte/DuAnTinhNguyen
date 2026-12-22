@@ -21,6 +21,7 @@
       "img": "book",
       "image": "images/book.svg",
       "audio": "audio/book.mp3",
+      "audio_slow": "audio/book_cham.mp3",
       "audio_example": "audio/book_cau.mp3",
       "ethnic_meaning": "",
       "ethnic_audio": ""
@@ -35,6 +36,7 @@
       "img": "pencil",
       "image": "images/pencil.svg",
       "audio": "audio/pencil.mp3",
+      "audio_slow": "audio/pencil_cham.mp3",
       "audio_example": "audio/pencil_cau.mp3",
       "ethnic_meaning": "",
       "ethnic_audio": ""
@@ -49,6 +51,7 @@
       "img": "ruler",
       "image": "images/ruler.svg",
       "audio": "audio/ruler.mp3",
+      "audio_slow": "audio/ruler_cham.mp3",
       "audio_example": "audio/ruler_cau.mp3",
       "ethnic_meaning": "",
       "ethnic_audio": ""
@@ -63,6 +66,7 @@
       "img": "bag",
       "image": "images/bag.svg",
       "audio": "audio/bag.mp3",
+      "audio_slow": "audio/bag_cham.mp3",
       "audio_example": "audio/bag_cau.mp3",
       "ethnic_meaning": "",
       "ethnic_audio": ""
@@ -77,6 +81,7 @@
       "img": "board",
       "image": "images/board.svg",
       "audio": "audio/board.mp3",
+      "audio_slow": "audio/board_cham.mp3",
       "audio_example": "audio/board_cau.mp3",
       "ethnic_meaning": "",
       "ethnic_audio": ""
@@ -91,6 +96,7 @@
       "img": "scissors",
       "image": "images/scissors.svg",
       "audio": "audio/scissors.mp3",
+      "audio_slow": "audio/scissors_cham.mp3",
       "audio_example": "audio/scissors_cau.mp3",
       "ethnic_meaning": "",
       "ethnic_audio": ""
@@ -123,8 +129,8 @@
       "explain_right": "This is a pencil.",
       "audio_right": "audio/q1_dung.mp3",
       "explain_wrong": {
-        "a": "Đây là cái thước, tiếng Anh là ruler. Em tìm lại nhé: pencil.",
-        "c": "Đây là quyển sách, tiếng Anh là book. Em tìm lại nhé: pencil."
+        "a": "Đây là cái thước, tiếng Anh là ruler. Em hãy tìm: pencil.",
+        "c": "Đây là quyển sách, tiếng Anh là book. Em hãy tìm: pencil."
       },
       "explain_audio": {
         "a": "audio/q1_a.mp3",
@@ -158,8 +164,8 @@
       "explain_right": "This is a school bag.",
       "audio_right": "audio/q2_dung.mp3",
       "explain_wrong": {
-        "b": "Đây là cái bảng, tiếng Anh là board. Em tìm lại nhé: school bag.",
-        "c": "Đây là cái kéo, tiếng Anh là scissors. Em tìm lại nhé: school bag."
+        "b": "Đây là cái bảng, tiếng Anh là board. Em hãy tìm: school bag.",
+        "c": "Đây là cái kéo, tiếng Anh là scissors. Em hãy tìm: school bag."
       },
       "explain_audio": {
         "b": "audio/q2_b.mp3",
@@ -193,8 +199,8 @@
       "explain_right": "This is a ruler.",
       "audio_right": "audio/q3_dung.mp3",
       "explain_wrong": {
-        "a": "Đây là quyển sách, tiếng Anh là book. Em tìm lại nhé: ruler.",
-        "b": "Đây là cái kéo, tiếng Anh là scissors. Em tìm lại nhé: ruler."
+        "a": "Đây là quyển sách, tiếng Anh là book. Em hãy tìm: ruler.",
+        "b": "Đây là cái kéo, tiếng Anh là scissors. Em hãy tìm: ruler."
       },
       "explain_audio": {
         "a": "audio/q3_a.mp3",

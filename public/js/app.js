@@ -1,7 +1,7 @@
 // Khởi động, định tuyến và thanh trạng thái.
 import { $, ask, toast, esc } from './util.js';
 import * as db from './db.js';
-import { validateBundle } from './bundle.js';
+import { validateBundle, cmpVersion } from './bundle.js';
 import { stop as stopAudio } from './audio.js';
 import { home, choose, learn, quiz, leaveStudent, inSession } from './student.js';
 import { teacher, lockTeacher } from './teacher.js';
@@ -47,12 +47,15 @@ export async function fetchSample(id) {
   return validateBundle(entries);
 }
 
-export const sampleIds = async () => (await fetch(SAMPLES + 'index.json')).json();
+const sampleIndex = async () => (await fetch(SAMPLES + 'index.json')).json();
+export const sampleIds = async () => (await sampleIndex()).map((x) => x.id);
 /** Nạp các bài mẫu chưa từng có trên máy này. Bài giáo viên đã xóa thì không tự quay lại. */
 export async function seedSamples(force = false) {
-  const seeded = (await db.meta('seeded')) || [], have = new Set((await db.all('lessons')).map((l) => l.bundle_id));
-  for (const id of await sampleIds()) {
-    if (have.has(id) || (!force && seeded.includes(id))) continue;
+  const seeded = (await db.meta('seeded')) || [], have = new Map((await db.all('lessons')).map((l) => [l.bundle_id, l]));
+  for (const { id, version } of await sampleIndex()) {
+    const old = have.get(id);
+    // Bài mẫu cũ thì tự thay bằng bản mới; bài giáo viên nạp qua USB hoặc LAN thì không đụng tới.
+    if (old ? old.source !== 'Bài mẫu' || cmpVersion(old.bundle_version, version) >= 0 : !force && seeded.includes(id)) continue;
     await db.saveLesson(await fetchSample(id), 'Bài mẫu');
     if (!seeded.includes(id)) { seeded.push(id); await db.setMeta('seeded', seeded); }
   }
