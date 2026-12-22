@@ -14,7 +14,7 @@
     {
       "id": "bo",
       "word": "bố",
-      "meaning": "Người đàn ông cùng mẹ sinh ra em.",
+      "meaning": "Có nơi gọi là ba, cha.",
       "example": "Bố bế em.",
       "img": "bo",
       "image": "images/bo.svg",
@@ -27,7 +27,7 @@
     {
       "id": "me",
       "word": "mẹ",
-      "meaning": "Người phụ nữ sinh ra em.",
+      "meaning": "Có nơi gọi là má, u.",
       "example": "Mẹ ôm em.",
       "img": "me",
       "image": "images/me.svg",
@@ -94,7 +94,7 @@
     {
       "id": "q1",
       "type": "single_choice",
-      "prompt": "Người phụ nữ sinh ra em là ai?",
+      "prompt": "Ai là mẹ?",
       "audio": "audio/q1.mp3",
       "options": [
         {
@@ -111,60 +111,74 @@
           "id": "c",
           "text": "anh",
           "image": "images/anh.svg"
+        },
+        {
+          "id": "d",
+          "text": "bà",
+          "image": "images/ba.svg"
         }
       ],
       "correct": "b",
-      "explain_right": "Người phụ nữ sinh ra em là mẹ.",
+      "explain_right": "Đây là mẹ.",
       "audio_right": "audio/q1_dung.mp3",
       "explain_wrong": {
-        "a": "Bố là người đàn ông trong gia đình. Mẹ là người phụ nữ sinh ra em. Em hãy chọn lại.",
-        "c": "Anh là con trai, sinh trước em. Người phụ nữ sinh ra em là mẹ. Em hãy chọn lại."
+        "a": "Đây là bố. Em tìm mẹ nhé!",
+        "c": "Đây là anh. Em tìm mẹ nhé!",
+        "d": "Đây là bà. Em tìm mẹ nhé!"
       },
       "explain_audio": {
         "a": "audio/q1_a.mp3",
-        "c": "audio/q1_c.mp3"
+        "c": "audio/q1_c.mp3",
+        "d": "audio/q1_d.mp3"
       },
-      "teacher_tip": "Cho học sinh chỉ vào hình mẹ và nói: “Đây là mẹ.” Lưu ý em nào không ở cùng mẹ, có thể đổi sang người chăm sóc em."
+      "teacher_tip": "Cho học sinh chỉ hình và nói: “Đây là mẹ.” Lưu ý em không ở cùng mẹ, có thể hỏi về người chăm sóc em."
     },
     {
       "id": "q2",
       "type": "single_choice",
-      "prompt": "Bố của bố, em gọi là gì?",
+      "prompt": "Ai là ông?",
       "audio": "audio/q2.mp3",
       "options": [
         {
           "id": "a",
-          "text": "ông",
-          "image": "images/ong.svg"
-        },
-        {
-          "id": "b",
           "text": "bà",
           "image": "images/ba.svg"
         },
         {
+          "id": "b",
+          "text": "bố",
+          "image": "images/bo.svg"
+        },
+        {
           "id": "c",
+          "text": "ông",
+          "image": "images/ong.svg"
+        },
+        {
+          "id": "d",
           "text": "chị",
           "image": "images/chi.svg"
         }
       ],
-      "correct": "a",
-      "explain_right": "Bố của bố, em gọi là ông.",
+      "correct": "c",
+      "explain_right": "Đây là ông.",
       "audio_right": "audio/q2_dung.mp3",
       "explain_wrong": {
-        "b": "Bà là mẹ của bố. Bố của bố là ông. Em hãy chọn lại.",
-        "c": "Chị là con gái, sinh trước em. Bố của bố là ông. Em hãy chọn lại."
+        "a": "Đây là bà. Em tìm ông nhé!",
+        "b": "Đây là bố. Em tìm ông nhé!",
+        "d": "Đây là chị. Em tìm ông nhé!"
       },
       "explain_audio": {
+        "a": "audio/q2_a.mp3",
         "b": "audio/q2_b.mp3",
-        "c": "audio/q2_c.mp3"
+        "d": "audio/q2_d.mp3"
       },
       "teacher_tip": "Đặt hai thẻ ông và bà cạnh nhau, đọc chậm từng từ rồi cho học sinh chỉ hình."
     },
     {
       "id": "q3",
       "type": "single_choice",
-      "prompt": "Con gái của bố mẹ, sinh trước em, em gọi là gì?",
+      "prompt": "Ai là chị?",
       "audio": "audio/q3.mp3",
       "options": [
         {
@@ -174,27 +188,34 @@
         },
         {
           "id": "b",
-          "text": "bà",
-          "image": "images/ba.svg"
+          "text": "mẹ",
+          "image": "images/me.svg"
         },
         {
           "id": "c",
-          "text": "mẹ",
-          "image": "images/me.svg"
+          "text": "anh",
+          "image": "images/anh.svg"
+        },
+        {
+          "id": "d",
+          "text": "bà",
+          "image": "images/ba.svg"
         }
       ],
       "correct": "a",
-      "explain_right": "Con gái của bố mẹ, sinh trước em, em gọi là chị.",
+      "explain_right": "Đây là chị.",
       "audio_right": "audio/q3_dung.mp3",
       "explain_wrong": {
-        "b": "Bà là mẹ của bố hoặc mẹ của mẹ. Con gái sinh trước em là chị. Em hãy chọn lại.",
-        "c": "Mẹ là người sinh ra em. Con gái sinh trước em là chị. Em hãy chọn lại."
+        "b": "Đây là mẹ. Em tìm chị nhé!",
+        "c": "Đây là anh. Em tìm chị nhé!",
+        "d": "Đây là bà. Em tìm chị nhé!"
       },
       "explain_audio": {
         "b": "audio/q3_b.mp3",
-        "c": "audio/q3_c.mp3"
+        "c": "audio/q3_c.mp3",
+        "d": "audio/q3_d.mp3"
       },
-      "teacher_tip": "Cho hai học sinh đứng cạnh nhau, hỏi ai sinh trước, rồi cùng gọi “chị” hoặc “anh”."
+      "teacher_tip": "Đặt hai thẻ anh và chị cạnh nhau. Hỏi: “Nhà em có anh hay chị không?” Em nào không có thì gọi một bạn lớn hơn ở trường."
     }
   ],
   "pdf_fallback": "pdf/TV12-GD-01_A4.pdf"

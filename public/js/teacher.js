@@ -7,6 +7,7 @@ import * as lan from './lan.js';
 import { forget } from './audio.js';
 import { state, loadLessons, setSyncing, fetchSample, sampleIds, seedSamples, render } from './app.js';
 import { allSubjects, subjectOf } from './subjects.js';
+import { playAll } from './student.js';
 
 let unlocked = false, tab = 'nap', since = 0, hub = null, hubCode = '', picked = '';
 export const lockTeacher = () => { unlocked = false; hubCode = ''; };
@@ -47,7 +48,7 @@ async function paneLoad(el, alive) {
       <div id="zipres" aria-live="polite"></div></div></div>
     <div class="card"><h2>Bài trong máy</h2>${lessons.length ? `<ul class="lessons">${lessons.map((l) => `<li><div><b>${esc(subjectOf(l.lesson).name)}: ${esc(l.lesson.title)}</b><span>${esc(l.bundle_id)}, bản ${esc(l.bundle_version)}, nạp từ ${esc(l.source)} lúc ${fmtDate(l.imported_at)}</span>
       <span class="${l.manifest.qa.reviewed_by_teacher ? 'good' : 'warn'}">${l.manifest.qa.reviewed_by_teacher ? 'Giáo viên đã duyệt' : 'Bản nháp, chưa có giáo viên duyệt'}</span></div>
-      <div class="row">${l.lesson.pdf_fallback ? `<button class="btn small ghost" data-pdf="${esc(l.bundle_id)}">Bản PDF A4</button>` : ''}<button class="btn small ghost" data-del="${esc(l.bundle_id)}">Xóa</button></div></li>`).join('')}</ul>` : '<p>Chưa có bài nào. Hãy chọn file .zip hoặc nạp lại bài mẫu.</p>'}${samples.some((i) => !lessons.find((l) => l.bundle_id === i)) ? '<button class="btn small ghost" id="reseed">Nạp lại bài mẫu còn thiếu</button>' : ''}</div>`;
+      <div class="row">${l.lesson.pdf_fallback ? `<button class="btn small ghost" data-pdf="${esc(l.bundle_id)}">Bản PDF A4</button>` : ''}<button class="btn small ghost" data-all="${esc(l.bundle_id)}">Cho cả lớp nghe</button><button class="btn small ghost" data-del="${esc(l.bundle_id)}">Xóa</button></div></li>`).join('')}</ul>` : '<p>Chưa có bài nào. Hãy chọn file .zip hoặc nạp lại bài mẫu.</p>'}${samples.some((i) => !lessons.find((l) => l.bundle_id === i)) ? '<button class="btn small ghost" id="reseed">Nạp lại bài mẫu còn thiếu</button>' : ''}</div>`;
   const again = () => paneLoad(el, alive);
   const log = (t, bad) => { const li = document.createElement('li'); li.textContent = t; if (bad) li.className = 'bad'; $('#lanlog')?.append(li); };
 
@@ -88,6 +89,7 @@ async function paneLoad(el, alive) {
     const l = lessons.find((x) => x.bundle_id === b.dataset.pdf), blob = await db.lessonFile(l.bundle_id, l.lesson.pdf_fallback);
     if (blob) download(blob, l.lesson.pdf_fallback.split('/').pop());
   }; });
+  $$('[data-all]', el).forEach((b) => { b.onclick = () => playAll(el, alive, lessons.find((x) => x.bundle_id === b.dataset.all), () => render()); });
   $$('[data-del]', el).forEach((b) => { b.onclick = async () => {
     if (!(await ask({ title: `Xóa bài ${b.dataset.del}?`, body: 'Bài sẽ biến mất khỏi máy này. Kết quả của học sinh vẫn được giữ.', ok: 'Xóa bài', danger: true }))) return;
     await db.deleteLesson(b.dataset.del); forget(b.dataset.del); await loadLessons(); again();

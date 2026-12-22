@@ -3,7 +3,7 @@ import { $, $$, esc, uid, toast } from './util.js';
 import * as db from './db.js';
 import * as audio from './audio.js';
 import { ANIMALS } from './animals.js';
-import { state, go, paintBar, keepAwake } from './app.js';
+import { state, go, paintBar, keepAwake, dots } from './app.js';
 import { quietPush } from './lan.js';
 import { allSubjects, subjectOf } from './subjects.js';
 
@@ -82,9 +82,8 @@ export async function home(main, alive) {
   if (!alive()) return;
   main.innerHTML = `<section class="home">
     <h1>Chọn thẻ hình của em</h1>
-    <p class="lead">Chạm vào con vật của em để bắt đầu học.</p>
-    ${groups > 1 ? `<div class="tabs center" role="group" aria-label="Nhóm thẻ">${GROUPS.slice(0, groups).map((g, i) => `<button class="tab g${i}" aria-pressed="${i === group}" data-g="${i}">Nhóm ${g}</button>`).join('')}</div>` : ''}
-    <div class="animals g${group}">${ANIMALS.map((a, i) => `<button class="animal" data-code="${codeOf(group * 12 + i)}"><span class="pic">${a.svg}</span><b>${esc(a.name)}</b><small>${codeOf(group * 12 + i)}</small></button>`).join('')}</div>
+        ${groups > 1 ? `<div class="tabs center" role="group" aria-label="Nhóm thẻ">${GROUPS.slice(0, groups).map((g, i) => `<button class="tab g${i}" aria-pressed="${i === group}" data-g="${i}">Nhóm ${g}</button>`).join('')}</div>` : ''}
+    <div class="animals g${group}">${ANIMALS.map((a, i) => `<button class="animal" data-code="${codeOf(group * 12 + i)}"><span class="pic">${a.svg}</span><b>${esc(a.name)}</b><small>${+codeOf(group * 12 + i).slice(3)}</small></button>`).join('')}</div>
     ${state.lessons.length ? '' : '<p class="note bad">Máy chưa có bài học. Nhờ thầy cô mở Cổng giáo viên để nạp bài.</p>'}
     <nav class="foot"><a href="#/giao-vien">Cổng giáo viên</a><a href="#/gioi-thieu">Về Bản Sáng</a></nav>
   </section>`;
@@ -107,13 +106,24 @@ export async function choose(main, alive) {
   const done = new Set((await db.all('sessions')).filter((s) => s.student === state.student && s.completed && !s.demo && new Date(s.ts).toDateString() === today).map((s) => s.bundle_id));
   if (!alive()) return;
   const groups = allSubjects.map((s) => ({ s, list: state.lessons.filter((l) => subjectOf(l.lesson) === s) })).filter((g) => g.list.length);
-  main.innerHTML = `<section class="choose"><div class="hello"><span class="pic">${a.svg}</span><h1>Hôm nay em học gì?</h1></div>
-    <div class="subjects">${groups.map(({ s, list }, i) => `<div class="subject" data-i="${i}"><div class="sj-top"><span class="sj-ic">${s.icon}</span><h2>${esc(s.name)}</h2><button class="btn round small-round" data-say="${s.id}" aria-label="Nghe tên môn ${esc(s.name)}">${ICON.play}</button></div>
-      ${list.map((l) => `<button class="btn sj-go" data-id="${esc(l.bundle_id)}"><span>${esc(l.lesson.title)}${l.lesson.grade ? `<small>Lớp ${esc(l.lesson.grade)}</small>` : ''}</span>${done.has(l.bundle_id) ? '<em>Đã học</em>' : ICON.next}</button>`).join('')}</div>`).join('')}</div></section>`;
-  $('.hello .pic', main).style.background = a.bg;
-  $$('.subject', main).forEach((el) => { el.style.background = groups[el.dataset.i].s.bg; });
-  $$('[data-say]', main).forEach((b) => { if (b.dataset.say === 'khac') b.remove(); else b.onclick = () => audio.playApp(`audio/${b.dataset.say}.mp3`); });
-  $$('.sj-go', main).forEach((b) => { b.onclick = async () => { await startSession(state.lessons.find((l) => l.bundle_id === b.dataset.id)); go('#/hoc'); }; });
+  const star = '<i class="star" aria-label="Đã học">★</i>';
+  const open = async (l) => { await startSession(l); go('#/hoc'); };
+  const all = () => {
+    main.innerHTML = `<section class="choose"><h1>Em học gì nào?</h1><div class="tiles k${Math.min(groups.length, 5)}">${groups.map(({ s, list }, i) => `<button class="tile" data-i="${i}" data-subject="${s.id}">${s.icon}<b>${esc(s.name)}</b>${list.every((l) => done.has(l.bundle_id)) ? star : ''}</button>`).join('')}</div></section>`;
+    $$('.tile', main).forEach((el) => {
+      const g = groups[el.dataset.i];
+      el.style.background = g.s.bg;
+      el.onclick = () => (g.list.length === 1 ? open(g.list[0]) : lessonsOf(g));
+    });
+  };
+  // Môn có từ hai bài trở lên thì mới hiện thêm một bước chọn bài.
+  const lessonsOf = ({ s, list }) => {
+    if (s.id !== 'khac') audio.playApp(`audio/${s.id}.mp3`);
+    main.innerHTML = `<section class="choose"><h1>${esc(s.name)}</h1><div class="list">${list.map((l, i) => `<button class="tile" data-i="${i}" data-id="${esc(l.bundle_id)}"><b>${esc(l.lesson.title)}</b>${done.has(l.bundle_id) ? star : ''}</button>`).join('')}</div><div class="row center"><button class="btn round dark" id="up" aria-label="Chọn môn khác">${ICON.back}</button></div></section>`;
+    $$('.tile', main).forEach((el) => { el.style.background = s.bg; el.onclick = () => open(list[el.dataset.i]); });
+    $('#up').onclick = () => { audio.stop(); all(); };
+  };
+  all();
 }
 
 /* ---------- 3. Học thẻ ---------- */
@@ -122,42 +132,56 @@ export async function learn(main, alive) {
   audio.preload(L.bundle_id, [...words.flatMap((v) => [v.audio_slow || v.audio, v.audio_example]), ...L.questions.flatMap((q) => [q.audio, q.audio_right, ...Object.values(q.explain_audio || {})])]).catch(() => {});
   // Phần tiếng dân tộc chỉ hiện khi gói ghi rõ người bản ngữ đã duyệt.
   const ethnicOK = state.manifest?.qa?.reviewed_by_native_speaker === true;
-  let last = null;
   const show = async (i) => {
     P.word = Math.max(0, Math.min(words.length - 1, i));
     const v = words[P.word], lang = v.lang || 'vi', pic = await imgTag(v.image, v.word);
     if (!alive()) return;
-    const eth = ethnicOK && v.ethnic_meaning;
-    main.innerHTML = `<section class="learn">
-      <div class="steps" aria-label="Thẻ ${P.word + 1} trên ${words.length}">${words.map((w, k) => `<i class="${k === P.word ? 'now' : P.heard.includes(w.id) ? 'done' : ''}"></i>`).join('')}</div>
-      <div class="flash"><div class="pic">${pic}</div>
-        <div class="txt"><h1 class="word${v.word.length > 6 ? ' long' : ''}" lang="${esc(lang)}">${esc(v.word)}</h1>${v.phonetic ? `<p class="phon">${esc(v.phonetic)}</p>` : ''}<p class="mean">${esc(v.meaning)}</p>
-          ${eth ? `<p class="ethnic">${esc(v.ethnic_meaning)}${v.ethnic_audio ? ` <button class="btn small ghost" id="eth">${ICON.play}Nghe</button>` : ''}</p>` : ''}
-          ${v.example ? `<button class="example" id="ex">${ICON.play}<span>${esc(v.example)}</span></button>` : ''}
-          <div class="row"><button class="btn primary big" id="hear">${ICON.play}Nghe phát âm (0.7x)</button><button class="btn ghost big" id="again">${ICON.again}Nghe lại</button></div>
-        </div></div>
-      <div class="row between"><button class="btn ghost" id="prev" ${P.word ? '' : 'disabled'}>${ICON.back}Thẻ trước</button>
-        <button class="btn ghost" id="free">${ICON.ear}Nghe rảnh tay</button>
-        <button class="btn dark" id="next">${P.word === words.length - 1 ? 'Làm bài tập' : 'Thẻ tiếp theo'}${ICON.next}</button></div>
-    </section>`;
+    const eth = ethnicOK && v.ethnic_meaning, last = P.word === words.length - 1;
+    dots(words.map((w, k) => (k === P.word ? 'now' : P.heard.includes(w.id) ? 'done' : '')), `Thẻ ${P.word + 1} trên ${words.length}`);
+    main.innerHTML = `<section class="learn"><div class="card1">
+      <button class="pic" id="see" aria-label="Nghe từ ${esc(v.word)}">${pic}</button>
+      <div class="txt"><h1 class="word${v.word.length > 6 ? ' long' : ''}" lang="${esc(lang)}">${esc(v.word)}</h1>
+        ${lang === 'vi' ? '' : `<p class="mean">${esc(v.meaning)}</p>`}
+        ${eth ? `<p class="ethnic">${esc(v.ethnic_meaning)}${v.ethnic_audio ? ` <button class="btn small ghost" id="eth">${ICON.play}Nghe</button>` : ''}</p>` : ''}
+        ${v.example ? `<button class="example" id="ex" lang="${esc(lang)}">${esc(v.example)}</button>` : ''}
+        <div class="act"><button class="btn round dark" id="prev" aria-label="Thẻ trước" ${P.word ? '' : 'disabled'}>${ICON.back}</button>
+          <button class="btn round primary speaker" id="hear" aria-label="Nghe lại">${ICON.play}</button>
+          <button class="btn round dark" id="next" aria-label="${last ? 'Làm bài tập' : 'Thẻ tiếp theo'}">${ICON.next}</button></div></div></div></section>`;
+    const word = { path: v.audio, text: v.word, rate: 1, lang };
     const slow = { path: v.audio, slow: v.audio_slow, text: v.word, rate: 0.7, lang };
-    last = slow;
+    const sentence = { path: v.audio_example, text: v.example, rate: 1, lang };
+    const here = () => alive() && P.word === i0;
+    const i0 = P.word;
+    let taps = 0;
     const heard = async () => { if (!P.heard.includes(v.id)) P.heard.push(v.id); await touch(); await saveProgress(); };
-    $('#hear').onclick = () => { last = slow; say(slow); heard(); };
-    $('#again').onclick = () => { say(last); heard(); };
-    if ($('#ex')) $('#ex').onclick = () => { last = { path: v.audio_example, text: v.example, rate: 1, lang }; say(last); heard(); };
-    if ($('#eth')) $('#eth').onclick = () => say({ path: v.ethnic_audio, text: '' });
+    // Bấm loa lần đầu nghe thường, lần sau nghe chậm, rồi lặp lại.
+    $('#hear').onclick = $('#see').onclick = () => { taps++; say(taps % 2 ? word : slow); heard(); };
+    if ($('#ex')) $('#ex').onclick = () => { taps++; say(sentence); heard(); };
+    if ($('#eth')) $('#eth').onclick = () => { taps++; say({ path: v.ethnic_audio, text: '' }); };
     $('#prev').onclick = () => { audio.stop(); show(P.word - 1); };
     $('#next').onclick = async () => {
       audio.stop(); await touch(); await saveProgress();
-      if (P.word === words.length - 1) go('#/bai-tap'); else show(P.word + 1);
+      if (last) go('#/bai-tap'); else show(P.word + 1);
     };
-    $('#free').onclick = () => handsFree(main, alive, () => show(P.word));
+    // Mở thẻ là tự đọc từ rồi đọc câu; em bấm gì thì dừng phần tự đọc.
+    (async () => {
+      await audio.pause(250, here);
+      if (!here() || taps) return;
+      const ok = await audio.play({ bundle: L.bundle_id, ...word });
+      if (!ok || !v.example) return;
+      await audio.pause(500, () => here() && !taps);
+      if (here() && !taps) audio.play({ bundle: L.bundle_id, ...sentence });
+    })();
   };
   await show(P.word);
 }
 
-/** Tự đọc lần lượt các từ, nghỉ 2,5 giây sau mỗi từ để em nhắc lại. Lặp tới khi bấm Dừng. */
+/** Giáo viên mở cho cả lớp nghe: không gắn với thẻ học sinh nào, không ghi kết quả. */
+export async function playAll(main, alive, l, done) {
+  state.lesson = l.lesson; state.manifest = l.manifest;
+  await handsFree(main, alive, () => { state.lesson = null; done(); });
+}
+/** Tự đọc lần lượt các từ, nghỉ 2,5 giây sau mỗi từ để các em nhắc lại. Lặp tới khi bấm Dừng. */
 async function handsFree(main, alive, done) {
   const words = state.lesson.vocabulary;
   let on = true, lock = null;
@@ -186,9 +210,6 @@ async function handsFree(main, alive, done) {
         await audio.pause(2500, running);
         if (!running()) { lock?.release?.().catch(() => {}); return; }
       }
-      if (!ses) return;
-      if (!ses.progress.heard.includes(v.id)) { ses.progress.heard.push(v.id); await saveProgress(); }
-      await save();
     }
   }
 }
@@ -202,8 +223,8 @@ export async function quiz(main, alive) {
     if (i < 0) return finish();
     const q = L.questions[i], pics = await Promise.all(q.options.map((o) => o.image ? imgTag(o.image, '') : '')), hint = q.image ? await imgTag(q.image, '') : '';
     if (!alive()) return;
+    dots(L.questions.map((x, k) => (k === i ? 'now' : P.done.includes(x.id) ? 'done' : '')), `Câu ${i + 1} trên ${L.questions.length}`);
     main.innerHTML = `<section class="quiz">
-      <div class="steps" aria-label="Câu ${i + 1} trên ${L.questions.length}">${L.questions.map((x, k) => `<i class="${k === i ? 'now' : P.done.includes(x.id) ? 'done' : ''}"></i>`).join('')}</div>
       <div class="ask"><button class="btn primary round" id="hq" aria-label="Nghe câu hỏi">${ICON.play}</button><h1>${esc(q.prompt)}</h1></div>
       ${hint ? `<div class="qpic">${hint}</div>` : ''}
       <div class="opts n${q.options.length}">${q.options.map((o, k) => `<button class="opt${pics[k] ? '' : ' plain'}" data-id="${esc(o.id)}">${pics[k] ? `<span class="pic">${pics[k]}</span>` : ''}<b>${esc(o.text)}</b></button>`).join('')}</div>
@@ -226,16 +247,16 @@ export async function quiz(main, alive) {
         b.classList.add('right');
         $$('.opt', main).forEach((x) => { x.disabled = true; });
         const lastOne = nextQ() < 0;
-        fb.innerHTML = `<div class="fb ok"><div><h2>Đúng rồi!</h2>${q.explain_right ? `<p>${esc(q.explain_right)}</p>` : ''}</div><button class="btn dark big" id="go">${lastOne ? 'Hoàn thành' : 'Câu tiếp theo'}${ICON.next}</button></div>`;
+        fb.innerHTML = `<div class="fb ok"><p><b>Đúng rồi!</b>${q.explain_right ? ` ${esc(q.explain_right)}` : ''}</p><button class="btn round dark" id="go" aria-label="${lastOne ? 'Hoàn thành' : 'Câu tiếp theo'}">${ICON.next}</button></div>`;
         if (q.audio_right || q.explain_right) say({ path: q.audio_right, text: q.explain_right, rate: 1 });
         $('#go').onclick = () => { audio.stop(); show(); };
       } else {
+        // Đọc gợi ý, làm mờ hình vừa chọn; em chạm hình khác luôn, không phải bấm thêm nút.
         const text = q.explain_wrong[choice], play = () => say({ path: q.explain_audio?.[choice], text, rate: 1 });
-        b.classList.add('tried'); $$('.opt', main).forEach((x) => { x.disabled = true; });
-        fb.innerHTML = `<div class="fb"><h2>Cùng nhớ lại nhé!</h2><p>${esc(text)}</p><div class="row"><button class="btn primary big" id="re">${ICON.again}Chọn lại</button><button class="btn ghost big" id="he">${ICON.play}Nghe giải thích</button></div></div>`;
+        b.classList.add('tried'); b.disabled = true;
+        fb.innerHTML = `<div class="fb"><button class="btn round primary" id="he" aria-label="Nghe gợi ý">${ICON.play}</button><p>${esc(text)}</p></div>`;
         play();
         $('#he').onclick = play;
-        $('#re').onclick = () => { audio.stop(); fb.innerHTML = ''; $$('.opt', main).forEach((x) => { x.disabled = x.classList.contains('tried'); }); ask_(); };
       }
       fb.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
       busy = false;
@@ -246,8 +267,9 @@ export async function quiz(main, alive) {
     await db.clearProgress(state.student, L.bundle_id);
     const a = animalOf(state.student);
     if (!alive()) return;
-    main.innerHTML = `<section class="done"><div class="pic">${a.svg}</div><h1>Em đã học xong bài!</h1><p class="lead">${esc(subjectOf(L).name)}: ${esc(L.title)}</p>
-      <div class="row center"><button class="btn primary big" id="more">Học môn khác</button><button class="btn ghost big" id="hand">Trả máy cho bạn</button></div></section>`;
+    dots(L.questions.map(() => 'done'), 'Đã xong bài');
+    main.innerHTML = `<section class="done"><div class="pic">${a.svg}</div><h1>Em học xong rồi!</h1>
+      <div class="row center"><button class="btn primary big" id="more">Học tiếp</button><button class="btn ghost big" id="hand">Đưa máy cho bạn</button></div></section>`;
     $('.pic', main).style.background = a.bg;
     $('#hand').onclick = () => leaveStudent();
     $('#more').onclick = () => go('#/chon-bai');

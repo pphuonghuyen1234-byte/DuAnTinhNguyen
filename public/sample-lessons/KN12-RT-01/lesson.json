@@ -75,19 +75,6 @@
       "audio_example": "audio/lau_cau.mp3",
       "ethnic_meaning": "",
       "ethnic_audio": ""
-    },
-    {
-      "id": "an",
-      "word": "Trước khi ăn",
-      "meaning": "Rửa tay trước khi ăn và sau khi đi vệ sinh.",
-      "example": "Em rửa tay trước khi ăn.",
-      "img": "an",
-      "image": "images/an.svg",
-      "audio": "audio/an.mp3",
-      "audio_slow": "audio/an_cham.mp3",
-      "audio_example": "audio/an_cau.mp3",
-      "ethnic_meaning": "",
-      "ethnic_audio": ""
     }
   ],
   "questions": [

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "bundle_id": "TO12-PC-01",
-  "bundle_version": "1.2.0",
+  "bundle_version": "1.3.0",
   "created_at": "2026-12-22",
   "title": "Cộng trong phạm vi 10",
   "subject": "Toán",
@@ -229,13 +229,13 @@
       "path": "lesson.json",
       "type": "lesson",
       "size_bytes": 5719,
-      "sha256": "4ff13dbe9cf4bf45b2c7d625597a339d11fee5826d607a6585cdadbdee0bf72b"
+      "sha256": "b08732d1a4a701743a69a0ecb0832eedb48900d98ee3d85e6e3607c3f3756c71"
     },
     {
       "path": "pdf/TO12-PC-01_A4.pdf",
       "type": "pdf",
       "size_bytes": 74345,
-      "sha256": "fff19a648a656821f0b540e671b2081f6df0c17c844adf001552cdc3ec335cc2"
+      "sha256": "c58bf681d723cdb4041b3dcdbccf8e5198cda4ef2b225f92a22996b394706c36"
     }
   ],
   "qa": {

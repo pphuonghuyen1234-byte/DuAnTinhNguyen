@@ -1,6 +1,6 @@
 // Service worker: cache toàn bộ app shell + bài mẫu, ưu tiên cache để chạy không cần mạng.
 /* BUILD:START (npm run build tự ghi lại phần này) */
-const REV = 'd19ee89d8d52';
+const REV = '2957e25bb5cd';
 const FILES = [
  "./",
  "audio/ky-nang-song.mp3",
@@ -33,9 +33,6 @@ const FILES = [
  "js/util.js",
  "js/vendor/jszip.min.js",
  "manifest.json",
- "sample-lessons/KN12-RT-01/audio/an.mp3",
- "sample-lessons/KN12-RT-01/audio/an_cau.mp3",
- "sample-lessons/KN12-RT-01/audio/an_cham.mp3",
  "sample-lessons/KN12-RT-01/audio/cha.mp3",
  "sample-lessons/KN12-RT-01/audio/cha_cau.mp3",
  "sample-lessons/KN12-RT-01/audio/cha_cham.mp3",
@@ -170,14 +167,17 @@ const FILES = [
  "sample-lessons/TV12-GD-01/audio/q1.mp3",
  "sample-lessons/TV12-GD-01/audio/q1_a.mp3",
  "sample-lessons/TV12-GD-01/audio/q1_c.mp3",
+ "sample-lessons/TV12-GD-01/audio/q1_d.mp3",
  "sample-lessons/TV12-GD-01/audio/q1_dung.mp3",
  "sample-lessons/TV12-GD-01/audio/q2.mp3",
+ "sample-lessons/TV12-GD-01/audio/q2_a.mp3",
  "sample-lessons/TV12-GD-01/audio/q2_b.mp3",
- "sample-lessons/TV12-GD-01/audio/q2_c.mp3",
+ "sample-lessons/TV12-GD-01/audio/q2_d.mp3",
  "sample-lessons/TV12-GD-01/audio/q2_dung.mp3",
  "sample-lessons/TV12-GD-01/audio/q3.mp3",
  "sample-lessons/TV12-GD-01/audio/q3_b.mp3",
  "sample-lessons/TV12-GD-01/audio/q3_c.mp3",
+ "sample-lessons/TV12-GD-01/audio/q3_d.mp3",
  "sample-lessons/TV12-GD-01/audio/q3_dung.mp3",
  "sample-lessons/TV12-GD-01/images/anh.svg",
  "sample-lessons/TV12-GD-01/images/ba.svg",

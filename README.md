@@ -105,7 +105,7 @@ ban-sang/
 1. Sửa tệp trong `public/sample-lessons/<mã bài>/`, tăng `bundle_version` trong `manifest.json`.
 2. Chạy `npm run build` để tính lại sha256 và danh sách cache. **Sửa bất cứ tệp nào trong `public/` cũng cần chạy lệnh này**, nếu không máy đã cài sẽ không nhận bản mới.
 3. App tự nạp bài mẫu mới (mã chưa từng có trên máy). Bài đã có thì nạp bản mới bằng ZIP hoặc LAN.
-4. Trong `lesson.json`, `subject_id` quyết định bài nằm ở môn nào: `tieng-viet`, `toan`, `ky-nang-song`, `tieng-anh`. Thẻ tiếng Anh ghi thêm `"lang": "en"` và `phonetic`.
+4. Trong `lesson.json`, `subject_id` quyết định bài nằm ở môn nào: `tieng-viet`, `toan`, `ky-nang-song`, `tieng-anh`. Thẻ tiếng Anh ghi thêm `"lang": "en"` và `phonetic`. Màn học sinh chỉ hiện `word` và `example`; riêng thẻ tiếng Anh hiện thêm `meaning`.
 
 Thay giọng máy bằng giọng thu thật: ghi đè các tệp `.mp3` cùng tên trong `audio/`.
 

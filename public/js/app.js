@@ -3,7 +3,7 @@ import { $, ask, toast, esc } from './util.js';
 import * as db from './db.js';
 import { validateBundle, cmpVersion } from './bundle.js';
 import { stop as stopAudio } from './audio.js';
-import { home, choose, learn, quiz, leaveStudent, inSession } from './student.js';
+import { home, choose, learn, quiz, leaveStudent, inSession, animalOf } from './student.js';
 import { teacher, lockTeacher } from './teacher.js';
 import { about } from './about.js';
 
@@ -20,16 +20,26 @@ export function paintBar() {
     : 'serviceWorker' in navigator ? ['wait', 'Đang tải để dùng offline'] : ['hub', 'Đã nạp bài, cần Local Hub'];
   b.className = 'badge ' + cls;
   b.textContent = text;
-  $('#lesson-name').textContent = state.student && state.lesson ? state.lesson.title : '';
-  const w = $('#who');
-  w.hidden = !state.student;
-  w.textContent = state.student ? `${state.student}, đổi thẻ` : '';
+  const a = state.student && animalOf(state.student), w = $('#who');
+  document.body.classList.toggle('kid', !!a);
+  document.body.classList.toggle('front', !/giao-vien/.test(location.hash));   // trạng thái kĩ thuật chỉ hiện ở Cổng giáo viên
+  $('#home').hidden = !a;
+  if (!a || !state.lesson) dots([]);
+  w.hidden = !a;
+  if (a && w.dataset.who !== state.student) { w.dataset.who = state.student; w.innerHTML = a.svg; w.style.background = a.bg; w.setAttribute('aria-label', `${a.name}. Đổi thẻ`); }
 }
+/** Các chấm tiến độ trên thanh đầu trang. */
+export function dots(list, label = '') {
+  const el = $('#dots');
+  el.innerHTML = list.map((c) => `<i class="${c}"></i>`).join('');
+  if (label) el.setAttribute('aria-label', label); else el.removeAttribute('aria-label');
+}
+$('#home').onclick = () => { stopAudio(); go(state.lesson ? '#/chon-bai' : '#/'); };
 export const setSyncing = (v) => { state.syncing = v; paintBar(); };
 
 $('#who').onclick = async () => {
   stopAudio();
-  const swap = await ask({ title: `Đang dùng thẻ ${state.student}`, body: 'Đổi thẻ để bạn khác dùng máy? Phần em đang học vẫn được lưu.', ok: 'Đổi thẻ', cancel: 'Học tiếp' });
+  const swap = await ask({ title: 'Đổi bạn khác học?', body: 'Bài em đang học vẫn được lưu.', ok: 'Đổi bạn', cancel: 'Học tiếp' });
   if (swap) await leaveStudent();
 };
 
