@@ -1,0 +1,185 @@
+{
+  "schema_version": "1.0",
+  "bundle_id": "KN12-RT-01",
+  "subject_id": "ky-nang-song",
+  "subject": "Kĩ năng sống",
+  "title": "Rửa tay sạch",
+  "grade": "1-2",
+  "objectives": [
+    "Nhớ các bước rửa tay với xà phòng",
+    "Biết lúc nào cần rửa tay"
+  ],
+  "estimated_minutes": 15,
+  "vocabulary": [
+    {
+      "id": "uot",
+      "word": "Làm ướt tay",
+      "meaning": "Bước 1. Để hai tay dưới nước sạch.",
+      "example": "Em làm ướt hai tay.",
+      "img": "uot",
+      "image": "images/uot.svg",
+      "audio": "audio/uot.mp3",
+      "audio_example": "audio/uot_cau.mp3",
+      "ethnic_meaning": "",
+      "ethnic_audio": ""
+    },
+    {
+      "id": "xa",
+      "word": "Lấy xà phòng",
+      "meaning": "Bước 2. Xoa xà phòng ra hai tay.",
+      "example": "Em lấy xà phòng.",
+      "img": "xa",
+      "image": "images/xa.svg",
+      "audio": "audio/xa.mp3",
+      "audio_example": "audio/xa_cau.mp3",
+      "ethnic_meaning": "",
+      "ethnic_audio": ""
+    },
+    {
+      "id": "cha",
+      "word": "Chà hai tay",
+      "meaning": "Bước 3. Chà lòng, mu bàn tay, kẽ ngón và ngón cái.",
+      "example": "Em chà tay ít nhất hai mươi giây.",
+      "img": "cha",
+      "image": "images/cha.svg",
+      "audio": "audio/cha.mp3",
+      "audio_example": "audio/cha_cau.mp3",
+      "ethnic_meaning": "",
+      "ethnic_audio": ""
+    },
+    {
+      "id": "xar",
+      "word": "Xả sạch",
+      "meaning": "Bước 4. Xả hết bọt dưới nước sạch.",
+      "example": "Em xả tay cho hết bọt.",
+      "img": "xar",
+      "image": "images/xar.svg",
+      "audio": "audio/xar.mp3",
+      "audio_example": "audio/xar_cau.mp3",
+      "ethnic_meaning": "",
+      "ethnic_audio": ""
+    },
+    {
+      "id": "lau",
+      "word": "Lau khô",
+      "meaning": "Bước 5. Lau bằng khăn sạch.",
+      "example": "Em lau khô tay bằng khăn sạch.",
+      "img": "lau",
+      "image": "images/lau.svg",
+      "audio": "audio/lau.mp3",
+      "audio_example": "audio/lau_cau.mp3",
+      "ethnic_meaning": "",
+      "ethnic_audio": ""
+    },
+    {
+      "id": "an",
+      "word": "Trước khi ăn",
+      "meaning": "Rửa tay trước khi ăn và sau khi đi vệ sinh.",
+      "example": "Em rửa tay trước khi ăn.",
+      "img": "an",
+      "image": "images/an.svg",
+      "audio": "audio/an.mp3",
+      "audio_example": "audio/an_cau.mp3",
+      "ethnic_meaning": "",
+      "ethnic_audio": ""
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single_choice",
+      "prompt": "Sau khi làm ướt tay, em làm gì?",
+      "audio": "audio/q1.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "Lau khô",
+          "image": "images/lau.svg"
+        },
+        {
+          "id": "b",
+          "text": "Lấy xà phòng",
+          "image": "images/xa.svg"
+        },
+        {
+          "id": "c",
+          "text": "Đi ăn",
+          "image": "images/an.svg"
+        }
+      ],
+      "correct": "b",
+      "explain_right": "Làm ướt tay xong, em lấy xà phòng.",
+      "audio_right": "audio/q1_dung.mp3",
+      "explain_wrong": {
+        "a": "Lau khô là bước cuối cùng. Sau khi làm ướt tay, mình lấy xà phòng. Em chọn lại nhé.",
+        "c": "Tay mới ướt thì chưa sạch. Mình lấy xà phòng trước đã. Em chọn lại nhé."
+      },
+      "explain_audio": {
+        "a": "audio/q1_a.mp3",
+        "c": "audio/q1_c.mp3"
+      },
+      "teacher_tip": "Cho cả lớp làm động tác không cần nước, vừa làm vừa đọc tên từng bước."
+    },
+    {
+      "id": "q2",
+      "type": "single_choice",
+      "prompt": "Em chà tay với xà phòng ít nhất bao lâu?",
+      "audio": "audio/q2.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "5 giây"
+        },
+        {
+          "id": "b",
+          "text": "10 giây"
+        },
+        {
+          "id": "c",
+          "text": "20 giây"
+        }
+      ],
+      "correct": "c",
+      "explain_right": "Em chà tay ít nhất hai mươi giây.",
+      "audio_right": "audio/q2_dung.mp3",
+      "explain_wrong": {
+        "a": "Năm giây thì nhanh quá, tay chưa sạch. Mình chà ít nhất hai mươi giây. Em chọn lại nhé.",
+        "b": "Mười giây vẫn còn ngắn. Mình chà ít nhất hai mươi giây. Em chọn lại nhé."
+      },
+      "explain_audio": {
+        "a": "audio/q2_a.mp3",
+        "b": "audio/q2_b.mp3"
+      },
+      "teacher_tip": "Cùng đếm chậm từ 1 đến 20 trong lúc chà tay."
+    },
+    {
+      "id": "q3",
+      "type": "single_choice",
+      "prompt": "Lúc nào em cần rửa tay?",
+      "audio": "audio/q3.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "Trước khi ăn",
+          "image": "images/an.svg"
+        },
+        {
+          "id": "b",
+          "text": "Khi tay đã sạch và khô",
+          "image": "images/lau.svg"
+        }
+      ],
+      "correct": "a",
+      "explain_right": "Em rửa tay trước khi ăn và sau khi đi vệ sinh.",
+      "audio_right": "audio/q3_dung.mp3",
+      "explain_wrong": {
+        "b": "Tay đã sạch và khô thì chưa cần rửa ngay. Trước khi ăn, mình luôn rửa tay. Em chọn lại nhé."
+      },
+      "explain_audio": {
+        "b": "audio/q3_b.mp3"
+      },
+      "teacher_tip": "Hỏi học sinh: hôm nay em đã rửa tay những lúc nào? Nhắc thêm sau khi đi vệ sinh."
+    }
+  ],
+  "pdf_fallback": "pdf/KN12-RT-01_A4.pdf"
+}

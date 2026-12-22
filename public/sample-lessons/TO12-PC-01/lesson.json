@@ -1,0 +1,189 @@
+{
+  "schema_version": "1.0",
+  "bundle_id": "TO12-PC-01",
+  "subject_id": "toan",
+  "subject": "Toán",
+  "title": "Cộng trong phạm vi 10",
+  "grade": "1-2",
+  "objectives": [
+    "Hiểu phép cộng là thêm vào",
+    "Tính cộng trong phạm vi 10 bằng cách đếm tiếp"
+  ],
+  "estimated_minutes": 15,
+  "vocabulary": [
+    {
+      "id": "c21",
+      "word": "2 + 1 = 3",
+      "meaning": "Có 2 quả, thêm 1 quả, được 3 quả.",
+      "example": "Hai cộng một bằng ba.",
+      "img": "c21",
+      "image": "images/c21.svg",
+      "audio": "audio/c21.mp3",
+      "audio_example": "audio/c21_cau.mp3",
+      "ethnic_meaning": "",
+      "ethnic_audio": ""
+    },
+    {
+      "id": "c32",
+      "word": "3 + 2 = 5",
+      "meaning": "Có 3 quả, thêm 2 quả, được 5 quả.",
+      "example": "Ba cộng hai bằng năm.",
+      "img": "c32",
+      "image": "images/c32.svg",
+      "audio": "audio/c32.mp3",
+      "audio_example": "audio/c32_cau.mp3",
+      "ethnic_meaning": "",
+      "ethnic_audio": ""
+    },
+    {
+      "id": "c42",
+      "word": "4 + 2 = 6",
+      "meaning": "Có 4 quả, thêm 2 quả, được 6 quả.",
+      "example": "Bốn cộng hai bằng sáu.",
+      "img": "c42",
+      "image": "images/c42.svg",
+      "audio": "audio/c42.mp3",
+      "audio_example": "audio/c42_cau.mp3",
+      "ethnic_meaning": "",
+      "ethnic_audio": ""
+    },
+    {
+      "id": "c43",
+      "word": "4 + 3 = 7",
+      "meaning": "Có 4 quả, thêm 3 quả, được 7 quả.",
+      "example": "Bốn cộng ba bằng bảy.",
+      "img": "c43",
+      "image": "images/c43.svg",
+      "audio": "audio/c43.mp3",
+      "audio_example": "audio/c43_cau.mp3",
+      "ethnic_meaning": "",
+      "ethnic_audio": ""
+    },
+    {
+      "id": "c53",
+      "word": "5 + 3 = 8",
+      "meaning": "Có 5 quả, thêm 3 quả, được 8 quả.",
+      "example": "Năm cộng ba bằng tám.",
+      "img": "c53",
+      "image": "images/c53.svg",
+      "audio": "audio/c53.mp3",
+      "audio_example": "audio/c53_cau.mp3",
+      "ethnic_meaning": "",
+      "ethnic_audio": ""
+    },
+    {
+      "id": "c64",
+      "word": "6 + 4 = 10",
+      "meaning": "Có 6 quả, thêm 4 quả, được 10 quả.",
+      "example": "Sáu cộng bốn bằng mười.",
+      "img": "c64",
+      "image": "images/c64.svg",
+      "audio": "audio/c64.mp3",
+      "audio_example": "audio/c64_cau.mp3",
+      "ethnic_meaning": "",
+      "ethnic_audio": ""
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single_choice",
+      "prompt": "3 + 2 = ?",
+      "image": "images/c32.svg",
+      "audio": "audio/q1.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        }
+      ],
+      "correct": "b",
+      "explain_right": "Ba cộng hai bằng năm.",
+      "audio_right": "audio/q1_dung.mp3",
+      "explain_wrong": {
+        "a": "Mình đếm tiếp từ ba: bốn, năm. Vậy ba cộng hai bằng năm. Em chọn lại nhé.",
+        "c": "Mình đếm tiếp từ ba: bốn, năm. Vậy ba cộng hai bằng năm. Em chọn lại nhé."
+      },
+      "explain_audio": {
+        "a": "audio/q1_a.mp3",
+        "c": "audio/q1_c.mp3"
+      },
+      "teacher_tip": "Dùng que tính hoặc hạt ngô: đặt 3, thêm 2, rồi đếm tiếp 4, 5."
+    },
+    {
+      "id": "q2",
+      "type": "single_choice",
+      "prompt": "4 + 3 = ?",
+      "image": "images/c43.svg",
+      "audio": "audio/q2.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "7"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        }
+      ],
+      "correct": "a",
+      "explain_right": "Bốn cộng ba bằng bảy.",
+      "audio_right": "audio/q2_dung.mp3",
+      "explain_wrong": {
+        "b": "Mình đếm tiếp từ bốn: năm, sáu, bảy. Vậy bốn cộng ba bằng bảy. Em chọn lại nhé.",
+        "c": "Mình đếm tiếp từ bốn: năm, sáu, bảy. Vậy bốn cộng ba bằng bảy. Em chọn lại nhé."
+      },
+      "explain_audio": {
+        "b": "audio/q2_b.mp3",
+        "c": "audio/q2_c.mp3"
+      },
+      "teacher_tip": "Cho học sinh giữ số lớn trong đầu rồi giơ ngón tay đếm tiếp."
+    },
+    {
+      "id": "q3",
+      "type": "single_choice",
+      "prompt": "6 + 4 = ?",
+      "image": "images/c64.svg",
+      "audio": "audio/q3.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "9"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "10"
+        }
+      ],
+      "correct": "c",
+      "explain_right": "Sáu cộng bốn bằng mười.",
+      "audio_right": "audio/q3_dung.mp3",
+      "explain_wrong": {
+        "a": "Mình đếm tiếp từ sáu: bảy, tám, chín, mười. Vậy sáu cộng bốn bằng mười. Em chọn lại nhé.",
+        "b": "Mình đếm tiếp từ sáu: bảy, tám, chín, mười. Vậy sáu cộng bốn bằng mười. Em chọn lại nhé."
+      },
+      "explain_audio": {
+        "a": "audio/q3_a.mp3",
+        "b": "audio/q3_b.mp3"
+      },
+      "teacher_tip": "Ôn các cặp số cộng lại bằng 10: 6 và 4, 7 và 3, 8 và 2."
+    }
+  ],
+  "pdf_fallback": "pdf/TO12-PC-01_A4.pdf"
+}

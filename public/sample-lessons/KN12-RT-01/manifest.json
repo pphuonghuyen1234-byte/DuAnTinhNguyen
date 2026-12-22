@@ -1,0 +1,208 @@
+{
+  "schema_version": "1.0",
+  "bundle_id": "KN12-RT-01",
+  "bundle_version": "1.0.0",
+  "created_at": "2026-12-22",
+  "title": "Rửa tay sạch",
+  "subject": "Kĩ năng sống",
+  "grade": "1-2",
+  "language": "vi",
+  "estimated_minutes": 15,
+  "files": [
+    {
+      "path": "audio/an.mp3",
+      "type": "audio",
+      "size_bytes": 3571,
+      "sha256": "8e042ae3cbf3e2516cb50528474f5a998911b33e0f4872f7af9899210bb7e0ba"
+    },
+    {
+      "path": "audio/an_cau.mp3",
+      "type": "audio",
+      "size_bytes": 6078,
+      "sha256": "42da67b8f2eb84f24701fe33046e66763b2e63177fc28735a134a3135d35cb22"
+    },
+    {
+      "path": "audio/cha.mp3",
+      "type": "audio",
+      "size_bytes": 3675,
+      "sha256": "c2b337050e5a407dc2c41ec91afab26e2197d36c4b43d6fa99bf2db94e8547fe"
+    },
+    {
+      "path": "audio/cha_cau.mp3",
+      "type": "audio",
+      "size_bytes": 7750,
+      "sha256": "12a6700cded25c3d90aa2ce82e6bc770536a1dc7d6af43925c1daaf67a8fc616"
+    },
+    {
+      "path": "audio/lau.mp3",
+      "type": "audio",
+      "size_bytes": 2839,
+      "sha256": "5b2900183dc876974a55159bf9cb04adc333de980c52d739cd8b3612fb317ecc"
+    },
+    {
+      "path": "audio/lau_cau.mp3",
+      "type": "audio",
+      "size_bytes": 6810,
+      "sha256": "cf3381d3afb6e46cab0ff48a5aa2c9960f9647f0ab4e6965e7ff43439a39581c"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "type": "audio",
+      "size_bytes": 8482,
+      "sha256": "095379a92f5273a57c6cd4e90ee5ab123a9b5323290c08b090aed3b8b586808b"
+    },
+    {
+      "path": "audio/q1_a.mp3",
+      "type": "audio",
+      "size_bytes": 18722,
+      "sha256": "df1e6c8e2986e944fb331ba065145600ca3c29423f15397c10112f67e2f04890"
+    },
+    {
+      "path": "audio/q1_c.mp3",
+      "type": "audio",
+      "size_bytes": 14856,
+      "sha256": "85df2e1507a2f9f615efd22f3e723afa4d489e6d2d5260d84cb192dfa0aa4537"
+    },
+    {
+      "path": "audio/q1_dung.mp3",
+      "type": "audio",
+      "size_bytes": 9109,
+      "sha256": "928616ae9b4fb3ec9b332497c399a6e0c35a2a5a79b5c410f37bdf6969c12981"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "type": "audio",
+      "size_bytes": 9736,
+      "sha256": "4845dc692ba53da1fe4a516545b3cd5d579aef8807df15d467105bd8bc4de5e7"
+    },
+    {
+      "path": "audio/q2_a.mp3",
+      "type": "audio",
+      "size_bytes": 18513,
+      "sha256": "b8b78b472b4f6c2e0ca21a88fe5f1124b8ec1d6af9706a385211d9db4e875fc7"
+    },
+    {
+      "path": "audio/q2_b.mp3",
+      "type": "audio",
+      "size_bytes": 16005,
+      "sha256": "c4dcd889fa2920524d25b9c7c2a55cacad52e36910ad435bc79f005a31987769"
+    },
+    {
+      "path": "audio/q2_dung.mp3",
+      "type": "audio",
+      "size_bytes": 8168,
+      "sha256": "25959c64bd7fb64d5647a710d5c3b7bd0ac82d410e50e3ac58c093247422f1a0"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "type": "audio",
+      "size_bytes": 7437,
+      "sha256": "34980655de2e0089c8906022ff1a8c973d3465e30d4d0c3017aebce0481c2bf8"
+    },
+    {
+      "path": "audio/q3_b.mp3",
+      "type": "audio",
+      "size_bytes": 19767,
+      "sha256": "1499feaa925ca4f368ede6a4900907bbe73e5cdb9302b5600debc4673637a0d6"
+    },
+    {
+      "path": "audio/q3_dung.mp3",
+      "type": "audio",
+      "size_bytes": 10363,
+      "sha256": "67892434a08c02d5d6be25a80035a3df7ce10087824b337615696c38691d8b04"
+    },
+    {
+      "path": "audio/uot.mp3",
+      "type": "audio",
+      "size_bytes": 4198,
+      "sha256": "4f3d1d23109c8e812d4bbea90fcf7614a37c5cb2ec0b7cf231820c2e389598ba"
+    },
+    {
+      "path": "audio/uot_cau.mp3",
+      "type": "audio",
+      "size_bytes": 5347,
+      "sha256": "5ecda7a8d0be29fd2b0304a69b978bcfbc152ec33e8e040b93fc7e49ba28333b"
+    },
+    {
+      "path": "audio/xa.mp3",
+      "type": "audio",
+      "size_bytes": 4093,
+      "sha256": "85d110635ca748b5be3ef74503e8b13cf8a3717de628a763fa2f5f1a7682b842"
+    },
+    {
+      "path": "audio/xa_cau.mp3",
+      "type": "audio",
+      "size_bytes": 4616,
+      "sha256": "fe961415f9bdf252810b67f62e8f418305e3dd1b8202a9a3979fefacfb5a8f3e"
+    },
+    {
+      "path": "audio/xar.mp3",
+      "type": "audio",
+      "size_bytes": 3675,
+      "sha256": "26bcf79d1e865f260cdc97f2248a33064ae5e1620f5f9b83e44707dccb9ab49e"
+    },
+    {
+      "path": "audio/xar_cau.mp3",
+      "type": "audio",
+      "size_bytes": 5974,
+      "sha256": "04f2b42edafc235f9aaa70b2ce23f521dcd0ddafe0d69ddd481d89909c0064b9"
+    },
+    {
+      "path": "images/an.svg",
+      "type": "image",
+      "size_bytes": 480,
+      "sha256": "57a90d93cf8f119b77e54778bab1e1025697f3653262abdccfc9243bc0e15e8d"
+    },
+    {
+      "path": "images/cha.svg",
+      "type": "image",
+      "size_bytes": 1709,
+      "sha256": "077ab1c8acbe5b44902f119de7da6152c79ac56fce27c42acc17170d115e074b"
+    },
+    {
+      "path": "images/lau.svg",
+      "type": "image",
+      "size_bytes": 696,
+      "sha256": "17a175be7b52079229b128e635ccc0e9cf3a99d5adf98f816f4f3d096e731578"
+    },
+    {
+      "path": "images/uot.svg",
+      "type": "image",
+      "size_bytes": 935,
+      "sha256": "37a425a585a2c60ef75b74b0f69f44763e1b3ade92a676fd74772d4c8ac72b5a"
+    },
+    {
+      "path": "images/xa.svg",
+      "type": "image",
+      "size_bytes": 997,
+      "sha256": "ab6b2d5c2e0f5d07322b381e5c48317f6cbfdd6e3c2de35ce4136ff4e0bcd86a"
+    },
+    {
+      "path": "images/xar.svg",
+      "type": "image",
+      "size_bytes": 1266,
+      "sha256": "81649fa9929dd51a990d19402232bcdcb5367e6321226d4d6cb11c4ced3fda11"
+    },
+    {
+      "path": "lesson.json",
+      "type": "lesson",
+      "size_bytes": 5587,
+      "sha256": "ff03f0f9838099d6e630b2d606c05799de4ae4eab2edff7eee95478c57a8fac8"
+    },
+    {
+      "path": "pdf/KN12-RT-01_A4.pdf",
+      "type": "pdf",
+      "size_bytes": 90272,
+      "sha256": "f340844552f26319d6d1396a2359f43a8f64d8257f921cfd7761432ae45d4e18"
+    }
+  ],
+  "qa": {
+    "reviewed_by_teacher": false,
+    "reviewed_by_native_speaker": false,
+    "notes": "Bản nháp, chưa duyệt chính thức. Giọng đọc là giọng máy, cần thu âm lại."
+  },
+  "license": {
+    "images": "Hình vẽ của dự án Bản Sáng",
+    "audio": "Giọng tổng hợp Piper vi_VN-vais1000-medium, dữ liệu VAIS-1000 (CC BY 4.0)"
+  }
+}

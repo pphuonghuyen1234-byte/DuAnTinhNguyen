@@ -1,0 +1,207 @@
+{
+  "schema_version": "1.0",
+  "bundle_id": "TA12-SC-01",
+  "subject_id": "tieng-anh",
+  "subject": "Tiếng Anh",
+  "title": "School things",
+  "grade": "1-2",
+  "objectives": [
+    "Nghe và nhận ra 6 đồ dùng học tập",
+    "Nói được câu “This is a book.”"
+  ],
+  "estimated_minutes": 15,
+  "vocabulary": [
+    {
+      "id": "book",
+      "word": "book",
+      "lang": "en",
+      "phonetic": "/bʊk/",
+      "meaning": "quyển sách",
+      "example": "This is a book.",
+      "img": "book",
+      "image": "images/book.svg",
+      "audio": "audio/book.mp3",
+      "audio_example": "audio/book_cau.mp3",
+      "ethnic_meaning": "",
+      "ethnic_audio": ""
+    },
+    {
+      "id": "pencil",
+      "word": "pencil",
+      "lang": "en",
+      "phonetic": "/ˈpensl/",
+      "meaning": "bút chì",
+      "example": "This is a pencil.",
+      "img": "pencil",
+      "image": "images/pencil.svg",
+      "audio": "audio/pencil.mp3",
+      "audio_example": "audio/pencil_cau.mp3",
+      "ethnic_meaning": "",
+      "ethnic_audio": ""
+    },
+    {
+      "id": "ruler",
+      "word": "ruler",
+      "lang": "en",
+      "phonetic": "/ˈruːlə(r)/",
+      "meaning": "cái thước",
+      "example": "This is a ruler.",
+      "img": "ruler",
+      "image": "images/ruler.svg",
+      "audio": "audio/ruler.mp3",
+      "audio_example": "audio/ruler_cau.mp3",
+      "ethnic_meaning": "",
+      "ethnic_audio": ""
+    },
+    {
+      "id": "bag",
+      "word": "school bag",
+      "lang": "en",
+      "phonetic": "/ˈskuːl bæɡ/",
+      "meaning": "cặp sách",
+      "example": "This is a school bag.",
+      "img": "bag",
+      "image": "images/bag.svg",
+      "audio": "audio/bag.mp3",
+      "audio_example": "audio/bag_cau.mp3",
+      "ethnic_meaning": "",
+      "ethnic_audio": ""
+    },
+    {
+      "id": "board",
+      "word": "board",
+      "lang": "en",
+      "phonetic": "/bɔːd/",
+      "meaning": "cái bảng",
+      "example": "This is a board.",
+      "img": "board",
+      "image": "images/board.svg",
+      "audio": "audio/board.mp3",
+      "audio_example": "audio/board_cau.mp3",
+      "ethnic_meaning": "",
+      "ethnic_audio": ""
+    },
+    {
+      "id": "scissors",
+      "word": "scissors",
+      "lang": "en",
+      "phonetic": "/ˈsɪzəz/",
+      "meaning": "cái kéo",
+      "example": "These are scissors.",
+      "img": "scissors",
+      "image": "images/scissors.svg",
+      "audio": "audio/scissors.mp3",
+      "audio_example": "audio/scissors_cau.mp3",
+      "ethnic_meaning": "",
+      "ethnic_audio": ""
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single_choice",
+      "prompt": "Tìm hình: pencil",
+      "audio": "audio/q1.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "cái thước",
+          "image": "images/ruler.svg"
+        },
+        {
+          "id": "b",
+          "text": "bút chì",
+          "image": "images/pencil.svg"
+        },
+        {
+          "id": "c",
+          "text": "quyển sách",
+          "image": "images/book.svg"
+        }
+      ],
+      "correct": "b",
+      "explain_right": "This is a pencil.",
+      "audio_right": "audio/q1_dung.mp3",
+      "explain_wrong": {
+        "a": "Đây là cái thước, tiếng Anh là ruler. Em tìm lại nhé: pencil.",
+        "c": "Đây là quyển sách, tiếng Anh là book. Em tìm lại nhé: pencil."
+      },
+      "explain_audio": {
+        "a": "audio/q1_a.mp3",
+        "c": "audio/q1_c.mp3"
+      },
+      "teacher_tip": "Giơ đồ vật thật và hỏi: “What is this?” Cả lớp trả lời: “This is a pencil.”"
+    },
+    {
+      "id": "q2",
+      "type": "single_choice",
+      "prompt": "Tìm hình: school bag",
+      "audio": "audio/q2.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "cặp sách",
+          "image": "images/bag.svg"
+        },
+        {
+          "id": "b",
+          "text": "cái bảng",
+          "image": "images/board.svg"
+        },
+        {
+          "id": "c",
+          "text": "cái kéo",
+          "image": "images/scissors.svg"
+        }
+      ],
+      "correct": "a",
+      "explain_right": "This is a school bag.",
+      "audio_right": "audio/q2_dung.mp3",
+      "explain_wrong": {
+        "b": "Đây là cái bảng, tiếng Anh là board. Em tìm lại nhé: school bag.",
+        "c": "Đây là cái kéo, tiếng Anh là scissors. Em tìm lại nhé: school bag."
+      },
+      "explain_audio": {
+        "b": "audio/q2_b.mp3",
+        "c": "audio/q2_c.mp3"
+      },
+      "teacher_tip": "Giơ đồ vật thật và hỏi: “What is this?” Cả lớp trả lời: “This is a school bag.”"
+    },
+    {
+      "id": "q3",
+      "type": "single_choice",
+      "prompt": "Tìm hình: ruler",
+      "audio": "audio/q3.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "quyển sách",
+          "image": "images/book.svg"
+        },
+        {
+          "id": "b",
+          "text": "cái kéo",
+          "image": "images/scissors.svg"
+        },
+        {
+          "id": "c",
+          "text": "cái thước",
+          "image": "images/ruler.svg"
+        }
+      ],
+      "correct": "c",
+      "explain_right": "This is a ruler.",
+      "audio_right": "audio/q3_dung.mp3",
+      "explain_wrong": {
+        "a": "Đây là quyển sách, tiếng Anh là book. Em tìm lại nhé: ruler.",
+        "b": "Đây là cái kéo, tiếng Anh là scissors. Em tìm lại nhé: ruler."
+      },
+      "explain_audio": {
+        "a": "audio/q3_a.mp3",
+        "b": "audio/q3_b.mp3"
+      },
+      "teacher_tip": "Giơ đồ vật thật và hỏi: “What is this?” Cả lớp trả lời: “This is a ruler.”"
+    }
+  ],
+  "pdf_fallback": "pdf/TA12-SC-01_A4.pdf"
+}
