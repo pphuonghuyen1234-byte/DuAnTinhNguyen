@@ -1,0 +1,226 @@
+{
+  "schema_version": "1.0",
+  "bundle_id": "TV1-GT-05",
+  "subject_id": "tieng-viet",
+  "subject": "Tiếng Việt",
+  "title": "Nhóm 5: Ghép từ",
+  "short": "Ghép từ",
+  "group": "r, s, t, tr, th, ia, ua, ưa",
+  "lesson_ref": "Tiếng Việt 1, tập một, Bài 21–25",
+  "order": 0.18,
+  "cover": "images/cuaso.svg",
+  "grade": "1",
+  "objectives": [
+    "Ghép hai tiếng thành từ: cửa sổ, sư tử, cà chua, ô tô"
+  ],
+  "estimated_minutes": 15,
+  "vocabulary": [
+    {
+      "id": "w1",
+      "word": "cửa sổ",
+      "parts": [
+        "cửa",
+        "sổ"
+      ],
+      "meaning": "Ô cửa sổ.",
+      "image": "images/cuaso.svg",
+      "audio": "audio/w1.mp3",
+      "audio_slow": "audio/w1_cham.mp3"
+    },
+    {
+      "id": "w2",
+      "word": "sư tử",
+      "parts": [
+        "sư",
+        "tử"
+      ],
+      "meaning": "Con sư tử.",
+      "image": "images/sutu.svg",
+      "audio": "audio/w2.mp3",
+      "audio_slow": "audio/w2_cham.mp3"
+    },
+    {
+      "id": "w3",
+      "word": "cà chua",
+      "parts": [
+        "cà",
+        "chua"
+      ],
+      "meaning": "Quả cà chua.",
+      "image": "images/cachua.svg",
+      "audio": "audio/w3.mp3",
+      "audio_slow": "audio/w3_cham.mp3"
+    },
+    {
+      "id": "w4",
+      "word": "ô tô",
+      "parts": [
+        "ô",
+        "tô"
+      ],
+      "meaning": "Xe ô tô.",
+      "image": "images/oto.svg",
+      "audio": "audio/w4.mp3",
+      "audio_slow": "audio/w4_cham.mp3"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single_choice",
+      "prompt": "Em chọn tiếng còn thiếu.",
+      "label": "cửa sổ",
+      "image": "images/cuaso.svg",
+      "frame": [
+        "cửa",
+        "?"
+      ],
+      "join": "",
+      "audio": "audio/q1.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "sổ"
+        },
+        {
+          "id": "b",
+          "text": "rổ"
+        },
+        {
+          "id": "c",
+          "text": "tổ"
+        }
+      ],
+      "correct": "a",
+      "explain_right": "Cửa sổ.",
+      "audio_right": "audio/q1_dung.mp3",
+      "explain_wrong": {
+        "b": "Đây là rổ. Em tìm sổ nhé!",
+        "c": "Đây là tổ. Em tìm sổ nhé!"
+      },
+      "explain_audio": {
+        "b": "audio/q1_b.mp3",
+        "c": "audio/q1_c.mp3"
+      },
+      "teacher_tip": "Cho chỉ cửa sổ của lớp."
+    },
+    {
+      "id": "q2",
+      "type": "single_choice",
+      "prompt": "Em chọn tiếng còn thiếu.",
+      "label": "sư tử",
+      "image": "images/sutu.svg",
+      "frame": [
+        "?",
+        "tử"
+      ],
+      "join": "",
+      "audio": "audio/q2.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "cua"
+        },
+        {
+          "id": "b",
+          "text": "sư"
+        },
+        {
+          "id": "c",
+          "text": "dưa"
+        }
+      ],
+      "correct": "b",
+      "explain_right": "Sư tử.",
+      "audio_right": "audio/q2_dung.mp3",
+      "explain_wrong": {
+        "a": "Đây là cua. Em tìm sư nhé!",
+        "c": "Đây là dưa. Em tìm sư nhé!"
+      },
+      "explain_audio": {
+        "a": "audio/q2_a.mp3",
+        "c": "audio/q2_c.mp3"
+      },
+      "teacher_tip": "Cho bắt chước sư tử."
+    },
+    {
+      "id": "q3",
+      "type": "single_choice",
+      "prompt": "Em chọn tiếng còn thiếu.",
+      "label": "cà chua",
+      "image": "images/cachua.svg",
+      "frame": [
+        "cà",
+        "?"
+      ],
+      "join": "",
+      "audio": "audio/q3.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "cua"
+        },
+        {
+          "id": "b",
+          "text": "thìa"
+        },
+        {
+          "id": "c",
+          "text": "chua"
+        }
+      ],
+      "correct": "c",
+      "explain_right": "Cà chua.",
+      "audio_right": "audio/q3_dung.mp3",
+      "explain_wrong": {
+        "a": "Đây là cua. Em tìm chua nhé!",
+        "b": "Đây là thìa. Em tìm chua nhé!"
+      },
+      "explain_audio": {
+        "a": "audio/q3_a.mp3",
+        "b": "audio/q3_b.mp3"
+      },
+      "teacher_tip": "Cho so cua và chua."
+    },
+    {
+      "id": "q4",
+      "type": "single_choice",
+      "prompt": "Em chọn tiếng còn thiếu.",
+      "label": "ô tô",
+      "image": "images/oto.svg",
+      "frame": [
+        "ô",
+        "?"
+      ],
+      "join": "",
+      "audio": "audio/q4.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "tô"
+        },
+        {
+          "id": "b",
+          "text": "rổ"
+        },
+        {
+          "id": "c",
+          "text": "thỏ"
+        }
+      ],
+      "correct": "a",
+      "explain_right": "Ô tô.",
+      "audio_right": "audio/q4_dung.mp3",
+      "explain_wrong": {
+        "b": "Đây là rổ. Em tìm tô nhé!",
+        "c": "Đây là thỏ. Em tìm tô nhé!"
+      },
+      "explain_audio": {
+        "b": "audio/q4_b.mp3",
+        "c": "audio/q4_c.mp3"
+      },
+      "teacher_tip": "Cho bắt chước tiếng ô tô."
+    }
+  ],
+  "pdf_fallback": "pdf/TV1-GT-05_A4.pdf"
+}

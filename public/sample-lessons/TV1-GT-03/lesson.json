@@ -1,0 +1,226 @@
+{
+  "schema_version": "1.0",
+  "bundle_id": "TV1-GT-03",
+  "subject_id": "tieng-viet",
+  "subject": "Tiếng Việt",
+  "title": "Nhóm 3: Ghép từ",
+  "short": "Ghép từ",
+  "group": "i, k, h, l, u, ư, ch, kh",
+  "lesson_ref": "Tiếng Việt 1, tập một, Bài 11–15",
+  "order": 0.12,
+  "cover": "images/cahe.svg",
+  "grade": "1",
+  "objectives": [
+    "Ghép hai tiếng thành từ: cá hề, lá đỏ, đi bộ, chú khỉ"
+  ],
+  "estimated_minutes": 15,
+  "vocabulary": [
+    {
+      "id": "w1",
+      "word": "cá hề",
+      "parts": [
+        "cá",
+        "hề"
+      ],
+      "meaning": "Con cá hề.",
+      "image": "images/cahe.svg",
+      "audio": "audio/w1.mp3",
+      "audio_slow": "audio/w1_cham.mp3"
+    },
+    {
+      "id": "w2",
+      "word": "lá đỏ",
+      "parts": [
+        "lá",
+        "đỏ"
+      ],
+      "meaning": "Lá màu đỏ.",
+      "image": "images/lado.svg",
+      "audio": "audio/w2.mp3",
+      "audio_slow": "audio/w2_cham.mp3"
+    },
+    {
+      "id": "w3",
+      "word": "đi bộ",
+      "parts": [
+        "đi",
+        "bộ"
+      ],
+      "meaning": "Bạn đi bộ.",
+      "image": "images/dibo.svg",
+      "audio": "audio/w3.mp3",
+      "audio_slow": "audio/w3_cham.mp3"
+    },
+    {
+      "id": "w4",
+      "word": "chú khỉ",
+      "parts": [
+        "chú",
+        "khỉ"
+      ],
+      "meaning": "Một chú khỉ.",
+      "image": "images/chukhi.svg",
+      "audio": "audio/w4.mp3",
+      "audio_slow": "audio/w4_cham.mp3"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single_choice",
+      "prompt": "Em chọn tiếng còn thiếu.",
+      "label": "cá hề",
+      "image": "images/cahe.svg",
+      "frame": [
+        "cá",
+        "?"
+      ],
+      "join": "",
+      "audio": "audio/q1.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "hổ"
+        },
+        {
+          "id": "b",
+          "text": "hề"
+        },
+        {
+          "id": "c",
+          "text": "hồ"
+        }
+      ],
+      "correct": "b",
+      "explain_right": "Cá hề.",
+      "audio_right": "audio/q1_dung.mp3",
+      "explain_wrong": {
+        "a": "Đây là hổ. Em tìm hề nhé!",
+        "c": "Đây là hồ. Em tìm hề nhé!"
+      },
+      "explain_audio": {
+        "a": "audio/q1_a.mp3",
+        "c": "audio/q1_c.mp3"
+      },
+      "teacher_tip": "Cho đọc nối hề, hồ, hổ."
+    },
+    {
+      "id": "q2",
+      "type": "single_choice",
+      "prompt": "Em chọn tiếng còn thiếu.",
+      "label": "lá đỏ",
+      "image": "images/lado.svg",
+      "frame": [
+        "?",
+        "đỏ"
+      ],
+      "join": "",
+      "audio": "audio/q2.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "lá"
+        },
+        {
+          "id": "b",
+          "text": "lọ"
+        },
+        {
+          "id": "c",
+          "text": "cá"
+        }
+      ],
+      "correct": "a",
+      "explain_right": "Lá đỏ.",
+      "audio_right": "audio/q2_dung.mp3",
+      "explain_wrong": {
+        "b": "Đây là lọ. Em tìm lá nhé!",
+        "c": "Đây là cá. Em tìm lá nhé!"
+      },
+      "explain_audio": {
+        "b": "audio/q2_b.mp3",
+        "c": "audio/q2_c.mp3"
+      },
+      "teacher_tip": "Cho nhặt lá và gọi tên màu."
+    },
+    {
+      "id": "q3",
+      "type": "single_choice",
+      "prompt": "Em chọn tiếng còn thiếu.",
+      "label": "đi bộ",
+      "image": "images/dibo.svg",
+      "frame": [
+        "đi",
+        "?"
+      ],
+      "join": "",
+      "audio": "audio/q3.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "bò"
+        },
+        {
+          "id": "b",
+          "text": "bơ"
+        },
+        {
+          "id": "c",
+          "text": "bộ"
+        }
+      ],
+      "correct": "c",
+      "explain_right": "Đi bộ.",
+      "audio_right": "audio/q3_dung.mp3",
+      "explain_wrong": {
+        "a": "Đây là bò. Em tìm bộ nhé!",
+        "b": "Đây là bơ. Em tìm bộ nhé!"
+      },
+      "explain_audio": {
+        "a": "audio/q3_a.mp3",
+        "b": "audio/q3_b.mp3"
+      },
+      "teacher_tip": "Cho các em đi bộ tại chỗ."
+    },
+    {
+      "id": "q4",
+      "type": "single_choice",
+      "prompt": "Em chọn tiếng còn thiếu.",
+      "label": "chú khỉ",
+      "image": "images/chukhi.svg",
+      "frame": [
+        "chú",
+        "?"
+      ],
+      "join": "",
+      "audio": "audio/q4.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "khỉ"
+        },
+        {
+          "id": "b",
+          "text": "chó"
+        },
+        {
+          "id": "c",
+          "text": "hổ"
+        }
+      ],
+      "correct": "a",
+      "explain_right": "Chú khỉ.",
+      "audio_right": "audio/q4_dung.mp3",
+      "explain_wrong": {
+        "b": "Đây là chó. Em tìm khỉ nhé!",
+        "c": "Đây là hổ. Em tìm khỉ nhé!"
+      },
+      "explain_audio": {
+        "b": "audio/q4_b.mp3",
+        "c": "audio/q4_c.mp3"
+      },
+      "teacher_tip": "Cho bắt chước chú khỉ."
+    }
+  ],
+  "pdf_fallback": "pdf/TV1-GT-03_A4.pdf"
+}

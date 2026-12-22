@@ -1,0 +1,230 @@
+{
+  "schema_version": "1.0",
+  "bundle_id": "TV1-GC-06",
+  "subject_id": "tieng-viet",
+  "subject": "Tiếng Việt",
+  "title": "Nhóm 6: Ghép chữ",
+  "short": "Ghép chữ",
+  "group": "ph, qu, v, x, y",
+  "lesson_ref": "Tiếng Việt 1, tập một, Bài 26–30",
+  "order": 0.2,
+  "cover": "images/qua.svg",
+  "grade": "1",
+  "objectives": [
+    "Ghép chữ và dấu thành tiếng: phở, quà, vở, xe, vé"
+  ],
+  "estimated_minutes": 15,
+  "vocabulary": [
+    {
+      "id": "t1",
+      "word": "phở",
+      "parts": [
+        "ph",
+        "ơ",
+        "hỏi"
+      ],
+      "join": "+",
+      "meaning": "Bát phở.",
+      "image": "images/pho.svg",
+      "audio": "audio/t1.mp3",
+      "audio_slow": "audio/t1_cham.mp3"
+    },
+    {
+      "id": "t2",
+      "word": "quà",
+      "parts": [
+        "qu",
+        "a",
+        "huyền"
+      ],
+      "join": "+",
+      "meaning": "Gói quà.",
+      "image": "images/qua.svg",
+      "audio": "audio/t2.mp3",
+      "audio_slow": "audio/t2_cham.mp3"
+    },
+    {
+      "id": "t3",
+      "word": "vở",
+      "parts": [
+        "v",
+        "ơ",
+        "hỏi"
+      ],
+      "join": "+",
+      "meaning": "Quyển vở.",
+      "image": "images/vo.svg",
+      "audio": "audio/t3.mp3",
+      "audio_slow": "audio/t3_cham.mp3"
+    },
+    {
+      "id": "t4",
+      "word": "xe",
+      "parts": [
+        "x",
+        "e"
+      ],
+      "join": "+",
+      "meaning": "Xe đạp.",
+      "image": "images/xe.svg",
+      "audio": "audio/t4.mp3",
+      "audio_slow": "audio/t4_cham.mp3"
+    },
+    {
+      "id": "t5",
+      "word": "vé",
+      "parts": [
+        "v",
+        "e",
+        "sắc"
+      ],
+      "join": "+",
+      "meaning": "Tấm vé.",
+      "image": "images/ve.svg",
+      "audio": "audio/t5.mp3",
+      "audio_slow": "audio/t5_cham.mp3"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single_choice",
+      "prompt": "Em chọn chữ còn thiếu.",
+      "label": "xe",
+      "image": "images/xe.svg",
+      "frame": [
+        "?",
+        "e"
+      ],
+      "join": "+",
+      "audio": "audio/q1.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "v"
+        },
+        {
+          "id": "b",
+          "text": "x"
+        }
+      ],
+      "correct": "b",
+      "explain_right": "Xe.",
+      "audio_right": "audio/q1_dung.mp3",
+      "explain_wrong": {
+        "a": "Ghép vậy thành ve. Em tìm xe nhé!"
+      },
+      "explain_audio": {
+        "a": "audio/q1_a.mp3"
+      },
+      "teacher_tip": "Cho đọc nối xe, ve."
+    },
+    {
+      "id": "q2",
+      "type": "single_choice",
+      "prompt": "Em chọn chữ còn thiếu.",
+      "label": "vở",
+      "image": "images/vo.svg",
+      "frame": [
+        "?",
+        "ơ",
+        "hỏi"
+      ],
+      "join": "+",
+      "audio": "audio/q2.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "v"
+        },
+        {
+          "id": "b",
+          "text": "ph"
+        }
+      ],
+      "correct": "a",
+      "explain_right": "Vở.",
+      "audio_right": "audio/q2_dung.mp3",
+      "explain_wrong": {
+        "b": "Ghép vậy thành phở. Em tìm vở nhé!"
+      },
+      "explain_audio": {
+        "b": "audio/q2_b.mp3"
+      },
+      "teacher_tip": "Cho đọc nối vở, phở."
+    },
+    {
+      "id": "q3",
+      "type": "single_choice",
+      "prompt": "Em chọn dấu còn thiếu.",
+      "label": "quà",
+      "image": "images/qua.svg",
+      "frame": [
+        "qu",
+        "a",
+        "?"
+      ],
+      "join": "+",
+      "audio": "audio/q3.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "sắc",
+          "tone": "sac"
+        },
+        {
+          "id": "b",
+          "text": "huyền",
+          "tone": "huyen"
+        }
+      ],
+      "correct": "b",
+      "explain_right": "Quà.",
+      "audio_right": "audio/q3_dung.mp3",
+      "explain_wrong": {
+        "a": "Ghép vậy thành quá. Em tìm quà nhé!"
+      },
+      "explain_audio": {
+        "a": "audio/q3_a.mp3"
+      },
+      "teacher_tip": "Đưa tay đi xuống theo dấu huyền."
+    },
+    {
+      "id": "q4",
+      "type": "single_choice",
+      "prompt": "Em chọn dấu còn thiếu.",
+      "label": "vé",
+      "image": "images/ve.svg",
+      "frame": [
+        "v",
+        "e",
+        "?"
+      ],
+      "join": "+",
+      "audio": "audio/q4.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "sắc",
+          "tone": "sac"
+        },
+        {
+          "id": "b",
+          "text": "ngã",
+          "tone": "nga"
+        }
+      ],
+      "correct": "a",
+      "explain_right": "Vé.",
+      "audio_right": "audio/q4_dung.mp3",
+      "explain_wrong": {
+        "b": "Ghép vậy thành vẽ. Em tìm vé nhé!"
+      },
+      "explain_audio": {
+        "b": "audio/q4_b.mp3"
+      },
+      "teacher_tip": "Đưa tay đi lên theo dấu sắc."
+    }
+  ],
+  "pdf_fallback": "pdf/TV1-GC-06_A4.pdf"
+}

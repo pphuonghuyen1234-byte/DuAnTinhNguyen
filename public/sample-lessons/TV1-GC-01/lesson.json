@@ -3,8 +3,11 @@
   "bundle_id": "TV1-GC-01",
   "subject_id": "tieng-viet",
   "subject": "Tiếng Việt",
-  "title": "Ghép chữ",
-  "order": 0.3,
+  "title": "Nhóm 1: Ghép chữ",
+  "short": "Ghép chữ",
+  "group": "a, b, c, e, ê",
+  "lesson_ref": "Tiếng Việt 1, tập một, Bài 1–5",
+  "order": 0.05,
   "cover": "images/baf.svg",
   "grade": "1",
   "objectives": [
@@ -13,7 +16,7 @@
   "estimated_minutes": 15,
   "vocabulary": [
     {
-      "id": "ba",
+      "id": "t1",
       "word": "ba",
       "parts": [
         "b",
@@ -22,11 +25,11 @@
       "join": "+",
       "meaning": "Số ba.",
       "image": "images/ba.svg",
-      "audio": "audio/ba.mp3",
-      "audio_slow": "audio/ba_cham.mp3"
+      "audio": "audio/t1.mp3",
+      "audio_slow": "audio/t1_cham.mp3"
     },
     {
-      "id": "baf",
+      "id": "t2",
       "word": "bà",
       "parts": [
         "b",
@@ -36,11 +39,11 @@
       "join": "+",
       "meaning": "Bà của em.",
       "image": "images/baf.svg",
-      "audio": "audio/baf.mp3",
-      "audio_slow": "audio/baf_cham.mp3"
+      "audio": "audio/t2.mp3",
+      "audio_slow": "audio/t2_cham.mp3"
     },
     {
-      "id": "cas",
+      "id": "t3",
       "word": "cá",
       "parts": [
         "c",
@@ -50,11 +53,11 @@
       "join": "+",
       "meaning": "Con cá.",
       "image": "images/cas.svg",
-      "audio": "audio/cas.mp3",
-      "audio_slow": "audio/cas_cham.mp3"
+      "audio": "audio/t3.mp3",
+      "audio_slow": "audio/t3_cham.mp3"
     },
     {
-      "id": "bes",
+      "id": "t4",
       "word": "bé",
       "parts": [
         "b",
@@ -64,11 +67,11 @@
       "join": "+",
       "meaning": "Em bé.",
       "image": "images/bes.svg",
-      "audio": "audio/bes.mp3",
-      "audio_slow": "audio/bes_cham.mp3"
+      "audio": "audio/t4.mp3",
+      "audio_slow": "audio/t4_cham.mp3"
     },
     {
-      "id": "bees",
+      "id": "t5",
       "word": "bế",
       "parts": [
         "b",
@@ -78,8 +81,8 @@
       "join": "+",
       "meaning": "Mẹ bế bé.",
       "image": "images/bees.svg",
-      "audio": "audio/bees.mp3",
-      "audio_slow": "audio/bees_cham.mp3"
+      "audio": "audio/t5.mp3",
+      "audio_slow": "audio/t5_cham.mp3"
     }
   ],
   "questions": [

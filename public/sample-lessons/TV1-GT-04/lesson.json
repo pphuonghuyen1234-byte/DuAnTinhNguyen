@@ -1,0 +1,226 @@
+{
+  "schema_version": "1.0",
+  "bundle_id": "TV1-GT-04",
+  "subject_id": "tieng-viet",
+  "subject": "Tiếng Việt",
+  "title": "Nhóm 4: Ghép từ",
+  "short": "Ghép từ",
+  "group": "m, n, g, gi, gh, nh, ng, ngh",
+  "lesson_ref": "Tiếng Việt 1, tập một, Bài 16–20",
+  "order": 0.15,
+  "cover": "images/gheg.svg",
+  "grade": "1",
+  "objectives": [
+    "Ghép hai tiếng thành từ: ghế gỗ, bé ngủ, nghỉ hè, bố mẹ"
+  ],
+  "estimated_minutes": 15,
+  "vocabulary": [
+    {
+      "id": "w1",
+      "word": "ghế gỗ",
+      "parts": [
+        "ghế",
+        "gỗ"
+      ],
+      "meaning": "Ghế làm bằng gỗ.",
+      "image": "images/gheg.svg",
+      "audio": "audio/w1.mp3",
+      "audio_slow": "audio/w1_cham.mp3"
+    },
+    {
+      "id": "w2",
+      "word": "bé ngủ",
+      "parts": [
+        "bé",
+        "ngủ"
+      ],
+      "meaning": "Bé đang ngủ.",
+      "image": "images/bengu.svg",
+      "audio": "audio/w2.mp3",
+      "audio_slow": "audio/w2_cham.mp3"
+    },
+    {
+      "id": "w3",
+      "word": "nghỉ hè",
+      "parts": [
+        "nghỉ",
+        "hè"
+      ],
+      "meaning": "Em được nghỉ hè.",
+      "image": "images/nghihe.svg",
+      "audio": "audio/w3.mp3",
+      "audio_slow": "audio/w3_cham.mp3"
+    },
+    {
+      "id": "w4",
+      "word": "bố mẹ",
+      "parts": [
+        "bố",
+        "mẹ"
+      ],
+      "meaning": "Bố mẹ của em.",
+      "image": "images/bome.svg",
+      "audio": "audio/w4.mp3",
+      "audio_slow": "audio/w4_cham.mp3"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single_choice",
+      "prompt": "Em chọn tiếng còn thiếu.",
+      "label": "ghế gỗ",
+      "image": "images/gheg.svg",
+      "frame": [
+        "ghế",
+        "?"
+      ],
+      "join": "",
+      "audio": "audio/q1.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "gà"
+        },
+        {
+          "id": "b",
+          "text": "gỗ"
+        },
+        {
+          "id": "c",
+          "text": "nhà"
+        }
+      ],
+      "correct": "b",
+      "explain_right": "Ghế gỗ.",
+      "audio_right": "audio/q1_dung.mp3",
+      "explain_wrong": {
+        "a": "Đây là gà. Em tìm gỗ nhé!",
+        "c": "Đây là nhà. Em tìm gỗ nhé!"
+      },
+      "explain_audio": {
+        "a": "audio/q1_a.mp3",
+        "c": "audio/q1_c.mp3"
+      },
+      "teacher_tip": "Cho chỉ đồ bằng gỗ trong lớp."
+    },
+    {
+      "id": "q2",
+      "type": "single_choice",
+      "prompt": "Em chọn tiếng còn thiếu.",
+      "label": "bé ngủ",
+      "image": "images/bengu.svg",
+      "frame": [
+        "bé",
+        "?"
+      ],
+      "join": "",
+      "audio": "audio/q2.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "ngủ"
+        },
+        {
+          "id": "b",
+          "text": "nghỉ"
+        },
+        {
+          "id": "c",
+          "text": "mẹ"
+        }
+      ],
+      "correct": "a",
+      "explain_right": "Bé ngủ.",
+      "audio_right": "audio/q2_dung.mp3",
+      "explain_wrong": {
+        "b": "Đây là nghỉ. Em tìm ngủ nhé!",
+        "c": "Đây là mẹ. Em tìm ngủ nhé!"
+      },
+      "explain_audio": {
+        "b": "audio/q2_b.mp3",
+        "c": "audio/q2_c.mp3"
+      },
+      "teacher_tip": "Cho làm động tác ngủ."
+    },
+    {
+      "id": "q3",
+      "type": "single_choice",
+      "prompt": "Em chọn tiếng còn thiếu.",
+      "label": "nghỉ hè",
+      "image": "images/nghihe.svg",
+      "frame": [
+        "?",
+        "hè"
+      ],
+      "join": "",
+      "audio": "audio/q3.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "ngủ"
+        },
+        {
+          "id": "b",
+          "text": "ghế"
+        },
+        {
+          "id": "c",
+          "text": "nghỉ"
+        }
+      ],
+      "correct": "c",
+      "explain_right": "Nghỉ hè.",
+      "audio_right": "audio/q3_dung.mp3",
+      "explain_wrong": {
+        "a": "Đây là ngủ. Em tìm nghỉ nhé!",
+        "b": "Đây là ghế. Em tìm nghỉ nhé!"
+      },
+      "explain_audio": {
+        "a": "audio/q3_a.mp3",
+        "b": "audio/q3_b.mp3"
+      },
+      "teacher_tip": "Hỏi các em nghỉ hè làm gì."
+    },
+    {
+      "id": "q4",
+      "type": "single_choice",
+      "prompt": "Em chọn tiếng còn thiếu.",
+      "label": "bố mẹ",
+      "image": "images/bome.svg",
+      "frame": [
+        "bố",
+        "?"
+      ],
+      "join": "",
+      "audio": "audio/q4.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "mẹ"
+        },
+        {
+          "id": "b",
+          "text": "bé"
+        },
+        {
+          "id": "c",
+          "text": "nhà"
+        }
+      ],
+      "correct": "a",
+      "explain_right": "Bố mẹ.",
+      "audio_right": "audio/q4_dung.mp3",
+      "explain_wrong": {
+        "b": "Đây là bé. Em tìm mẹ nhé!",
+        "c": "Đây là nhà. Em tìm mẹ nhé!"
+      },
+      "explain_audio": {
+        "b": "audio/q4_b.mp3",
+        "c": "audio/q4_c.mp3"
+      },
+      "teacher_tip": "Cho nói một câu về bố mẹ."
+    }
+  ],
+  "pdf_fallback": "pdf/TV1-GT-04_A4.pdf"
+}

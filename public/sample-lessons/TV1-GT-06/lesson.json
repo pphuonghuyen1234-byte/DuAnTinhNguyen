@@ -1,0 +1,226 @@
+{
+  "schema_version": "1.0",
+  "bundle_id": "TV1-GT-06",
+  "subject_id": "tieng-viet",
+  "subject": "Tiếng Việt",
+  "title": "Nhóm 6: Ghép từ",
+  "short": "Ghép từ",
+  "group": "ph, qu, v, x, y",
+  "lesson_ref": "Tiếng Việt 1, tập một, Bài 26–30",
+  "order": 0.21,
+  "cover": "images/quale.svg",
+  "grade": "1",
+  "objectives": [
+    "Ghép hai tiếng thành từ: quả lê, y tá, vỏ sò, quả dừa"
+  ],
+  "estimated_minutes": 15,
+  "vocabulary": [
+    {
+      "id": "w1",
+      "word": "quả lê",
+      "parts": [
+        "quả",
+        "lê"
+      ],
+      "meaning": "Quả lê.",
+      "image": "images/quale.svg",
+      "audio": "audio/w1.mp3",
+      "audio_slow": "audio/w1_cham.mp3"
+    },
+    {
+      "id": "w2",
+      "word": "y tá",
+      "parts": [
+        "y",
+        "tá"
+      ],
+      "meaning": "Cô y tá.",
+      "image": "images/yta.svg",
+      "audio": "audio/w2.mp3",
+      "audio_slow": "audio/w2_cham.mp3"
+    },
+    {
+      "id": "w3",
+      "word": "vỏ sò",
+      "parts": [
+        "vỏ",
+        "sò"
+      ],
+      "meaning": "Vỏ của con sò.",
+      "image": "images/voso.svg",
+      "audio": "audio/w3.mp3",
+      "audio_slow": "audio/w3_cham.mp3"
+    },
+    {
+      "id": "w4",
+      "word": "quả dừa",
+      "parts": [
+        "quả",
+        "dừa"
+      ],
+      "meaning": "Quả dừa.",
+      "image": "images/quadua.svg",
+      "audio": "audio/w4.mp3",
+      "audio_slow": "audio/w4_cham.mp3"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single_choice",
+      "prompt": "Em chọn tiếng còn thiếu.",
+      "label": "quả lê",
+      "image": "images/quale.svg",
+      "frame": [
+        "quả",
+        "?"
+      ],
+      "join": "",
+      "audio": "audio/q1.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "lê"
+        },
+        {
+          "id": "b",
+          "text": "lá"
+        },
+        {
+          "id": "c",
+          "text": "xe"
+        }
+      ],
+      "correct": "a",
+      "explain_right": "Quả lê.",
+      "audio_right": "audio/q1_dung.mp3",
+      "explain_wrong": {
+        "b": "Đây là lá. Em tìm lê nhé!",
+        "c": "Đây là xe. Em tìm lê nhé!"
+      },
+      "explain_audio": {
+        "b": "audio/q1_b.mp3",
+        "c": "audio/q1_c.mp3"
+      },
+      "teacher_tip": "Cho kể tên các loại quả."
+    },
+    {
+      "id": "q2",
+      "type": "single_choice",
+      "prompt": "Em chọn tiếng còn thiếu.",
+      "label": "y tá",
+      "image": "images/yta.svg",
+      "frame": [
+        "y",
+        "?"
+      ],
+      "join": "",
+      "audio": "audio/q2.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "tô"
+        },
+        {
+          "id": "b",
+          "text": "tá"
+        },
+        {
+          "id": "c",
+          "text": "vé"
+        }
+      ],
+      "correct": "b",
+      "explain_right": "Y tá.",
+      "audio_right": "audio/q2_dung.mp3",
+      "explain_wrong": {
+        "a": "Đây là tô. Em tìm tá nhé!",
+        "c": "Đây là vé. Em tìm tá nhé!"
+      },
+      "explain_audio": {
+        "a": "audio/q2_a.mp3",
+        "c": "audio/q2_c.mp3"
+      },
+      "teacher_tip": "Hỏi y tá làm việc ở đâu."
+    },
+    {
+      "id": "q3",
+      "type": "single_choice",
+      "prompt": "Em chọn tiếng còn thiếu.",
+      "label": "vỏ sò",
+      "image": "images/voso.svg",
+      "frame": [
+        "?",
+        "sò"
+      ],
+      "join": "",
+      "audio": "audio/q3.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "vở"
+        },
+        {
+          "id": "b",
+          "text": "vỏ"
+        },
+        {
+          "id": "c",
+          "text": "phở"
+        }
+      ],
+      "correct": "b",
+      "explain_right": "Vỏ sò.",
+      "audio_right": "audio/q3_dung.mp3",
+      "explain_wrong": {
+        "a": "Đây là vở. Em tìm vỏ nhé!",
+        "c": "Đây là phở. Em tìm vỏ nhé!"
+      },
+      "explain_audio": {
+        "a": "audio/q3_a.mp3",
+        "c": "audio/q3_c.mp3"
+      },
+      "teacher_tip": "Cho đọc nối vỏ, vở."
+    },
+    {
+      "id": "q4",
+      "type": "single_choice",
+      "prompt": "Em chọn tiếng còn thiếu.",
+      "label": "quả dừa",
+      "image": "images/quadua.svg",
+      "frame": [
+        "quả",
+        "?"
+      ],
+      "join": "",
+      "audio": "audio/q4.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "dưa"
+        },
+        {
+          "id": "b",
+          "text": "cua"
+        },
+        {
+          "id": "c",
+          "text": "dừa"
+        }
+      ],
+      "correct": "c",
+      "explain_right": "Quả dừa.",
+      "audio_right": "audio/q4_dung.mp3",
+      "explain_wrong": {
+        "a": "Đây là dưa. Em tìm dừa nhé!",
+        "b": "Đây là cua. Em tìm dừa nhé!"
+      },
+      "explain_audio": {
+        "a": "audio/q4_a.mp3",
+        "b": "audio/q4_b.mp3"
+      },
+      "teacher_tip": "Cho so dưa và dừa."
+    }
+  ],
+  "pdf_fallback": "pdf/TV1-GT-06_A4.pdf"
+}

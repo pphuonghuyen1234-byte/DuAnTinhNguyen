@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0",
+  "bundle_id": "TV1-CH-06",
+  "subject_id": "tieng-viet",
+  "subject": "Tiếng Việt",
+  "title": "Nhóm 6: Học chữ",
+  "short": "Học chữ",
+  "group": "ph, qu, v, x, y",
+  "lesson_ref": "Tiếng Việt 1, tập một, Bài 26–30",
+  "order": 0.19,
+  "cover": "images/q.svg",
+  "grade": "1",
+  "objectives": [
+    "Nhận ra các chữ ph, qu, v, x, y",
+    "Chọn được chữ đứng đầu một từ quen"
+  ],
+  "estimated_minutes": 15,
+  "vocabulary": [
+    {
+      "id": "c1",
+      "letter": "ph",
+      "word": "phở",
+      "meaning": "Từ “phở” có ph.",
+      "image": "images/pho.svg",
+      "audio": "audio/c1.mp3",
+      "audio_slow": "audio/c1_cham.mp3"
+    },
+    {
+      "id": "c2",
+      "letter": "qu",
+      "word": "quả cam",
+      "meaning": "Từ “quả cam” có qu.",
+      "image": "images/q.svg",
+      "audio": "audio/c2.mp3",
+      "audio_slow": "audio/c2_cham.mp3"
+    },
+    {
+      "id": "c3",
+      "letter": "v",
+      "word": "voi",
+      "meaning": "Từ “voi” có v.",
+      "image": "images/voi.svg",
+      "audio": "audio/c3.mp3",
+      "audio_slow": "audio/c3_cham.mp3"
+    },
+    {
+      "id": "c4",
+      "letter": "x",
+      "word": "xe",
+      "meaning": "Từ “xe” có x.",
+      "image": "images/xe.svg",
+      "audio": "audio/c4.mp3",
+      "audio_slow": "audio/c4_cham.mp3"
+    },
+    {
+      "id": "c5",
+      "letter": "y",
+      "word": "y tá",
+      "meaning": "Từ “y tá” có y.",
+      "image": "images/yta.svg",
+      "audio": "audio/c5.mp3",
+      "audio_slow": "audio/c5_cham.mp3"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single_choice",
+      "prompt": "Chữ nào đứng đầu?",
+      "label": "voi",
+      "image": "images/voi.svg",
+      "audio": "audio/q1.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "x"
+        },
+        {
+          "id": "b",
+          "text": "v"
+        },
+        {
+          "id": "c",
+          "text": "ph"
+        }
+      ],
+      "correct": "b",
+      "explain_right": "Voi.",
+      "audio_right": "audio/q1_dung.mp3",
+      "explain_wrong": {
+        "a": "Chưa đúng. Em nghe lại nhé: voi.",
+        "c": "Chưa đúng. Em nghe lại nhé: voi."
+      },
+      "explain_audio": {
+        "a": "audio/q1_a.mp3",
+        "c": "audio/q1_c.mp3"
+      },
+      "teacher_tip": "Cho tô chữ v trên không."
+    },
+    {
+      "id": "q2",
+      "type": "single_choice",
+      "prompt": "Chữ nào đứng đầu?",
+      "label": "xe",
+      "image": "images/xe.svg",
+      "audio": "audio/q2.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "x"
+        },
+        {
+          "id": "b",
+          "text": "v"
+        },
+        {
+          "id": "c",
+          "text": "qu"
+        }
+      ],
+      "correct": "a",
+      "explain_right": "Xe.",
+      "audio_right": "audio/q2_dung.mp3",
+      "explain_wrong": {
+        "b": "Chưa đúng. Em nghe lại nhé: xe.",
+        "c": "Chưa đúng. Em nghe lại nhé: xe."
+      },
+      "explain_audio": {
+        "b": "audio/q2_b.mp3",
+        "c": "audio/q2_c.mp3"
+      },
+      "teacher_tip": "Chỉ hai nét chéo của x."
+    },
+    {
+      "id": "q3",
+      "type": "single_choice",
+      "prompt": "Chữ nào đứng đầu?",
+      "label": "phở",
+      "image": "images/pho.svg",
+      "audio": "audio/q3.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "v"
+        },
+        {
+          "id": "b",
+          "text": "x"
+        },
+        {
+          "id": "c",
+          "text": "ph"
+        }
+      ],
+      "correct": "c",
+      "explain_right": "Phở.",
+      "audio_right": "audio/q3_dung.mp3",
+      "explain_wrong": {
+        "a": "Chưa đúng. Em nghe lại nhé: phở.",
+        "b": "Chưa đúng. Em nghe lại nhé: phở."
+      },
+      "explain_audio": {
+        "a": "audio/q3_a.mp3",
+        "b": "audio/q3_b.mp3"
+      },
+      "teacher_tip": "Chỉ hai chữ p và h đứng liền nhau."
+    }
+  ],
+  "pdf_fallback": "pdf/TV1-CH-06_A4.pdf"
+}

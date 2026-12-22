@@ -1,0 +1,232 @@
+{
+  "schema_version": "1.0",
+  "bundle_id": "TV1-GC-02",
+  "subject_id": "tieng-viet",
+  "subject": "Tiếng Việt",
+  "title": "Nhóm 2: Ghép chữ",
+  "short": "Ghép chữ",
+  "group": "o, ô, d, đ, ơ",
+  "lesson_ref": "Tiếng Việt 1, tập một, Bài 6–10",
+  "order": 0.08,
+  "cover": "images/co_.svg",
+  "grade": "1",
+  "objectives": [
+    "Ghép chữ và dấu thành tiếng: bò, cỏ, bọ, đỗ, dê"
+  ],
+  "estimated_minutes": 15,
+  "vocabulary": [
+    {
+      "id": "t1",
+      "word": "bò",
+      "parts": [
+        "b",
+        "o",
+        "huyền"
+      ],
+      "join": "+",
+      "meaning": "Con bò.",
+      "image": "images/bo2.svg",
+      "audio": "audio/t1.mp3",
+      "audio_slow": "audio/t1_cham.mp3"
+    },
+    {
+      "id": "t2",
+      "word": "cỏ",
+      "parts": [
+        "c",
+        "o",
+        "hỏi"
+      ],
+      "join": "+",
+      "meaning": "Bụi cỏ.",
+      "image": "images/co_.svg",
+      "audio": "audio/t2.mp3",
+      "audio_slow": "audio/t2_cham.mp3"
+    },
+    {
+      "id": "t3",
+      "word": "bọ",
+      "parts": [
+        "b",
+        "o",
+        "nặng"
+      ],
+      "join": "+",
+      "meaning": "Con bọ.",
+      "image": "images/bo_.svg",
+      "audio": "audio/t3.mp3",
+      "audio_slow": "audio/t3_cham.mp3"
+    },
+    {
+      "id": "t4",
+      "word": "đỗ",
+      "parts": [
+        "đ",
+        "ô",
+        "ngã"
+      ],
+      "join": "+",
+      "meaning": "Hạt đỗ, có nơi gọi là đậu.",
+      "image": "images/dod.svg",
+      "audio": "audio/t4.mp3",
+      "audio_slow": "audio/t4_cham.mp3"
+    },
+    {
+      "id": "t5",
+      "word": "dê",
+      "parts": [
+        "d",
+        "ê"
+      ],
+      "join": "+",
+      "meaning": "Con dê.",
+      "image": "images/de.svg",
+      "audio": "audio/t5.mp3",
+      "audio_slow": "audio/t5_cham.mp3"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single_choice",
+      "prompt": "Em chọn dấu còn thiếu.",
+      "label": "bọ",
+      "image": "images/bo_.svg",
+      "frame": [
+        "b",
+        "o",
+        "?"
+      ],
+      "join": "+",
+      "audio": "audio/q1.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "hỏi",
+          "tone": "hoi"
+        },
+        {
+          "id": "b",
+          "text": "nặng",
+          "tone": "nang"
+        }
+      ],
+      "correct": "b",
+      "explain_right": "Bọ.",
+      "audio_right": "audio/q1_dung.mp3",
+      "explain_wrong": {
+        "a": "Ghép vậy thành bỏ. Em tìm bọ nhé!"
+      },
+      "explain_audio": {
+        "a": "audio/q1_a.mp3"
+      },
+      "teacher_tip": "Dấu nặng nằm dưới chữ."
+    },
+    {
+      "id": "q2",
+      "type": "single_choice",
+      "prompt": "Em chọn dấu còn thiếu.",
+      "label": "cỏ",
+      "image": "images/co_.svg",
+      "frame": [
+        "c",
+        "o",
+        "?"
+      ],
+      "join": "+",
+      "audio": "audio/q2.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "hỏi",
+          "tone": "hoi"
+        },
+        {
+          "id": "b",
+          "text": "huyền",
+          "tone": "huyen"
+        }
+      ],
+      "correct": "a",
+      "explain_right": "Cỏ.",
+      "audio_right": "audio/q2_dung.mp3",
+      "explain_wrong": {
+        "b": "Ghép vậy thành cò. Em tìm cỏ nhé!"
+      },
+      "explain_audio": {
+        "b": "audio/q2_b.mp3"
+      },
+      "teacher_tip": "Cho đọc nối cò, cỏ và so hai dấu."
+    },
+    {
+      "id": "q3",
+      "type": "single_choice",
+      "prompt": "Em chọn dấu còn thiếu.",
+      "label": "đỗ",
+      "image": "images/dod.svg",
+      "frame": [
+        "đ",
+        "ô",
+        "?"
+      ],
+      "join": "+",
+      "audio": "audio/q3.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "ngã",
+          "tone": "nga"
+        },
+        {
+          "id": "b",
+          "text": "hỏi",
+          "tone": "hoi"
+        }
+      ],
+      "correct": "a",
+      "explain_right": "Đỗ.",
+      "audio_right": "audio/q3_dung.mp3",
+      "explain_wrong": {
+        "b": "Ghép vậy thành đổ. Em tìm đỗ nhé!"
+      },
+      "explain_audio": {
+        "b": "audio/q3_b.mp3"
+      },
+      "teacher_tip": "Cho đọc nối đổ, đỗ."
+    },
+    {
+      "id": "q4",
+      "type": "single_choice",
+      "prompt": "Em chọn chữ còn thiếu.",
+      "label": "dê",
+      "image": "images/de.svg",
+      "frame": [
+        "?",
+        "ê"
+      ],
+      "join": "+",
+      "audio": "audio/q4.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "đ"
+        },
+        {
+          "id": "b",
+          "text": "d"
+        }
+      ],
+      "correct": "b",
+      "explain_right": "Dê.",
+      "audio_right": "audio/q4_dung.mp3",
+      "explain_wrong": {
+        "a": "Ghép vậy thành đê. Em tìm dê nhé!"
+      },
+      "explain_audio": {
+        "a": "audio/q4_a.mp3"
+      },
+      "teacher_tip": "Chỉ vào nét ngang của đ."
+    }
+  ],
+  "pdf_fallback": "pdf/TV1-GC-02_A4.pdf"
+}

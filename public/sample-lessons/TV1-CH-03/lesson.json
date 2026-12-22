@@ -1,0 +1,197 @@
+{
+  "schema_version": "1.0",
+  "bundle_id": "TV1-CH-03",
+  "subject_id": "tieng-viet",
+  "subject": "Tiếng Việt",
+  "title": "Nhóm 3: Học chữ",
+  "short": "Học chữ",
+  "group": "i, k, h, l, u, ư, ch, kh",
+  "lesson_ref": "Tiếng Việt 1, tập một, Bài 11–15",
+  "order": 0.1,
+  "cover": "images/k.svg",
+  "grade": "1",
+  "objectives": [
+    "Nhận ra các chữ i, k, h, l, u, ư, ch, kh",
+    "Chọn được chữ đứng đầu một từ quen"
+  ],
+  "estimated_minutes": 15,
+  "vocabulary": [
+    {
+      "id": "c1",
+      "letter": "i",
+      "word": "chim",
+      "meaning": "Từ “chim” có i.",
+      "image": "images/i.svg",
+      "audio": "audio/c1.mp3",
+      "audio_slow": "audio/c1_cham.mp3"
+    },
+    {
+      "id": "c2",
+      "letter": "k",
+      "word": "kéo",
+      "meaning": "Từ “kéo” có k.",
+      "image": "images/k.svg",
+      "audio": "audio/c2.mp3",
+      "audio_slow": "audio/c2_cham.mp3"
+    },
+    {
+      "id": "c3",
+      "letter": "h",
+      "word": "hoa",
+      "meaning": "Từ “hoa” có h.",
+      "image": "images/h.svg",
+      "audio": "audio/c3.mp3",
+      "audio_slow": "audio/c3_cham.mp3"
+    },
+    {
+      "id": "c4",
+      "letter": "l",
+      "word": "lá",
+      "meaning": "Từ “lá” có l.",
+      "image": "images/la.svg",
+      "audio": "audio/c4.mp3",
+      "audio_slow": "audio/c4_cham.mp3"
+    },
+    {
+      "id": "c5",
+      "letter": "u",
+      "word": "mũ",
+      "meaning": "Từ “mũ” có u.",
+      "image": "images/u.svg",
+      "audio": "audio/c5.mp3",
+      "audio_slow": "audio/c5_cham.mp3"
+    },
+    {
+      "id": "c6",
+      "letter": "ư",
+      "word": "sư tử",
+      "meaning": "Từ “sư tử” có ư.",
+      "image": "images/sutu.svg",
+      "audio": "audio/c6.mp3",
+      "audio_slow": "audio/c6_cham.mp3"
+    },
+    {
+      "id": "c7",
+      "letter": "ch",
+      "word": "chó",
+      "meaning": "Từ “chó” có ch.",
+      "image": "images/cho.svg",
+      "audio": "audio/c7.mp3",
+      "audio_slow": "audio/c7_cham.mp3"
+    },
+    {
+      "id": "c8",
+      "letter": "kh",
+      "word": "khỉ",
+      "meaning": "Từ “khỉ” có kh.",
+      "image": "images/khi.svg",
+      "audio": "audio/c8.mp3",
+      "audio_slow": "audio/c8_cham.mp3"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single_choice",
+      "prompt": "Chữ nào đứng đầu?",
+      "label": "lá",
+      "image": "images/la.svg",
+      "audio": "audio/q1.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "h"
+        },
+        {
+          "id": "b",
+          "text": "l"
+        },
+        {
+          "id": "c",
+          "text": "i"
+        }
+      ],
+      "correct": "b",
+      "explain_right": "Lá.",
+      "audio_right": "audio/q1_dung.mp3",
+      "explain_wrong": {
+        "a": "Chưa đúng. Em nghe lại nhé: lá.",
+        "c": "Chưa đúng. Em nghe lại nhé: lá."
+      },
+      "explain_audio": {
+        "a": "audio/q1_a.mp3",
+        "c": "audio/q1_c.mp3"
+      },
+      "teacher_tip": "Cho các em nói “lá” và để ý đầu lưỡi."
+    },
+    {
+      "id": "q2",
+      "type": "single_choice",
+      "prompt": "Chữ nào đứng đầu?",
+      "label": "hoa",
+      "image": "images/h.svg",
+      "audio": "audio/q2.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "h"
+        },
+        {
+          "id": "b",
+          "text": "l"
+        },
+        {
+          "id": "c",
+          "text": "u"
+        }
+      ],
+      "correct": "a",
+      "explain_right": "Hoa.",
+      "audio_right": "audio/q2_dung.mp3",
+      "explain_wrong": {
+        "b": "Chưa đúng. Em nghe lại nhé: hoa.",
+        "c": "Chưa đúng. Em nghe lại nhé: hoa."
+      },
+      "explain_audio": {
+        "b": "audio/q2_b.mp3",
+        "c": "audio/q2_c.mp3"
+      },
+      "teacher_tip": "Cho so nét của h và l."
+    },
+    {
+      "id": "q3",
+      "type": "single_choice",
+      "prompt": "Chữ nào đứng đầu?",
+      "label": "khỉ",
+      "image": "images/khi.svg",
+      "audio": "audio/q3.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "l"
+        },
+        {
+          "id": "b",
+          "text": "ch"
+        },
+        {
+          "id": "c",
+          "text": "kh"
+        }
+      ],
+      "correct": "c",
+      "explain_right": "Khỉ.",
+      "audio_right": "audio/q3_dung.mp3",
+      "explain_wrong": {
+        "a": "Chưa đúng. Em nghe lại nhé: khỉ.",
+        "b": "Chưa đúng. Em nghe lại nhé: khỉ."
+      },
+      "explain_audio": {
+        "a": "audio/q3_a.mp3",
+        "b": "audio/q3_b.mp3"
+      },
+      "teacher_tip": "Chỉ hai chữ k và h đứng liền nhau."
+    }
+  ],
+  "pdf_fallback": "pdf/TV1-CH-03_A4.pdf"
+}

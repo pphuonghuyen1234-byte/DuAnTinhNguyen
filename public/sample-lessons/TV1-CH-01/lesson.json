@@ -3,60 +3,63 @@
   "bundle_id": "TV1-CH-01",
   "subject_id": "tieng-viet",
   "subject": "Tiếng Việt",
-  "title": "a, b, c, e, ê",
-  "order": 0.2,
+  "title": "Nhóm 1: Học chữ",
+  "short": "Học chữ",
+  "group": "a, b, c, e, ê",
+  "lesson_ref": "Tiếng Việt 1, tập một, Bài 1–5",
+  "order": 0.04,
   "cover": "images/b.svg",
   "grade": "1",
   "objectives": [
-    "Nhận ra 5 chữ a, b, c, e, ê",
+    "Nhận ra các chữ a, b, c, e, ê",
     "Chọn được chữ đứng đầu một từ quen"
   ],
   "estimated_minutes": 15,
   "vocabulary": [
     {
-      "id": "a",
+      "id": "c1",
       "letter": "a",
       "word": "áo",
-      "meaning": "Từ “áo” có chữ a.",
+      "meaning": "Từ “áo” có a.",
       "image": "images/a.svg",
-      "audio": "audio/a.mp3",
-      "audio_slow": "audio/a_cham.mp3"
+      "audio": "audio/c1.mp3",
+      "audio_slow": "audio/c1_cham.mp3"
     },
     {
-      "id": "b",
+      "id": "c2",
       "letter": "b",
       "word": "bò",
-      "meaning": "Từ “bò” có chữ b.",
+      "meaning": "Từ “bò” có b.",
       "image": "images/b.svg",
-      "audio": "audio/b.mp3",
-      "audio_slow": "audio/b_cham.mp3"
+      "audio": "audio/c2.mp3",
+      "audio_slow": "audio/c2_cham.mp3"
     },
     {
-      "id": "c",
+      "id": "c3",
       "letter": "c",
       "word": "cá",
-      "meaning": "Từ “cá” có chữ c.",
+      "meaning": "Từ “cá” có c.",
       "image": "images/c.svg",
-      "audio": "audio/c.mp3",
-      "audio_slow": "audio/c_cham.mp3"
+      "audio": "audio/c3.mp3",
+      "audio_slow": "audio/c3_cham.mp3"
     },
     {
-      "id": "e",
+      "id": "c4",
       "letter": "e",
       "word": "em bé",
-      "meaning": "Từ “em bé” có chữ e.",
+      "meaning": "Từ “em bé” có e.",
       "image": "images/e.svg",
-      "audio": "audio/e.mp3",
-      "audio_slow": "audio/e_cham.mp3"
+      "audio": "audio/c4.mp3",
+      "audio_slow": "audio/c4_cham.mp3"
     },
     {
-      "id": "ee",
+      "id": "c5",
       "letter": "ê",
       "word": "ghế",
-      "meaning": "Từ “ghế” có chữ ê.",
+      "meaning": "Từ “ghế” có ê.",
       "image": "images/ee.svg",
-      "audio": "audio/ee.mp3",
-      "audio_slow": "audio/ee_cham.mp3"
+      "audio": "audio/c5.mp3",
+      "audio_slow": "audio/c5_cham.mp3"
     }
   ],
   "questions": [

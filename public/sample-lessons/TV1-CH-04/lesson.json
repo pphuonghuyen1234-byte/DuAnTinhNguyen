@@ -1,0 +1,197 @@
+{
+  "schema_version": "1.0",
+  "bundle_id": "TV1-CH-04",
+  "subject_id": "tieng-viet",
+  "subject": "Tiếng Việt",
+  "title": "Nhóm 4: Học chữ",
+  "short": "Học chữ",
+  "group": "m, n, g, gi, gh, nh, ng, ngh",
+  "lesson_ref": "Tiếng Việt 1, tập một, Bài 16–20",
+  "order": 0.13,
+  "cover": "images/n.svg",
+  "grade": "1",
+  "objectives": [
+    "Nhận ra các chữ m, n, g, gi, gh, nh, ng, ngh",
+    "Chọn được chữ đứng đầu một từ quen"
+  ],
+  "estimated_minutes": 15,
+  "vocabulary": [
+    {
+      "id": "c1",
+      "letter": "m",
+      "word": "mèo",
+      "meaning": "Từ “mèo” có m.",
+      "image": "images/m.svg",
+      "audio": "audio/c1.mp3",
+      "audio_slow": "audio/c1_cham.mp3"
+    },
+    {
+      "id": "c2",
+      "letter": "n",
+      "word": "nơ",
+      "meaning": "Từ “nơ” có n.",
+      "image": "images/n.svg",
+      "audio": "audio/c2.mp3",
+      "audio_slow": "audio/c2_cham.mp3"
+    },
+    {
+      "id": "c3",
+      "letter": "g",
+      "word": "gà",
+      "meaning": "Từ “gà” có g.",
+      "image": "images/ga.svg",
+      "audio": "audio/c3.mp3",
+      "audio_slow": "audio/c3_cham.mp3"
+    },
+    {
+      "id": "c4",
+      "letter": "gi",
+      "word": "giỏ",
+      "meaning": "Từ “giỏ” có gi.",
+      "image": "images/gio.svg",
+      "audio": "audio/c4.mp3",
+      "audio_slow": "audio/c4_cham.mp3"
+    },
+    {
+      "id": "c5",
+      "letter": "gh",
+      "word": "ghế",
+      "meaning": "Từ “ghế” có gh.",
+      "image": "images/ghe.svg",
+      "audio": "audio/c5.mp3",
+      "audio_slow": "audio/c5_cham.mp3"
+    },
+    {
+      "id": "c6",
+      "letter": "nh",
+      "word": "nhà",
+      "meaning": "Từ “nhà” có nh.",
+      "image": "images/nha.svg",
+      "audio": "audio/c6.mp3",
+      "audio_slow": "audio/c6_cham.mp3"
+    },
+    {
+      "id": "c7",
+      "letter": "ng",
+      "word": "ngựa",
+      "meaning": "Từ “ngựa” có ng.",
+      "image": "images/ngua.svg",
+      "audio": "audio/c7.mp3",
+      "audio_slow": "audio/c7_cham.mp3"
+    },
+    {
+      "id": "c8",
+      "letter": "ngh",
+      "word": "nghé",
+      "meaning": "Từ “nghé” có ngh.",
+      "image": "images/nghe.svg",
+      "audio": "audio/c8.mp3",
+      "audio_slow": "audio/c8_cham.mp3"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single_choice",
+      "prompt": "Chữ nào đứng đầu?",
+      "label": "mèo",
+      "image": "images/m.svg",
+      "audio": "audio/q1.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "n"
+        },
+        {
+          "id": "b",
+          "text": "m"
+        },
+        {
+          "id": "c",
+          "text": "g"
+        }
+      ],
+      "correct": "b",
+      "explain_right": "Mèo.",
+      "audio_right": "audio/q1_dung.mp3",
+      "explain_wrong": {
+        "a": "Chưa đúng. Em nghe lại nhé: mèo.",
+        "c": "Chưa đúng. Em nghe lại nhé: mèo."
+      },
+      "explain_audio": {
+        "a": "audio/q1_a.mp3",
+        "c": "audio/q1_c.mp3"
+      },
+      "teacher_tip": "Cho các em nói “mèo” và để ý hai môi khép."
+    },
+    {
+      "id": "q2",
+      "type": "single_choice",
+      "prompt": "Chữ nào đứng đầu?",
+      "label": "nhà",
+      "image": "images/nha.svg",
+      "audio": "audio/q2.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "m"
+        },
+        {
+          "id": "b",
+          "text": "nh"
+        },
+        {
+          "id": "c",
+          "text": "ng"
+        }
+      ],
+      "correct": "b",
+      "explain_right": "Nhà.",
+      "audio_right": "audio/q2_dung.mp3",
+      "explain_wrong": {
+        "a": "Chưa đúng. Em nghe lại nhé: nhà.",
+        "c": "Chưa đúng. Em nghe lại nhé: nhà."
+      },
+      "explain_audio": {
+        "a": "audio/q2_a.mp3",
+        "c": "audio/q2_c.mp3"
+      },
+      "teacher_tip": "Chỉ hai chữ n và h đứng liền nhau."
+    },
+    {
+      "id": "q3",
+      "type": "single_choice",
+      "prompt": "Chữ nào đứng đầu?",
+      "label": "gà",
+      "image": "images/ga.svg",
+      "audio": "audio/q3.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "g"
+        },
+        {
+          "id": "b",
+          "text": "m"
+        },
+        {
+          "id": "c",
+          "text": "nh"
+        }
+      ],
+      "correct": "a",
+      "explain_right": "Gà.",
+      "audio_right": "audio/q3_dung.mp3",
+      "explain_wrong": {
+        "b": "Chưa đúng. Em nghe lại nhé: gà.",
+        "c": "Chưa đúng. Em nghe lại nhé: gà."
+      },
+      "explain_audio": {
+        "b": "audio/q3_b.mp3",
+        "c": "audio/q3_c.mp3"
+      },
+      "teacher_tip": "Cho tô chữ g trên không."
+    }
+  ],
+  "pdf_fallback": "pdf/TV1-CH-04_A4.pdf"
+}

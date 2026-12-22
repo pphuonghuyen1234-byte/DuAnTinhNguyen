@@ -1,0 +1,225 @@
+{
+  "schema_version": "1.0",
+  "bundle_id": "TV1-GC-05",
+  "subject_id": "tieng-viet",
+  "subject": "Tiếng Việt",
+  "title": "Nhóm 5: Ghép chữ",
+  "short": "Ghép chữ",
+  "group": "r, s, t, tr, th, ia, ua, ưa",
+  "lesson_ref": "Tiếng Việt 1, tập một, Bài 21–25",
+  "order": 0.17,
+  "cover": "images/ro.svg",
+  "grade": "1",
+  "objectives": [
+    "Ghép chữ và dấu thành tiếng: thỏ, rổ, cua, dưa, thìa"
+  ],
+  "estimated_minutes": 15,
+  "vocabulary": [
+    {
+      "id": "t1",
+      "word": "thỏ",
+      "parts": [
+        "th",
+        "o",
+        "hỏi"
+      ],
+      "join": "+",
+      "meaning": "Con thỏ.",
+      "image": "images/tho.svg",
+      "audio": "audio/t1.mp3",
+      "audio_slow": "audio/t1_cham.mp3"
+    },
+    {
+      "id": "t2",
+      "word": "rổ",
+      "parts": [
+        "r",
+        "ô",
+        "hỏi"
+      ],
+      "join": "+",
+      "meaning": "Cái rổ.",
+      "image": "images/ro.svg",
+      "audio": "audio/t2.mp3",
+      "audio_slow": "audio/t2_cham.mp3"
+    },
+    {
+      "id": "t3",
+      "word": "cua",
+      "parts": [
+        "c",
+        "ua"
+      ],
+      "join": "+",
+      "meaning": "Con cua.",
+      "image": "images/cua.svg",
+      "audio": "audio/t3.mp3",
+      "audio_slow": "audio/t3_cham.mp3"
+    },
+    {
+      "id": "t4",
+      "word": "dưa",
+      "parts": [
+        "d",
+        "ưa"
+      ],
+      "join": "+",
+      "meaning": "Quả dưa.",
+      "image": "images/dua.svg",
+      "audio": "audio/t4.mp3",
+      "audio_slow": "audio/t4_cham.mp3"
+    },
+    {
+      "id": "t5",
+      "word": "thìa",
+      "parts": [
+        "th",
+        "ia",
+        "huyền"
+      ],
+      "join": "+",
+      "meaning": "Cái thìa, có nơi gọi là muỗng.",
+      "image": "images/thia.svg",
+      "audio": "audio/t5.mp3",
+      "audio_slow": "audio/t5_cham.mp3"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single_choice",
+      "prompt": "Em chọn chữ còn thiếu.",
+      "label": "thỏ",
+      "image": "images/tho.svg",
+      "frame": [
+        "?",
+        "o",
+        "hỏi"
+      ],
+      "join": "+",
+      "audio": "audio/q1.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "gi"
+        },
+        {
+          "id": "b",
+          "text": "th"
+        }
+      ],
+      "correct": "b",
+      "explain_right": "Thỏ.",
+      "audio_right": "audio/q1_dung.mp3",
+      "explain_wrong": {
+        "a": "Ghép vậy thành giỏ. Em tìm thỏ nhé!"
+      },
+      "explain_audio": {
+        "a": "audio/q1_a.mp3"
+      },
+      "teacher_tip": "Cho đọc nối thỏ, giỏ."
+    },
+    {
+      "id": "q2",
+      "type": "single_choice",
+      "prompt": "Em chọn chữ còn thiếu.",
+      "label": "rổ",
+      "image": "images/ro.svg",
+      "frame": [
+        "?",
+        "ô",
+        "hỏi"
+      ],
+      "join": "+",
+      "audio": "audio/q2.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "r"
+        },
+        {
+          "id": "b",
+          "text": "t"
+        }
+      ],
+      "correct": "a",
+      "explain_right": "Rổ.",
+      "audio_right": "audio/q2_dung.mp3",
+      "explain_wrong": {
+        "b": "Ghép vậy thành tổ. Em tìm rổ nhé!"
+      },
+      "explain_audio": {
+        "b": "audio/q2_b.mp3"
+      },
+      "teacher_tip": "Cho đọc nối rổ, tổ."
+    },
+    {
+      "id": "q3",
+      "type": "single_choice",
+      "prompt": "Em chọn chữ còn thiếu.",
+      "label": "cua",
+      "image": "images/cua.svg",
+      "frame": [
+        "c",
+        "?"
+      ],
+      "join": "+",
+      "audio": "audio/q3.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "ưa"
+        },
+        {
+          "id": "b",
+          "text": "ua"
+        }
+      ],
+      "correct": "b",
+      "explain_right": "Cua.",
+      "audio_right": "audio/q3_dung.mp3",
+      "explain_wrong": {
+        "a": "Ghép vậy thành cưa. Em tìm cua nhé!"
+      },
+      "explain_audio": {
+        "a": "audio/q3_a.mp3"
+      },
+      "teacher_tip": "Cho so u và ư."
+    },
+    {
+      "id": "q4",
+      "type": "single_choice",
+      "prompt": "Em chọn chữ còn thiếu.",
+      "label": "thìa",
+      "image": "images/thia.svg",
+      "frame": [
+        "th",
+        "?",
+        "huyền"
+      ],
+      "join": "+",
+      "audio": "audio/q4.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "ia"
+        },
+        {
+          "id": "b",
+          "text": "ưa"
+        }
+      ],
+      "correct": "a",
+      "explain_right": "Thìa.",
+      "audio_right": "audio/q4_dung.mp3",
+      "explain_wrong": {
+        "b": "Ghép vậy thành thừa. Em tìm thìa nhé!"
+      },
+      "explain_audio": {
+        "b": "audio/q4_b.mp3"
+      },
+      "teacher_tip": "Cho đọc lại thờ, ia."
+    }
+  ],
+  "pdf_fallback": "pdf/TV1-GC-05_A4.pdf"
+}

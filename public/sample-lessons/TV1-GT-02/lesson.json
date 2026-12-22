@@ -1,0 +1,226 @@
+{
+  "schema_version": "1.0",
+  "bundle_id": "TV1-GT-02",
+  "subject_id": "tieng-viet",
+  "subject": "Tiếng Việt",
+  "title": "Nhóm 2: Ghép từ",
+  "short": "Ghép từ",
+  "group": "o, ô, d, đ, ơ",
+  "lesson_ref": "Tiếng Việt 1, tập một, Bài 6–10",
+  "order": 0.09,
+  "cover": "images/co.svg",
+  "grade": "1",
+  "objectives": [
+    "Ghép hai tiếng thành từ: cờ đỏ, bể cá, ô đỏ, cô bé"
+  ],
+  "estimated_minutes": 15,
+  "vocabulary": [
+    {
+      "id": "w1",
+      "word": "cờ đỏ",
+      "parts": [
+        "cờ",
+        "đỏ"
+      ],
+      "meaning": "Lá cờ màu đỏ.",
+      "image": "images/co.svg",
+      "audio": "audio/w1.mp3",
+      "audio_slow": "audio/w1_cham.mp3"
+    },
+    {
+      "id": "w2",
+      "word": "bể cá",
+      "parts": [
+        "bể",
+        "cá"
+      ],
+      "meaning": "Bể nuôi cá.",
+      "image": "images/beca.svg",
+      "audio": "audio/w2.mp3",
+      "audio_slow": "audio/w2_cham.mp3"
+    },
+    {
+      "id": "w3",
+      "word": "ô đỏ",
+      "parts": [
+        "ô",
+        "đỏ"
+      ],
+      "meaning": "Cái ô màu đỏ.",
+      "image": "images/odo.svg",
+      "audio": "audio/w3.mp3",
+      "audio_slow": "audio/w3_cham.mp3"
+    },
+    {
+      "id": "w4",
+      "word": "cô bé",
+      "parts": [
+        "cô",
+        "bé"
+      ],
+      "meaning": "Một cô bé.",
+      "image": "images/cobe.svg",
+      "audio": "audio/w4.mp3",
+      "audio_slow": "audio/w4_cham.mp3"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single_choice",
+      "prompt": "Em chọn tiếng còn thiếu.",
+      "label": "cờ đỏ",
+      "image": "images/co.svg",
+      "frame": [
+        "cờ",
+        "?"
+      ],
+      "join": "",
+      "audio": "audio/q1.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "bò"
+        },
+        {
+          "id": "b",
+          "text": "đỏ"
+        },
+        {
+          "id": "c",
+          "text": "cá"
+        }
+      ],
+      "correct": "b",
+      "explain_right": "Cờ đỏ.",
+      "audio_right": "audio/q1_dung.mp3",
+      "explain_wrong": {
+        "a": "Đây là bò. Em tìm đỏ nhé!",
+        "c": "Đây là cá. Em tìm đỏ nhé!"
+      },
+      "explain_audio": {
+        "a": "audio/q1_a.mp3",
+        "c": "audio/q1_c.mp3"
+      },
+      "teacher_tip": "Cho tìm đồ vật màu đỏ trong lớp."
+    },
+    {
+      "id": "q2",
+      "type": "single_choice",
+      "prompt": "Em chọn tiếng còn thiếu.",
+      "label": "bể cá",
+      "image": "images/beca.svg",
+      "frame": [
+        "bể",
+        "?"
+      ],
+      "join": "",
+      "audio": "audio/q2.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "cá"
+        },
+        {
+          "id": "b",
+          "text": "cỏ"
+        },
+        {
+          "id": "c",
+          "text": "bà"
+        }
+      ],
+      "correct": "a",
+      "explain_right": "Bể cá.",
+      "audio_right": "audio/q2_dung.mp3",
+      "explain_wrong": {
+        "b": "Đây là cỏ. Em tìm cá nhé!",
+        "c": "Đây là bà. Em tìm cá nhé!"
+      },
+      "explain_audio": {
+        "b": "audio/q2_b.mp3",
+        "c": "audio/q2_c.mp3"
+      },
+      "teacher_tip": "Cho kể trong bể có gì."
+    },
+    {
+      "id": "q3",
+      "type": "single_choice",
+      "prompt": "Em chọn tiếng còn thiếu.",
+      "label": "ô đỏ",
+      "image": "images/odo.svg",
+      "frame": [
+        "?",
+        "đỏ"
+      ],
+      "join": "",
+      "audio": "audio/q3.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "cô"
+        },
+        {
+          "id": "b",
+          "text": "bơ"
+        },
+        {
+          "id": "c",
+          "text": "ô"
+        }
+      ],
+      "correct": "c",
+      "explain_right": "Ô đỏ.",
+      "audio_right": "audio/q3_dung.mp3",
+      "explain_wrong": {
+        "a": "Đây là cô. Em tìm ô nhé!",
+        "b": "Đây là bơ. Em tìm ô nhé!"
+      },
+      "explain_audio": {
+        "a": "audio/q3_a.mp3",
+        "b": "audio/q3_b.mp3"
+      },
+      "teacher_tip": "Cho đọc nối ô, cô."
+    },
+    {
+      "id": "q4",
+      "type": "single_choice",
+      "prompt": "Em chọn tiếng còn thiếu.",
+      "label": "cô bé",
+      "image": "images/cobe.svg",
+      "frame": [
+        "cô",
+        "?"
+      ],
+      "join": "",
+      "audio": "audio/q4.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "bò"
+        },
+        {
+          "id": "b",
+          "text": "bé"
+        },
+        {
+          "id": "c",
+          "text": "bể"
+        }
+      ],
+      "correct": "b",
+      "explain_right": "Cô bé.",
+      "audio_right": "audio/q4_dung.mp3",
+      "explain_wrong": {
+        "a": "Đây là bò. Em tìm bé nhé!",
+        "c": "Đây là bể. Em tìm bé nhé!"
+      },
+      "explain_audio": {
+        "a": "audio/q4_a.mp3",
+        "c": "audio/q4_c.mp3"
+      },
+      "teacher_tip": "Cho đọc nối bé, bể."
+    }
+  ],
+  "pdf_fallback": "pdf/TV1-GT-02_A4.pdf"
+}

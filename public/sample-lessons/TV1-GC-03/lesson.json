@@ -1,0 +1,230 @@
+{
+  "schema_version": "1.0",
+  "bundle_id": "TV1-GC-03",
+  "subject_id": "tieng-viet",
+  "subject": "Tiếng Việt",
+  "title": "Nhóm 3: Ghép chữ",
+  "short": "Ghép chữ",
+  "group": "i, k, h, l, u, ư, ch, kh",
+  "lesson_ref": "Tiếng Việt 1, tập một, Bài 11–15",
+  "order": 0.11,
+  "cover": "images/ho.svg",
+  "grade": "1",
+  "objectives": [
+    "Ghép chữ và dấu thành tiếng: lá, hổ, chó, khỉ, lọ"
+  ],
+  "estimated_minutes": 15,
+  "vocabulary": [
+    {
+      "id": "t1",
+      "word": "lá",
+      "parts": [
+        "l",
+        "a",
+        "sắc"
+      ],
+      "join": "+",
+      "meaning": "Lá cây.",
+      "image": "images/la.svg",
+      "audio": "audio/t1.mp3",
+      "audio_slow": "audio/t1_cham.mp3"
+    },
+    {
+      "id": "t2",
+      "word": "hổ",
+      "parts": [
+        "h",
+        "ô",
+        "hỏi"
+      ],
+      "join": "+",
+      "meaning": "Con hổ.",
+      "image": "images/ho.svg",
+      "audio": "audio/t2.mp3",
+      "audio_slow": "audio/t2_cham.mp3"
+    },
+    {
+      "id": "t3",
+      "word": "chó",
+      "parts": [
+        "ch",
+        "o",
+        "sắc"
+      ],
+      "join": "+",
+      "meaning": "Con chó.",
+      "image": "images/cho.svg",
+      "audio": "audio/t3.mp3",
+      "audio_slow": "audio/t3_cham.mp3"
+    },
+    {
+      "id": "t4",
+      "word": "khỉ",
+      "parts": [
+        "kh",
+        "i",
+        "hỏi"
+      ],
+      "join": "+",
+      "meaning": "Con khỉ.",
+      "image": "images/khi.svg",
+      "audio": "audio/t4.mp3",
+      "audio_slow": "audio/t4_cham.mp3"
+    },
+    {
+      "id": "t5",
+      "word": "lọ",
+      "parts": [
+        "l",
+        "o",
+        "nặng"
+      ],
+      "join": "+",
+      "meaning": "Cái lọ.",
+      "image": "images/lo.svg",
+      "audio": "audio/t5.mp3",
+      "audio_slow": "audio/t5_cham.mp3"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single_choice",
+      "prompt": "Em chọn chữ còn thiếu.",
+      "label": "hổ",
+      "image": "images/ho.svg",
+      "frame": [
+        "?",
+        "ô",
+        "hỏi"
+      ],
+      "join": "+",
+      "audio": "audio/q1.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "c"
+        },
+        {
+          "id": "b",
+          "text": "h"
+        }
+      ],
+      "correct": "b",
+      "explain_right": "Hổ.",
+      "audio_right": "audio/q1_dung.mp3",
+      "explain_wrong": {
+        "a": "Ghép vậy thành cổ. Em tìm hổ nhé!"
+      },
+      "explain_audio": {
+        "a": "audio/q1_a.mp3"
+      },
+      "teacher_tip": "Cho làm động tác con hổ."
+    },
+    {
+      "id": "q2",
+      "type": "single_choice",
+      "prompt": "Em chọn dấu còn thiếu.",
+      "label": "lá",
+      "image": "images/la.svg",
+      "frame": [
+        "l",
+        "a",
+        "?"
+      ],
+      "join": "+",
+      "audio": "audio/q2.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "sắc",
+          "tone": "sac"
+        },
+        {
+          "id": "b",
+          "text": "nặng",
+          "tone": "nang"
+        }
+      ],
+      "correct": "a",
+      "explain_right": "Lá.",
+      "audio_right": "audio/q2_dung.mp3",
+      "explain_wrong": {
+        "b": "Ghép vậy thành lạ. Em tìm lá nhé!"
+      },
+      "explain_audio": {
+        "b": "audio/q2_b.mp3"
+      },
+      "teacher_tip": "Đưa tay đi lên theo dấu sắc."
+    },
+    {
+      "id": "q3",
+      "type": "single_choice",
+      "prompt": "Em chọn chữ còn thiếu.",
+      "label": "chó",
+      "image": "images/cho.svg",
+      "frame": [
+        "?",
+        "o",
+        "sắc"
+      ],
+      "join": "+",
+      "audio": "audio/q3.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "ch"
+        },
+        {
+          "id": "b",
+          "text": "kh"
+        }
+      ],
+      "correct": "a",
+      "explain_right": "Chó.",
+      "audio_right": "audio/q3_dung.mp3",
+      "explain_wrong": {
+        "b": "Ghép vậy thành khó. Em tìm chó nhé!"
+      },
+      "explain_audio": {
+        "b": "audio/q3_b.mp3"
+      },
+      "teacher_tip": "Cho đọc nối chó, khó."
+    },
+    {
+      "id": "q4",
+      "type": "single_choice",
+      "prompt": "Em chọn chữ còn thiếu.",
+      "label": "khỉ",
+      "image": "images/khi.svg",
+      "frame": [
+        "kh",
+        "?",
+        "hỏi"
+      ],
+      "join": "+",
+      "audio": "audio/q4.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "ô"
+        },
+        {
+          "id": "b",
+          "text": "i"
+        }
+      ],
+      "correct": "b",
+      "explain_right": "Khỉ.",
+      "audio_right": "audio/q4_dung.mp3",
+      "explain_wrong": {
+        "a": "Ghép vậy thành khổ. Em tìm khỉ nhé!"
+      },
+      "explain_audio": {
+        "a": "audio/q4_a.mp3"
+      },
+      "teacher_tip": "Cho đọc lại khờ, i."
+    }
+  ],
+  "pdf_fallback": "pdf/TV1-GC-03_A4.pdf"
+}

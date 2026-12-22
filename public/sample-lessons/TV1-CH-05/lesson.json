@@ -1,0 +1,197 @@
+{
+  "schema_version": "1.0",
+  "bundle_id": "TV1-CH-05",
+  "subject_id": "tieng-viet",
+  "subject": "Tiếng Việt",
+  "title": "Nhóm 5: Học chữ",
+  "short": "Học chữ",
+  "group": "r, s, t, tr, th, ia, ua, ưa",
+  "lesson_ref": "Tiếng Việt 1, tập một, Bài 21–25",
+  "order": 0.16,
+  "cover": "images/soc.svg",
+  "grade": "1",
+  "objectives": [
+    "Nhận ra các chữ r, s, t, tr, th, ia, ua, ưa",
+    "Chọn được chữ đứng đầu một từ quen"
+  ],
+  "estimated_minutes": 15,
+  "vocabulary": [
+    {
+      "id": "c1",
+      "letter": "r",
+      "word": "rau",
+      "meaning": "Từ “rau” có r.",
+      "image": "images/rau.svg",
+      "audio": "audio/c1.mp3",
+      "audio_slow": "audio/c1_cham.mp3"
+    },
+    {
+      "id": "c2",
+      "letter": "s",
+      "word": "sóc",
+      "meaning": "Từ “sóc” có s.",
+      "image": "images/soc.svg",
+      "audio": "audio/c2.mp3",
+      "audio_slow": "audio/c2_cham.mp3"
+    },
+    {
+      "id": "c3",
+      "letter": "t",
+      "word": "táo",
+      "meaning": "Từ “táo” có t.",
+      "image": "images/tao.svg",
+      "audio": "audio/c3.mp3",
+      "audio_slow": "audio/c3_cham.mp3"
+    },
+    {
+      "id": "c4",
+      "letter": "tr",
+      "word": "trứng",
+      "meaning": "Từ “trứng” có tr.",
+      "image": "images/trung.svg",
+      "audio": "audio/c4.mp3",
+      "audio_slow": "audio/c4_cham.mp3"
+    },
+    {
+      "id": "c5",
+      "letter": "th",
+      "word": "thỏ",
+      "meaning": "Từ “thỏ” có th.",
+      "image": "images/tho.svg",
+      "audio": "audio/c5.mp3",
+      "audio_slow": "audio/c5_cham.mp3"
+    },
+    {
+      "id": "c6",
+      "letter": "ia",
+      "word": "thìa",
+      "meaning": "Từ “thìa” có ia.",
+      "image": "images/thia.svg",
+      "audio": "audio/c6.mp3",
+      "audio_slow": "audio/c6_cham.mp3"
+    },
+    {
+      "id": "c7",
+      "letter": "ua",
+      "word": "cua",
+      "meaning": "Từ “cua” có ua.",
+      "image": "images/cua.svg",
+      "audio": "audio/c7.mp3",
+      "audio_slow": "audio/c7_cham.mp3"
+    },
+    {
+      "id": "c8",
+      "letter": "ưa",
+      "word": "dưa",
+      "meaning": "Từ “dưa” có ưa.",
+      "image": "images/dua.svg",
+      "audio": "audio/c8.mp3",
+      "audio_slow": "audio/c8_cham.mp3"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single_choice",
+      "prompt": "Chữ nào đứng đầu?",
+      "label": "rau",
+      "image": "images/rau.svg",
+      "audio": "audio/q1.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "s"
+        },
+        {
+          "id": "b",
+          "text": "r"
+        },
+        {
+          "id": "c",
+          "text": "t"
+        }
+      ],
+      "correct": "b",
+      "explain_right": "Rau.",
+      "audio_right": "audio/q1_dung.mp3",
+      "explain_wrong": {
+        "a": "Chưa đúng. Em nghe lại nhé: rau.",
+        "c": "Chưa đúng. Em nghe lại nhé: rau."
+      },
+      "explain_audio": {
+        "a": "audio/q1_a.mp3",
+        "c": "audio/q1_c.mp3"
+      },
+      "teacher_tip": "Cho tô chữ r trên không."
+    },
+    {
+      "id": "q2",
+      "type": "single_choice",
+      "prompt": "Chữ nào đứng đầu?",
+      "label": "táo",
+      "image": "images/tao.svg",
+      "audio": "audio/q2.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "t"
+        },
+        {
+          "id": "b",
+          "text": "r"
+        },
+        {
+          "id": "c",
+          "text": "s"
+        }
+      ],
+      "correct": "a",
+      "explain_right": "Táo.",
+      "audio_right": "audio/q2_dung.mp3",
+      "explain_wrong": {
+        "b": "Chưa đúng. Em nghe lại nhé: táo.",
+        "c": "Chưa đúng. Em nghe lại nhé: táo."
+      },
+      "explain_audio": {
+        "b": "audio/q2_b.mp3",
+        "c": "audio/q2_c.mp3"
+      },
+      "teacher_tip": "Chỉ nét ngang của t."
+    },
+    {
+      "id": "q3",
+      "type": "single_choice",
+      "prompt": "Chữ nào đứng đầu?",
+      "label": "thỏ",
+      "image": "images/tho.svg",
+      "audio": "audio/q3.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "s"
+        },
+        {
+          "id": "b",
+          "text": "r"
+        },
+        {
+          "id": "c",
+          "text": "th"
+        }
+      ],
+      "correct": "c",
+      "explain_right": "Thỏ.",
+      "audio_right": "audio/q3_dung.mp3",
+      "explain_wrong": {
+        "a": "Chưa đúng. Em nghe lại nhé: thỏ.",
+        "b": "Chưa đúng. Em nghe lại nhé: thỏ."
+      },
+      "explain_audio": {
+        "a": "audio/q3_a.mp3",
+        "b": "audio/q3_b.mp3"
+      },
+      "teacher_tip": "Chỉ hai chữ t và h đứng liền nhau."
+    }
+  ],
+  "pdf_fallback": "pdf/TV1-CH-05_A4.pdf"
+}

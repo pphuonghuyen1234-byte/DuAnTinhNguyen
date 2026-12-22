@@ -1,62 +1,14 @@
 {
   "schema_version": "1.0",
   "bundle_id": "TV1-GT-01",
-  "bundle_version": "1.0.0",
+  "bundle_version": "1.2.0",
   "created_at": "2026-12-22",
-  "title": "Ghép từ",
+  "title": "Nhóm 1: Ghép từ",
   "subject": "Tiếng Việt",
   "grade": "1",
   "language": "vi",
   "estimated_minutes": 15,
   "files": [
-    {
-      "path": "audio/baba.mp3",
-      "type": "audio",
-      "size_bytes": 13000,
-      "sha256": "2042382815985347992d878f776f59301bfd7a45d87052bbc9c6cdfb2984bce9"
-    },
-    {
-      "path": "audio/baba_cham.mp3",
-      "type": "audio",
-      "size_bytes": 10701,
-      "sha256": "96c23f7ca0605653d5611dfd446ce34fd0502d583de9bcdf2dd08f1f588307c2"
-    },
-    {
-      "path": "audio/babaf.mp3",
-      "type": "audio",
-      "size_bytes": 10284,
-      "sha256": "808fb716ff9211c666b7272a9666b87e063347bfe1eb8824a76f5efbad3d59de"
-    },
-    {
-      "path": "audio/babaf_cham.mp3",
-      "type": "audio",
-      "size_bytes": 11537,
-      "sha256": "de674f418b46bf2598a4eed1d06f54d269ec52eb24080f528d283f3b29d920c1"
-    },
-    {
-      "path": "audio/bees.mp3",
-      "type": "audio",
-      "size_bytes": 14881,
-      "sha256": "eb8811dcd5bbfd9aa17f5826d7278a98ce51dc1b26caa9220f7e690fa42663b1"
-    },
-    {
-      "path": "audio/bees_cham.mp3",
-      "type": "audio",
-      "size_bytes": 17598,
-      "sha256": "c86f523cbe0a5dc879c0d7d7d870a608fa0f6cdda9a60c63fc1a0e67b3e513bf"
-    },
-    {
-      "path": "audio/cabe.mp3",
-      "type": "audio",
-      "size_bytes": 16135,
-      "sha256": "65f5a66ef2304160ae4fc8d3a8db2ee95b6df50e4cc06443eaad4a2b548102b2"
-    },
-    {
-      "path": "audio/cabe_cham.mp3",
-      "type": "audio",
-      "size_bytes": 13000,
-      "sha256": "f610f1b3bc2852ef0f27cb4476fd90d6548b4fc293dbdcc28e74c65765cf0f91"
-    },
     {
       "path": "audio/q1.mp3",
       "type": "audio",
@@ -154,6 +106,54 @@
       "sha256": "65f5a66ef2304160ae4fc8d3a8db2ee95b6df50e4cc06443eaad4a2b548102b2"
     },
     {
+      "path": "audio/w1.mp3",
+      "type": "audio",
+      "size_bytes": 13000,
+      "sha256": "2042382815985347992d878f776f59301bfd7a45d87052bbc9c6cdfb2984bce9"
+    },
+    {
+      "path": "audio/w1_cham.mp3",
+      "type": "audio",
+      "size_bytes": 10701,
+      "sha256": "96c23f7ca0605653d5611dfd446ce34fd0502d583de9bcdf2dd08f1f588307c2"
+    },
+    {
+      "path": "audio/w2.mp3",
+      "type": "audio",
+      "size_bytes": 14881,
+      "sha256": "eb8811dcd5bbfd9aa17f5826d7278a98ce51dc1b26caa9220f7e690fa42663b1"
+    },
+    {
+      "path": "audio/w2_cham.mp3",
+      "type": "audio",
+      "size_bytes": 17598,
+      "sha256": "c86f523cbe0a5dc879c0d7d7d870a608fa0f6cdda9a60c63fc1a0e67b3e513bf"
+    },
+    {
+      "path": "audio/w3.mp3",
+      "type": "audio",
+      "size_bytes": 10284,
+      "sha256": "808fb716ff9211c666b7272a9666b87e063347bfe1eb8824a76f5efbad3d59de"
+    },
+    {
+      "path": "audio/w3_cham.mp3",
+      "type": "audio",
+      "size_bytes": 11537,
+      "sha256": "de674f418b46bf2598a4eed1d06f54d269ec52eb24080f528d283f3b29d920c1"
+    },
+    {
+      "path": "audio/w4.mp3",
+      "type": "audio",
+      "size_bytes": 16135,
+      "sha256": "65f5a66ef2304160ae4fc8d3a8db2ee95b6df50e4cc06443eaad4a2b548102b2"
+    },
+    {
+      "path": "audio/w4_cham.mp3",
+      "type": "audio",
+      "size_bytes": 13000,
+      "sha256": "f610f1b3bc2852ef0f27cb4476fd90d6548b4fc293dbdcc28e74c65765cf0f91"
+    },
+    {
       "path": "images/baba.svg",
       "type": "image",
       "size_bytes": 690,
@@ -180,20 +180,20 @@
     {
       "path": "lesson.json",
       "type": "lesson",
-      "size_bytes": 4964,
-      "sha256": "0aac47397b692f763e25a2e1443885bcf8f139b0f0ab02532030841e000fb502"
+      "size_bytes": 5062,
+      "sha256": "0cc316c5f10c42fc7df21db3dd69556782d08e00fdb355b348fbf3e629e7c81c"
     },
     {
       "path": "pdf/TV1-GT-01_A4.pdf",
       "type": "pdf",
-      "size_bytes": 70319,
-      "sha256": "d6ac7adf628e6a84c9af63c6ad205c35c7c4f82fecb481f3fcf58dffcf31f889"
+      "size_bytes": 70747,
+      "sha256": "2d466f136e33a01601736df808d5ec973bcecd4739c23640b5a8019652e4d9c7"
     }
   ],
   "qa": {
     "reviewed_by_teacher": false,
     "reviewed_by_native_speaker": false,
-    "notes": "Bản nháp, chưa có giáo viên duyệt. Chưa có bản đọc âm của chữ (bờ, cờ), chờ giáo viên xác nhận. Giọng máy, sẽ thu lại."
+    "notes": "Bản nháp, chưa có giáo viên duyệt. Chữ đọc theo âm (bờ, cờ). Cách đọc k, q, qu, gi, y chờ giáo viên xác nhận. Giọng máy, sẽ thu lại."
   },
   "license": {
     "images": "Noto Emoji (Google, Apache 2.0) và hình vẽ của dự án Bản Sáng",

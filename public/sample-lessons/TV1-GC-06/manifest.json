@@ -1,0 +1,196 @@
+{
+  "schema_version": "1.0",
+  "bundle_id": "TV1-GC-06",
+  "bundle_version": "1.2.0",
+  "created_at": "2026-12-22",
+  "title": "Nhóm 6: Ghép chữ",
+  "subject": "Tiếng Việt",
+  "grade": "1",
+  "language": "vi",
+  "estimated_minutes": 15,
+  "files": [
+    {
+      "path": "audio/q1.mp3",
+      "type": "audio",
+      "size_bytes": 20315,
+      "sha256": "b44212a75d229261fbda2eab58d34cdb7cc155d97eb2661a5a43af79dede651a"
+    },
+    {
+      "path": "audio/q1_a.mp3",
+      "type": "audio",
+      "size_bytes": 27838,
+      "sha256": "b9f22fd09425d392c3ba51ad0dca6a4b281f0d94f896c0723ee093b1d9383b02"
+    },
+    {
+      "path": "audio/q1_dung.mp3",
+      "type": "audio",
+      "size_bytes": 7149,
+      "sha256": "1ac454f9c3a2153c261b08b4779aa5221b7d0f5192d120a165a128300d919492"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "type": "audio",
+      "size_bytes": 20315,
+      "sha256": "a0021a94f4d46893f2a4905e88fa0a6e83f3a41a12fecac29f669db26c21ab5f"
+    },
+    {
+      "path": "audio/q2_b.mp3",
+      "type": "audio",
+      "size_bytes": 29510,
+      "sha256": "ed9c70587d1bf276dbef4611da73666e6168f083a25c7a528abef695a5da9858"
+    },
+    {
+      "path": "audio/q2_dung.mp3",
+      "type": "audio",
+      "size_bytes": 7149,
+      "sha256": "3673db40b5fb349aa3a11c0c05971f764aefb591c215190f51afa29358f79771"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "type": "audio",
+      "size_bytes": 20733,
+      "sha256": "885aca20fde921be0fa4e822dffa194d394c2730cf1401cda4781a73e0ad7f2e"
+    },
+    {
+      "path": "audio/q3_a.mp3",
+      "type": "audio",
+      "size_bytes": 28883,
+      "sha256": "8093a693a746354d793da00a3c40588315d0852506b0f6dcf364a313a43c933f"
+    },
+    {
+      "path": "audio/q3_dung.mp3",
+      "type": "audio",
+      "size_bytes": 8194,
+      "sha256": "83c37a1039ce9e199db3faec0ab4fbc7cc511740f375da9a53db5265df3b1997"
+    },
+    {
+      "path": "audio/q4.mp3",
+      "type": "audio",
+      "size_bytes": 19061,
+      "sha256": "33d122d6d75a30567ff987e7c386f37686164220089ae08e90e72a278a3482fd"
+    },
+    {
+      "path": "audio/q4_b.mp3",
+      "type": "audio",
+      "size_bytes": 42257,
+      "sha256": "733ea4abd3eb10dde2d99bb0e1472fcb2487a23930122abcf795f6e9218e3268"
+    },
+    {
+      "path": "audio/q4_dung.mp3",
+      "type": "audio",
+      "size_bytes": 6731,
+      "sha256": "67c2762f80aac04edf04e83880da7d83171ae0452933d8f9847e8875f14df605"
+    },
+    {
+      "path": "audio/t1.mp3",
+      "type": "audio",
+      "size_bytes": 38287,
+      "sha256": "ae537cf510273aa5713c64e306b70af0dd65ede758e097e773c4af67bf0beb07"
+    },
+    {
+      "path": "audio/t1_cham.mp3",
+      "type": "audio",
+      "size_bytes": 48736,
+      "sha256": "134f0a5f207b336d22f1f981e98745cba76f6715b0966352897312fdec0d0ab2"
+    },
+    {
+      "path": "audio/t2.mp3",
+      "type": "audio",
+      "size_bytes": 8194,
+      "sha256": "83c37a1039ce9e199db3faec0ab4fbc7cc511740f375da9a53db5265df3b1997"
+    },
+    {
+      "path": "audio/t2_cham.mp3",
+      "type": "audio",
+      "size_bytes": 11328,
+      "sha256": "8c729025369f3741d75719c3d4738714a53848682f95d0d8b6aa4a9fecfd687d"
+    },
+    {
+      "path": "audio/t3.mp3",
+      "type": "audio",
+      "size_bytes": 31599,
+      "sha256": "d01a49ce98a30368639889a479a11282092d9914958fa0ef1a3f39a5aa8ad336"
+    },
+    {
+      "path": "audio/t3_cham.mp3",
+      "type": "audio",
+      "size_bytes": 49572,
+      "sha256": "5c0c8e097e9847978883435ad89965086d9fc043f2bf47d7e693bc81d7816cda"
+    },
+    {
+      "path": "audio/t4.mp3",
+      "type": "audio",
+      "size_bytes": 18852,
+      "sha256": "878a5c6139a9a5254b7b0c76964573927dbb9efa8ae95e06fb06adfa58c69eeb"
+    },
+    {
+      "path": "audio/t4_cham.mp3",
+      "type": "audio",
+      "size_bytes": 21986,
+      "sha256": "b86ea07a79f038c5c49c9d65987b6ec428ca0528a93f88df030a2d7f14f8c262"
+    },
+    {
+      "path": "audio/t5.mp3",
+      "type": "audio",
+      "size_bytes": 34734,
+      "sha256": "cb51e54c0e3b6ad14db9637dcec8314c01f2bb6e579762c415de3455a2d8b99e"
+    },
+    {
+      "path": "audio/t5_cham.mp3",
+      "type": "audio",
+      "size_bytes": 60021,
+      "sha256": "197d7ae2527795db367da691d29941005ad326657dbfaf9991bbdbce8c5c73bf"
+    },
+    {
+      "path": "images/pho.svg",
+      "type": "image",
+      "size_bytes": 974,
+      "sha256": "28e4ec97f6a9f49cb176f07c7c2c9488784dea8762a440244312adb4aa1c8ba9"
+    },
+    {
+      "path": "images/qua.svg",
+      "type": "image",
+      "size_bytes": 3294,
+      "sha256": "9482507a2bdebe803d199989e1467af89ad03afa83f90bb473ef80d481d30297"
+    },
+    {
+      "path": "images/ve.svg",
+      "type": "image",
+      "size_bytes": 2180,
+      "sha256": "a5314b0371635a9133d3e144de5d9ad1d3839530f0ff0deba5818ae8be38acba"
+    },
+    {
+      "path": "images/vo.svg",
+      "type": "image",
+      "size_bytes": 21455,
+      "sha256": "71e908bfbe7c16a1f22f7131f3e36029a9bf3fe6cedbce94825ad61da6d074e0"
+    },
+    {
+      "path": "images/xe.svg",
+      "type": "image",
+      "size_bytes": 5457,
+      "sha256": "a318c77b99a72d126b20d4171e07928774f7e5cf0bbbeddff4156145212195b8"
+    },
+    {
+      "path": "lesson.json",
+      "type": "lesson",
+      "size_bytes": 4984,
+      "sha256": "3ca90afb5e97e07dc1eed56f0304055ced47a7942798e48683fe62df16819437"
+    },
+    {
+      "path": "pdf/TV1-GC-06_A4.pdf",
+      "type": "pdf",
+      "size_bytes": 94836,
+      "sha256": "b6ea7cd12ecfb3b62874eb9e0b3eef52471c8c02a2f7b3d289e73372399569cf"
+    }
+  ],
+  "qa": {
+    "reviewed_by_teacher": false,
+    "reviewed_by_native_speaker": false,
+    "notes": "Bản nháp, chưa có giáo viên duyệt. Chữ đọc theo âm (bờ, cờ). Cách đọc k, q, qu, gi, y chờ giáo viên xác nhận. Giọng máy, sẽ thu lại."
+  },
+  "license": {
+    "images": "Noto Emoji (Google, Apache 2.0) và hình vẽ của dự án Bản Sáng",
+    "audio": "Giọng tổng hợp Supertonic 3 (Supertone Inc.), giọng nữ số 1"
+  }
+}

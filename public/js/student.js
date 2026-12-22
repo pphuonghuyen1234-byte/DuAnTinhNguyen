@@ -121,6 +121,8 @@ export async function choose(main, alive) {
   });
 }
 
+/** Tên nhóm đứng trước bài đầu tiên của nhóm, ví dụ "a, b, c, e, ê". */
+const head = (l, before) => { const g = l.lesson.group || ''; return g !== (before?.lesson.group || '') ? `<h2 class="grp">${esc(g || 'Từ quanh em')}</h2>` : ''; };
 /** Trang riêng của môn: kéo xuống để chọn bài. */
 export async function subject(main, alive) {
   await closeLesson();
@@ -130,24 +132,24 @@ export async function subject(main, alive) {
     return u ? `<img src="${u}" alt="" draggable="false">` : s.icon;
   }));
   if (!alive()) return;
-  main.innerHTML = `<section class="choose"><h1>${esc(s.name)}</h1><div class="list">${list.map((l, i) => `<button class="les" data-i="${i}" data-id="${esc(l.bundle_id)}"><span class="pic">${pics[i]}</span><span class="nm"><small>Bài ${i + 1}</small><b>${esc(l.lesson.title)}</b></span>${done.has(l.bundle_id) ? star : ''}</button>`).join('')}</div></section>`;
+  main.innerHTML = `<section class="choose"><h1>${esc(s.name)}</h1><div class="list">${list.map((l, i) => `${head(l, list[i - 1])}<button class="les" data-i="${i}" data-id="${esc(l.bundle_id)}"><span class="pic">${pics[i]}</span><span class="nm"><small>Bài ${i + 1}</small><b>${esc(l.lesson.short || l.lesson.title)}</b></span>${done.has(l.bundle_id) ? star : ''}</button>`).join('')}</div></section>`;
   $$('.les', main).forEach((el) => { el.style.background = s.bg; el.onclick = async () => { await startSession(list[el.dataset.i]); go('#/hoc'); }; });
   if (s.id !== 'khac') audio.playApp(`audio/${s.id}.mp3`).catch(() => {});
 }
 
 /* ---------- Chữ cái, ghép chữ, ghép từ ---------- */
-const TONE = { huyen: 'M18 20L42 40', sac: 'M42 20L18 40' };
-const NAMES = { huyền: 'huyen', sắc: 'sac' };
-const glyph = (t) => { const k = TONE[t] ? t : NAMES[t]; return k ? `<svg class="tone" viewBox="8 8 44 44" role="img" aria-label="dấu ${k === 'sac' ? 'sắc' : 'huyền'}"><path d="${TONE[k]}"/></svg>` : esc(t); };
+const TONE = { huyen: 'M18 20L42 40', sac: 'M42 20L18 40', hoi: 'M23 20q4-8 12-5t2 13q-6 4-6 11', nga: 'M15 34q6-13 15-5t15-4', nang: 'M30 42v.1' };
+const NAMES = { huyền: 'huyen', sắc: 'sac', hỏi: 'hoi', ngã: 'nga', nặng: 'nang' };
+const glyph = (t) => { const k = TONE[t] ? t : NAMES[t]; return k ? `<svg class="tone" viewBox="8 8 44 44" role="img" aria-label="dấu ${Object.keys(NAMES).find((n) => NAMES[n] === k)}"><path d="${TONE[k]}"/></svg>` : esc(t); };
 /** Các ô ghép: ["b","a","huyền"]. Ô "?" là chỗ em cần chọn. */
-const frame = (parts, join) => `<div class="frame${parts.some((x) => x.length > 1 && !NAMES[x]) ? ' wide' : ''}">${parts.map((x) => `<span class="slot${x === '?' ? ' gap' : ''}">${x === '?' ? '?' : glyph(x)}</span>`).join(join ? `<i>${esc(join)}</i>` : '')}</div>`;
+const frame = (parts, join) => `<div class="frame${join ? '' : ' wide'}">${parts.map((x) => `<span class="slot${x === '?' ? ' gap' : ''}">${x === '?' ? '?' : glyph(x)}</span>`).join(join ? `<i>${esc(join)}</i>` : '')}</div>`;
 const bare = (c) => c.normalize('NFD').replace(/[\u0300\u0301\u0303\u0309\u0323]/g, '').normalize('NFC');   // bỏ dấu thanh, giữ ă â ê ô ơ ư
 /** Tô nổi chữ đang học trong từ, ví dụ chữ a trong "áo". */
 function mark(word, letter) {
-  const cs = [...word.normalize('NFC')], k = cs.findIndex((c) => bare(c) === letter);
-  return cs.map((c, i) => (i === k ? `<mark>${esc(c)}</mark>` : esc(c))).join('');
+  const cs = [...word.normalize('NFC')], n = [...letter].length, k = cs.findIndex((c, i) => bare(cs.slice(i, i + n).join('')) === letter);
+  return k < 0 ? esc(word) : `${esc(cs.slice(0, k).join(''))}<mark>${esc(cs.slice(k, k + n).join(''))}</mark>${esc(cs.slice(k + n).join(''))}`;
 }
-const big = (l) => `${esc(l.toUpperCase())} ${esc(l)}`;
+const big = (l) => (/^(ia|ua|ưa)$/.test(l) ? esc(l) : `${esc(l[0].toUpperCase() + l.slice(1))} ${esc(l)}`);
 
 /** Bảng chữ cái: chạm chữ nào cũng nghe được, không bắt buộc chạm hết. */
 async function alphabet(main, alive) {

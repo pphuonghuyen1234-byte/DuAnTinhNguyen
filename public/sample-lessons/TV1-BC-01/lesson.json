@@ -5,7 +5,7 @@
   "subject": "Tiếng Việt",
   "title": "Bảng chữ cái",
   "kind": "alphabet",
-  "order": 0.1,
+  "order": 0.01,
   "cover": "images/abc.svg",
   "grade": "1",
   "objectives": [

@@ -1,0 +1,230 @@
+{
+  "schema_version": "1.0",
+  "bundle_id": "TV1-GC-04",
+  "subject_id": "tieng-viet",
+  "subject": "Tiếng Việt",
+  "title": "Nhóm 4: Ghép chữ",
+  "short": "Ghép chữ",
+  "group": "m, n, g, gi, gh, nh, ng, ngh",
+  "lesson_ref": "Tiếng Việt 1, tập một, Bài 16–20",
+  "order": 0.14,
+  "cover": "images/nha.svg",
+  "grade": "1",
+  "objectives": [
+    "Ghép chữ và dấu thành tiếng: gà, nhà, ghế, mẹ, nghé"
+  ],
+  "estimated_minutes": 15,
+  "vocabulary": [
+    {
+      "id": "t1",
+      "word": "gà",
+      "parts": [
+        "g",
+        "a",
+        "huyền"
+      ],
+      "join": "+",
+      "meaning": "Con gà.",
+      "image": "images/ga.svg",
+      "audio": "audio/t1.mp3",
+      "audio_slow": "audio/t1_cham.mp3"
+    },
+    {
+      "id": "t2",
+      "word": "nhà",
+      "parts": [
+        "nh",
+        "a",
+        "huyền"
+      ],
+      "join": "+",
+      "meaning": "Ngôi nhà.",
+      "image": "images/nha.svg",
+      "audio": "audio/t2.mp3",
+      "audio_slow": "audio/t2_cham.mp3"
+    },
+    {
+      "id": "t3",
+      "word": "ghế",
+      "parts": [
+        "gh",
+        "ê",
+        "sắc"
+      ],
+      "join": "+",
+      "meaning": "Cái ghế.",
+      "image": "images/ghe.svg",
+      "audio": "audio/t3.mp3",
+      "audio_slow": "audio/t3_cham.mp3"
+    },
+    {
+      "id": "t4",
+      "word": "mẹ",
+      "parts": [
+        "m",
+        "e",
+        "nặng"
+      ],
+      "join": "+",
+      "meaning": "Mẹ của em.",
+      "image": "images/me.svg",
+      "audio": "audio/t4.mp3",
+      "audio_slow": "audio/t4_cham.mp3"
+    },
+    {
+      "id": "t5",
+      "word": "nghé",
+      "parts": [
+        "ngh",
+        "e",
+        "sắc"
+      ],
+      "join": "+",
+      "meaning": "Con nghé là con của trâu.",
+      "image": "images/nghe.svg",
+      "audio": "audio/t5.mp3",
+      "audio_slow": "audio/t5_cham.mp3"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single_choice",
+      "prompt": "Em chọn chữ còn thiếu.",
+      "label": "gà",
+      "image": "images/ga.svg",
+      "frame": [
+        "?",
+        "a",
+        "huyền"
+      ],
+      "join": "+",
+      "audio": "audio/q1.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "nh"
+        },
+        {
+          "id": "b",
+          "text": "g"
+        }
+      ],
+      "correct": "b",
+      "explain_right": "Gà.",
+      "audio_right": "audio/q1_dung.mp3",
+      "explain_wrong": {
+        "a": "Ghép vậy thành nhà. Em tìm gà nhé!"
+      },
+      "explain_audio": {
+        "a": "audio/q1_a.mp3"
+      },
+      "teacher_tip": "Cho đọc nối gà, nhà."
+    },
+    {
+      "id": "q2",
+      "type": "single_choice",
+      "prompt": "Em chọn chữ còn thiếu.",
+      "label": "nhà",
+      "image": "images/nha.svg",
+      "frame": [
+        "?",
+        "a",
+        "huyền"
+      ],
+      "join": "+",
+      "audio": "audio/q2.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "nh"
+        },
+        {
+          "id": "b",
+          "text": "m"
+        }
+      ],
+      "correct": "a",
+      "explain_right": "Nhà.",
+      "audio_right": "audio/q2_dung.mp3",
+      "explain_wrong": {
+        "b": "Ghép vậy thành mà. Em tìm nhà nhé!"
+      },
+      "explain_audio": {
+        "b": "audio/q2_b.mp3"
+      },
+      "teacher_tip": "Cho đọc lại nhờ, a."
+    },
+    {
+      "id": "q3",
+      "type": "single_choice",
+      "prompt": "Em chọn chữ còn thiếu.",
+      "label": "ghế",
+      "image": "images/ghe.svg",
+      "frame": [
+        "gh",
+        "?",
+        "sắc"
+      ],
+      "join": "+",
+      "audio": "audio/q3.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "e"
+        },
+        {
+          "id": "b",
+          "text": "ê"
+        }
+      ],
+      "correct": "b",
+      "explain_right": "Ghế.",
+      "audio_right": "audio/q3_dung.mp3",
+      "explain_wrong": {
+        "a": "Ghép vậy thành ghé. Em tìm ghế nhé!"
+      },
+      "explain_audio": {
+        "a": "audio/q3_a.mp3"
+      },
+      "teacher_tip": "Chỉ vào dấu mũ của ê."
+    },
+    {
+      "id": "q4",
+      "type": "single_choice",
+      "prompt": "Em chọn dấu còn thiếu.",
+      "label": "mẹ",
+      "image": "images/me.svg",
+      "frame": [
+        "m",
+        "e",
+        "?"
+      ],
+      "join": "+",
+      "audio": "audio/q4.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "nặng",
+          "tone": "nang"
+        },
+        {
+          "id": "b",
+          "text": "huyền",
+          "tone": "huyen"
+        }
+      ],
+      "correct": "a",
+      "explain_right": "Mẹ.",
+      "audio_right": "audio/q4_dung.mp3",
+      "explain_wrong": {
+        "b": "Ghép vậy thành mè. Em tìm mẹ nhé!"
+      },
+      "explain_audio": {
+        "b": "audio/q4_b.mp3"
+      },
+      "teacher_tip": "Dấu nặng nằm dưới chữ."
+    }
+  ],
+  "pdf_fallback": "pdf/TV1-GC-04_A4.pdf"
+}
