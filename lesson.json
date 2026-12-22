@@ -1,85 +1,85 @@
 {
   "schema_version": "1.0",
-  "bundle_id": "KN12-RT-01",
-  "subject_id": "ky-nang-song",
-  "subject": "Kĩ năng sống",
-  "title": "Rửa tay sạch",
+  "bundle_id": "TV12-GD-01",
+  "subject_id": "tieng-viet",
+  "subject": "Tiếng Việt",
+  "title": "Gia đình em",
   "grade": "1-2",
   "objectives": [
-    "Nhớ các bước rửa tay với xà phòng",
-    "Biết lúc nào cần rửa tay"
+    "Nhận ra và đọc đúng 6 từ chỉ người trong gia đình",
+    "Nghe và nhắc lại từ ở tốc độ chậm"
   ],
   "estimated_minutes": 15,
   "vocabulary": [
     {
-      "id": "uot",
-      "word": "Làm ướt tay",
-      "meaning": "Bước 1. Để hai tay dưới nước sạch.",
-      "example": "Em làm ướt hai tay.",
-      "img": "uot",
-      "image": "images/uot.svg",
-      "audio": "audio/uot.mp3",
-      "audio_example": "audio/uot_cau.mp3",
+      "id": "bo",
+      "word": "bố",
+      "meaning": "Người đàn ông cùng mẹ sinh ra em.",
+      "example": "Bố bế em.",
+      "img": "bo",
+      "image": "images/bo.svg",
+      "audio": "audio/bo.mp3",
+      "audio_example": "audio/bo_cau.mp3",
       "ethnic_meaning": "",
       "ethnic_audio": ""
     },
     {
-      "id": "xa",
-      "word": "Lấy xà phòng",
-      "meaning": "Bước 2. Xoa xà phòng ra hai tay.",
-      "example": "Em lấy xà phòng.",
-      "img": "xa",
-      "image": "images/xa.svg",
-      "audio": "audio/xa.mp3",
-      "audio_example": "audio/xa_cau.mp3",
+      "id": "me",
+      "word": "mẹ",
+      "meaning": "Người phụ nữ sinh ra em.",
+      "example": "Mẹ ôm em.",
+      "img": "me",
+      "image": "images/me.svg",
+      "audio": "audio/me.mp3",
+      "audio_example": "audio/me_cau.mp3",
       "ethnic_meaning": "",
       "ethnic_audio": ""
     },
     {
-      "id": "cha",
-      "word": "Chà hai tay",
-      "meaning": "Bước 3. Chà lòng, mu bàn tay, kẽ ngón và ngón cái.",
-      "example": "Em chà tay ít nhất hai mươi giây.",
-      "img": "cha",
-      "image": "images/cha.svg",
-      "audio": "audio/cha.mp3",
-      "audio_example": "audio/cha_cau.mp3",
+      "id": "ong",
+      "word": "ông",
+      "meaning": "Bố của bố, hoặc bố của mẹ.",
+      "example": "Ông kể chuyện cho em nghe.",
+      "img": "ong",
+      "image": "images/ong.svg",
+      "audio": "audio/ong.mp3",
+      "audio_example": "audio/ong_cau.mp3",
       "ethnic_meaning": "",
       "ethnic_audio": ""
     },
     {
-      "id": "xar",
-      "word": "Xả sạch",
-      "meaning": "Bước 4. Xả hết bọt dưới nước sạch.",
-      "example": "Em xả tay cho hết bọt.",
-      "img": "xar",
-      "image": "images/xar.svg",
-      "audio": "audio/xar.mp3",
-      "audio_example": "audio/xar_cau.mp3",
+      "id": "ba",
+      "word": "bà",
+      "meaning": "Mẹ của bố, hoặc mẹ của mẹ.",
+      "example": "Bà nấu cơm cho em.",
+      "img": "ba",
+      "image": "images/ba.svg",
+      "audio": "audio/ba.mp3",
+      "audio_example": "audio/ba_cau.mp3",
       "ethnic_meaning": "",
       "ethnic_audio": ""
     },
     {
-      "id": "lau",
-      "word": "Lau khô",
-      "meaning": "Bước 5. Lau bằng khăn sạch.",
-      "example": "Em lau khô tay bằng khăn sạch.",
-      "img": "lau",
-      "image": "images/lau.svg",
-      "audio": "audio/lau.mp3",
-      "audio_example": "audio/lau_cau.mp3",
+      "id": "anh",
+      "word": "anh",
+      "meaning": "Con trai của bố mẹ, sinh trước em.",
+      "example": "Anh dắt em đi học.",
+      "img": "anh",
+      "image": "images/anh.svg",
+      "audio": "audio/anh.mp3",
+      "audio_example": "audio/anh_cau.mp3",
       "ethnic_meaning": "",
       "ethnic_audio": ""
     },
     {
-      "id": "an",
-      "word": "Trước khi ăn",
-      "meaning": "Rửa tay trước khi ăn và sau khi đi vệ sinh.",
-      "example": "Em rửa tay trước khi ăn.",
-      "img": "an",
-      "image": "images/an.svg",
-      "audio": "audio/an.mp3",
-      "audio_example": "audio/an_cau.mp3",
+      "id": "chi",
+      "word": "chị",
+      "meaning": "Con gái của bố mẹ, sinh trước em.",
+      "example": "Chị chơi với em.",
+      "img": "chi",
+      "image": "images/chi.svg",
+      "audio": "audio/chi.mp3",
+      "audio_example": "audio/chi_cau.mp3",
       "ethnic_meaning": "",
       "ethnic_audio": ""
     }
@@ -88,98 +88,108 @@
     {
       "id": "q1",
       "type": "single_choice",
-      "prompt": "Sau khi làm ướt tay, em làm gì?",
+      "prompt": "Người phụ nữ sinh ra em là ai?",
       "audio": "audio/q1.mp3",
       "options": [
         {
           "id": "a",
-          "text": "Lau khô",
-          "image": "images/lau.svg"
+          "text": "bố",
+          "image": "images/bo.svg"
         },
         {
           "id": "b",
-          "text": "Lấy xà phòng",
-          "image": "images/xa.svg"
+          "text": "mẹ",
+          "image": "images/me.svg"
         },
         {
           "id": "c",
-          "text": "Đi ăn",
-          "image": "images/an.svg"
+          "text": "anh",
+          "image": "images/anh.svg"
         }
       ],
       "correct": "b",
-      "explain_right": "Làm ướt tay xong, em lấy xà phòng.",
+      "explain_right": "Người phụ nữ sinh ra em là mẹ.",
       "audio_right": "audio/q1_dung.mp3",
       "explain_wrong": {
-        "a": "Lau khô là bước cuối cùng. Sau khi làm ướt tay, mình lấy xà phòng. Em chọn lại nhé.",
-        "c": "Tay mới ướt thì chưa sạch. Mình lấy xà phòng trước đã. Em chọn lại nhé."
+        "a": "Bố là người đàn ông trong gia đình. Mẹ là người phụ nữ sinh ra em. Em chọn lại nhé.",
+        "c": "Anh là con trai, sinh trước em. Người phụ nữ sinh ra em là mẹ. Em chọn lại nhé."
       },
       "explain_audio": {
         "a": "audio/q1_a.mp3",
         "c": "audio/q1_c.mp3"
       },
-      "teacher_tip": "Cho cả lớp làm động tác không cần nước, vừa làm vừa đọc tên từng bước."
+      "teacher_tip": "Cho học sinh chỉ vào hình mẹ và nói: “Đây là mẹ.” Lưu ý em nào không ở cùng mẹ, có thể đổi sang người chăm sóc em."
     },
     {
       "id": "q2",
       "type": "single_choice",
-      "prompt": "Em chà tay với xà phòng ít nhất bao lâu?",
+      "prompt": "Bố của bố, em gọi là gì?",
       "audio": "audio/q2.mp3",
       "options": [
         {
           "id": "a",
-          "text": "5 giây"
+          "text": "ông",
+          "image": "images/ong.svg"
         },
         {
           "id": "b",
-          "text": "10 giây"
+          "text": "bà",
+          "image": "images/ba.svg"
         },
         {
           "id": "c",
-          "text": "20 giây"
+          "text": "chị",
+          "image": "images/chi.svg"
         }
       ],
-      "correct": "c",
-      "explain_right": "Em chà tay ít nhất hai mươi giây.",
+      "correct": "a",
+      "explain_right": "Bố của bố, em gọi là ông.",
       "audio_right": "audio/q2_dung.mp3",
       "explain_wrong": {
-        "a": "Năm giây thì nhanh quá, tay chưa sạch. Mình chà ít nhất hai mươi giây. Em chọn lại nhé.",
-        "b": "Mười giây vẫn còn ngắn. Mình chà ít nhất hai mươi giây. Em chọn lại nhé."
+        "b": "Bà là mẹ của bố. Bố của bố là ông. Em chọn lại nhé.",
+        "c": "Chị là con gái, sinh trước em. Bố của bố là ông. Em chọn lại nhé."
       },
       "explain_audio": {
-        "a": "audio/q2_a.mp3",
-        "b": "audio/q2_b.mp3"
+        "b": "audio/q2_b.mp3",
+        "c": "audio/q2_c.mp3"
       },
-      "teacher_tip": "Cùng đếm chậm từ 1 đến 20 trong lúc chà tay."
+      "teacher_tip": "Đặt hai thẻ ông và bà cạnh nhau, đọc chậm từng từ rồi cho học sinh chỉ hình."
     },
     {
       "id": "q3",
       "type": "single_choice",
-      "prompt": "Lúc nào em cần rửa tay?",
+      "prompt": "Con gái của bố mẹ, sinh trước em, em gọi là gì?",
       "audio": "audio/q3.mp3",
       "options": [
         {
           "id": "a",
-          "text": "Trước khi ăn",
-          "image": "images/an.svg"
+          "text": "chị",
+          "image": "images/chi.svg"
         },
         {
           "id": "b",
-          "text": "Khi tay đã sạch và khô",
-          "image": "images/lau.svg"
+          "text": "bà",
+          "image": "images/ba.svg"
+        },
+        {
+          "id": "c",
+          "text": "mẹ",
+          "image": "images/me.svg"
         }
       ],
       "correct": "a",
-      "explain_right": "Em rửa tay trước khi ăn và sau khi đi vệ sinh.",
+      "explain_right": "Con gái của bố mẹ, sinh trước em, em gọi là chị.",
       "audio_right": "audio/q3_dung.mp3",
       "explain_wrong": {
-        "b": "Tay đã sạch và khô thì chưa cần rửa ngay. Trước khi ăn, mình luôn rửa tay. Em chọn lại nhé."
+        "b": "Bà là mẹ của bố hoặc mẹ của mẹ. Con gái sinh trước em là chị. Em chọn lại nhé.",
+        "c": "Mẹ là người sinh ra em. Con gái sinh trước em là chị. Em chọn lại nhé."
       },
       "explain_audio": {
-        "b": "audio/q3_b.mp3"
+        "b": "audio/q3_b.mp3",
+        "c": "audio/q3_c.mp3"
       },
-      "teacher_tip": "Hỏi học sinh: hôm nay em đã rửa tay những lúc nào? Nhắc thêm sau khi đi vệ sinh."
+      "teacher_tip": "Cho hai học sinh đứng cạnh nhau, hỏi ai sinh trước, rồi cùng gọi “chị” hoặc “anh”."
     }
   ],
-  "pdf_fallback": "pdf/KN12-RT-01_A4.pdf"
+  "pdf_fallback": "pdf/TV12-GD-01_A4.pdf"
 }
