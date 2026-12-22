@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bản Sáng: Trợ giảng offline cho học sinh tiểu học vùng cao</title>
+<meta name="description" content="Bài học tiểu học có hình và âm thanh: Tiếng Việt, Toán, Kĩ năng sống, Tiếng Anh, dùng được khi không có Internet. Bản MVP thử nghiệm, phi lợi nhuận.">
+<meta name="theme-color" content="#0F2922">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<a class="skip" href="#main">Tới nội dung</a>
+<header class="bar" id="bar">
+  <a class="brand" href="#/"><img src="icons/icon-192.png" alt="" width="40" height="40"><span>Bản Sáng</span></a>
+  <span class="badge wait" id="badge" role="status">Đang chuẩn bị</span>
+  <span class="lesson-name" id="lesson-name"></span>
+  <button class="chip" id="who" hidden></button>
+</header>
+<main id="main" tabindex="-1"><p class="center pad">Đang mở Bản Sáng…</p></main>
+<div class="update" id="update" hidden><span>Có bản mới của ứng dụng.</span><button class="btn small primary" id="update-btn">Cập nhật</button></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<dialog id="dialog"></dialog>
+<section id="sheet" aria-hidden="true"></section>
+<noscript>Bản Sáng cần bật JavaScript để chạy.</noscript>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
