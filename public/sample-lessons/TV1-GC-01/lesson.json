@@ -25,6 +25,7 @@
       "join": "+",
       "meaning": "Số ba.",
       "image": "images/ba.svg",
+      "audio_tron": "audio/t1_tron.mp3",
       "audio": "audio/t1.mp3",
       "audio_slow": "audio/t1_cham.mp3"
     },
@@ -39,6 +40,7 @@
       "join": "+",
       "meaning": "Bà của em.",
       "image": "images/baf.svg",
+      "audio_tron": "audio/t2_tron.mp3",
       "audio": "audio/t2.mp3",
       "audio_slow": "audio/t2_cham.mp3"
     },
@@ -53,6 +55,7 @@
       "join": "+",
       "meaning": "Con cá.",
       "image": "images/cas.svg",
+      "audio_tron": "audio/t3_tron.mp3",
       "audio": "audio/t3.mp3",
       "audio_slow": "audio/t3_cham.mp3"
     },
@@ -67,6 +70,7 @@
       "join": "+",
       "meaning": "Em bé.",
       "image": "images/bes.svg",
+      "audio_tron": "audio/t4_tron.mp3",
       "audio": "audio/t4.mp3",
       "audio_slow": "audio/t4_cham.mp3"
     },
@@ -81,6 +85,7 @@
       "join": "+",
       "meaning": "Mẹ bế bé.",
       "image": "images/bees.svg",
+      "audio_tron": "audio/t5_tron.mp3",
       "audio": "audio/t5.mp3",
       "audio_slow": "audio/t5_cham.mp3"
     }

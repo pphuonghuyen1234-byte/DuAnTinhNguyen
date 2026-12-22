@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "bundle_id": "TV1-CH-06",
-  "bundle_version": "1.2.0",
+  "bundle_version": "1.3.0",
   "created_at": "2026-12-22",
   "title": "Nhóm 6: Học chữ",
   "subject": "Tiếng Việt",
@@ -24,14 +24,14 @@
     {
       "path": "audio/c2.mp3",
       "type": "audio",
-      "size_bytes": 12164,
-      "sha256": "9911b4661750969266475b2e652ad866b75559bdf7f3ebf1b44afebff90e1163"
+      "size_bytes": 26166,
+      "sha256": "04c7b22b422ec14acc9161e666eae2bbec6e35c6c0c3cd7bb022b5b0e8b0fbd0"
     },
     {
       "path": "audio/c2_cham.mp3",
       "type": "audio",
-      "size_bytes": 12582,
-      "sha256": "531ac801d448087ecaef345df8390e8e1822dad2b95312454d4f8353161a1ed2"
+      "size_bytes": 24912,
+      "sha256": "dd4b63563b1511887a4ecca0a5f474f33885071d8674a7ec00f2760d3e835b56"
     },
     {
       "path": "audio/c3.mp3",
@@ -60,14 +60,14 @@
     {
       "path": "audio/c5.mp3",
       "type": "audio",
-      "size_bytes": 8821,
-      "sha256": "b1fc9c6ea5e457eb0c62ea61c8924adef0712fa1e55ff549c25dc43758b18370"
+      "size_bytes": 14463,
+      "sha256": "cf30c5458310af77a436dd448c9cdf2ff78186166e6e9aca02ad43ef87faecd1"
     },
     {
       "path": "audio/c5_cham.mp3",
       "type": "audio",
-      "size_bytes": 12373,
-      "sha256": "e57345ef20014f495733e4e0323c38d74b9964e93351bbca359777b5a3797961"
+      "size_bytes": 18016,
+      "sha256": "485b5982b147ed62aa704efb45604888ce8d8a0455d11dce242a21ec4aac2c90"
     },
     {
       "path": "audio/q1.mp3",
@@ -181,13 +181,13 @@
       "path": "pdf/TV1-CH-06_A4.pdf",
       "type": "pdf",
       "size_bytes": 91589,
-      "sha256": "f0eec720d72d3d62aa2e494512027ff135c77247026685bbf1b35c13a5a9c1bd"
+      "sha256": "2ade322aa971d40f967ab232d7bb22ee9576bed00bcbf920d920a780268cf498"
     }
   ],
   "qa": {
     "reviewed_by_teacher": false,
     "reviewed_by_native_speaker": false,
-    "notes": "Bản nháp, chưa có giáo viên duyệt. Chữ đọc theo âm (bờ, cờ). Cách đọc k, q, qu, gi, y chờ giáo viên xác nhận. Giọng máy, sẽ thu lại."
+    "notes": "Bản nháp, chưa có giáo viên duyệt. Đọc âm và đánh vần theo Sách giáo viên Tiếng Việt 1, tập một (Kết nối tri thức). Giọng máy, sẽ thu lại."
   },
   "license": {
     "images": "Noto Emoji (Google, Apache 2.0) và hình vẽ của dự án Bản Sáng",

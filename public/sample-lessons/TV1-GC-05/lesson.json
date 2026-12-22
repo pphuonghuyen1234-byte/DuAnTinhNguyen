@@ -26,6 +26,7 @@
       "join": "+",
       "meaning": "Con thỏ.",
       "image": "images/tho.svg",
+      "audio_tron": "audio/t1_tron.mp3",
       "audio": "audio/t1.mp3",
       "audio_slow": "audio/t1_cham.mp3"
     },
@@ -40,6 +41,7 @@
       "join": "+",
       "meaning": "Cái rổ.",
       "image": "images/ro.svg",
+      "audio_tron": "audio/t2_tron.mp3",
       "audio": "audio/t2.mp3",
       "audio_slow": "audio/t2_cham.mp3"
     },
@@ -53,6 +55,7 @@
       "join": "+",
       "meaning": "Con cua.",
       "image": "images/cua.svg",
+      "audio_tron": "audio/t3_tron.mp3",
       "audio": "audio/t3.mp3",
       "audio_slow": "audio/t3_cham.mp3"
     },
@@ -66,6 +69,7 @@
       "join": "+",
       "meaning": "Quả dưa.",
       "image": "images/dua.svg",
+      "audio_tron": "audio/t4_tron.mp3",
       "audio": "audio/t4.mp3",
       "audio_slow": "audio/t4_cham.mp3"
     },
@@ -80,6 +84,7 @@
       "join": "+",
       "meaning": "Cái thìa, có nơi gọi là muỗng.",
       "image": "images/thia.svg",
+      "audio_tron": "audio/t5_tron.mp3",
       "audio": "audio/t5.mp3",
       "audio_slow": "audio/t5_cham.mp3"
     }

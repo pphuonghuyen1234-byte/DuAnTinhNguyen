@@ -1,0 +1,314 @@
+{
+  "schema_version": "1.0",
+  "bundle_id": "TV1-CT-01",
+  "subject_id": "tieng-viet",
+  "subject": "Tiếng Việt",
+  "title": "Luyện chính tả: c hay k, g hay gh, ng hay ngh",
+  "short": "c hay k, g hay gh, ng hay ngh",
+  "group": "Luyện chính tả",
+  "lesson_ref": "Tiếng Việt 1, tập một, Bài 29",
+  "order": 0.22,
+  "cover": "images/ke.svg",
+  "grade": "1",
+  "objectives": [
+    "Viết đúng c/k, g/gh, ng/ngh"
+  ],
+  "estimated_minutes": 15,
+  "vocabulary": [
+    {
+      "id": "t1",
+      "word": "cá",
+      "parts": [
+        "c",
+        "a",
+        "sắc"
+      ],
+      "join": "+",
+      "meaning": "Con cá.",
+      "image": "images/cas.svg",
+      "audio_tron": "audio/t1_tron.mp3",
+      "audio": "audio/t1.mp3",
+      "audio_slow": "audio/t1_cham.mp3"
+    },
+    {
+      "id": "t2",
+      "word": "kệ",
+      "parts": [
+        "k",
+        "ê",
+        "nặng"
+      ],
+      "join": "+",
+      "meaning": "Cái kệ.",
+      "image": "images/ke.svg",
+      "audio_tron": "audio/t2_tron.mp3",
+      "audio": "audio/t2.mp3",
+      "audio_slow": "audio/t2_cham.mp3"
+    },
+    {
+      "id": "t3",
+      "word": "gà",
+      "parts": [
+        "g",
+        "a",
+        "huyền"
+      ],
+      "join": "+",
+      "meaning": "Con gà.",
+      "image": "images/ga.svg",
+      "audio_tron": "audio/t3_tron.mp3",
+      "audio": "audio/t3.mp3",
+      "audio_slow": "audio/t3_cham.mp3"
+    },
+    {
+      "id": "t4",
+      "word": "ghế",
+      "parts": [
+        "gh",
+        "ê",
+        "sắc"
+      ],
+      "join": "+",
+      "meaning": "Cái ghế.",
+      "image": "images/ghe.svg",
+      "audio_tron": "audio/t4_tron.mp3",
+      "audio": "audio/t4.mp3",
+      "audio_slow": "audio/t4_cham.mp3"
+    },
+    {
+      "id": "t5",
+      "word": "ngô",
+      "parts": [
+        "ng",
+        "ô"
+      ],
+      "join": "+",
+      "meaning": "Bắp ngô.",
+      "image": "images/ngo.svg",
+      "audio_tron": "audio/t5_tron.mp3",
+      "audio": "audio/t5.mp3",
+      "audio_slow": "audio/t5_cham.mp3"
+    },
+    {
+      "id": "t6",
+      "word": "nghé",
+      "parts": [
+        "ngh",
+        "e",
+        "sắc"
+      ],
+      "join": "+",
+      "meaning": "Con nghé.",
+      "image": "images/nghe.svg",
+      "audio_tron": "audio/t6_tron.mp3",
+      "audio": "audio/t6.mp3",
+      "audio_slow": "audio/t6_cham.mp3"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single_choice",
+      "prompt": "Em chọn chữ còn thiếu.",
+      "label": "kệ",
+      "image": "images/ke.svg",
+      "frame": [
+        "?",
+        "ê",
+        "nặng"
+      ],
+      "join": "+",
+      "audio": "audio/q1.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "c"
+        },
+        {
+          "id": "b",
+          "text": "k"
+        }
+      ],
+      "correct": "b",
+      "explain_right": "Kệ.",
+      "audio_right": "audio/q1_dung.mp3",
+      "explain_wrong": {
+        "a": "Trước chữ ê, âm “cờ” viết là k."
+      },
+      "explain_audio": {
+        "a": "audio/q1_a.mp3"
+      },
+      "teacher_tip": "Trước i, e, ê viết k, gh, ngh. Trước các chữ còn lại viết c, g, ng."
+    },
+    {
+      "id": "q2",
+      "type": "single_choice",
+      "prompt": "Em chọn chữ còn thiếu.",
+      "label": "ghế",
+      "image": "images/ghe.svg",
+      "frame": [
+        "?",
+        "ê",
+        "sắc"
+      ],
+      "join": "+",
+      "audio": "audio/q2.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "g"
+        },
+        {
+          "id": "b",
+          "text": "gh"
+        }
+      ],
+      "correct": "b",
+      "explain_right": "Ghế.",
+      "audio_right": "audio/q2_dung.mp3",
+      "explain_wrong": {
+        "a": "Trước chữ ê, âm “gờ” viết là gh."
+      },
+      "explain_audio": {
+        "a": "audio/q2_a.mp3"
+      },
+      "teacher_tip": "Trước i, e, ê viết k, gh, ngh. Trước các chữ còn lại viết c, g, ng."
+    },
+    {
+      "id": "q3",
+      "type": "single_choice",
+      "prompt": "Em chọn chữ còn thiếu.",
+      "label": "nghé",
+      "image": "images/nghe.svg",
+      "frame": [
+        "?",
+        "e",
+        "sắc"
+      ],
+      "join": "+",
+      "audio": "audio/q3.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "ng"
+        },
+        {
+          "id": "b",
+          "text": "ngh"
+        }
+      ],
+      "correct": "b",
+      "explain_right": "Nghé.",
+      "audio_right": "audio/q3_dung.mp3",
+      "explain_wrong": {
+        "a": "Trước chữ e, âm “ngờ” viết là ngh."
+      },
+      "explain_audio": {
+        "a": "audio/q3_a.mp3"
+      },
+      "teacher_tip": "Trước i, e, ê viết k, gh, ngh. Trước các chữ còn lại viết c, g, ng."
+    },
+    {
+      "id": "q4",
+      "type": "single_choice",
+      "prompt": "Em chọn chữ còn thiếu.",
+      "label": "cá",
+      "image": "images/cas.svg",
+      "frame": [
+        "?",
+        "a",
+        "sắc"
+      ],
+      "join": "+",
+      "audio": "audio/q4.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "c"
+        },
+        {
+          "id": "b",
+          "text": "k"
+        }
+      ],
+      "correct": "a",
+      "explain_right": "Cá.",
+      "audio_right": "audio/q4_dung.mp3",
+      "explain_wrong": {
+        "b": "Trước chữ a, âm “cờ” viết là c."
+      },
+      "explain_audio": {
+        "b": "audio/q4_b.mp3"
+      },
+      "teacher_tip": "Trước i, e, ê viết k, gh, ngh. Trước các chữ còn lại viết c, g, ng."
+    },
+    {
+      "id": "q5",
+      "type": "single_choice",
+      "prompt": "Em chọn chữ còn thiếu.",
+      "label": "gà",
+      "image": "images/ga.svg",
+      "frame": [
+        "?",
+        "a",
+        "huyền"
+      ],
+      "join": "+",
+      "audio": "audio/q5.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "g"
+        },
+        {
+          "id": "b",
+          "text": "gh"
+        }
+      ],
+      "correct": "a",
+      "explain_right": "Gà.",
+      "audio_right": "audio/q5_dung.mp3",
+      "explain_wrong": {
+        "b": "Trước chữ a, âm “gờ” viết là g."
+      },
+      "explain_audio": {
+        "b": "audio/q5_b.mp3"
+      },
+      "teacher_tip": "Trước i, e, ê viết k, gh, ngh. Trước các chữ còn lại viết c, g, ng."
+    },
+    {
+      "id": "q6",
+      "type": "single_choice",
+      "prompt": "Em chọn chữ còn thiếu.",
+      "label": "ngô",
+      "image": "images/ngo.svg",
+      "frame": [
+        "?",
+        "ô"
+      ],
+      "join": "+",
+      "audio": "audio/q6.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "ng"
+        },
+        {
+          "id": "b",
+          "text": "ngh"
+        }
+      ],
+      "correct": "a",
+      "explain_right": "Ngô.",
+      "audio_right": "audio/q6_dung.mp3",
+      "explain_wrong": {
+        "b": "Trước chữ ô, âm “ngờ” viết là ng."
+      },
+      "explain_audio": {
+        "b": "audio/q6_b.mp3"
+      },
+      "teacher_tip": "Trước i, e, ê viết k, gh, ngh. Trước các chữ còn lại viết c, g, ng."
+    }
+  ],
+  "pdf_fallback": "pdf/TV1-CT-01_A4.pdf"
+}

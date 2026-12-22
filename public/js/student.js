@@ -182,7 +182,7 @@ async function alphabet(main, alive) {
 export async function learn(main, alive) {
   if (state.lesson.kind === 'alphabet') return alphabet(main, alive);
   const L = state.lesson, words = L.vocabulary, P = ses.progress;
-  audio.preload(L.bundle_id, [...words.flatMap((v) => [v.audio_slow || v.audio, v.audio_example]), ...L.questions.flatMap((q) => [q.audio, q.audio_right, ...Object.values(q.explain_audio || {})])]).catch(() => {});
+  audio.preload(L.bundle_id, [...words.flatMap((v) => [v.audio_slow || v.audio, v.audio_example, v.audio_tron]), ...L.questions.flatMap((q) => [q.audio, q.audio_right, ...Object.values(q.explain_audio || {})])]).catch(() => {});
   // Phần tiếng dân tộc chỉ hiện khi gói ghi rõ người bản ngữ đã duyệt.
   const ethnicOK = state.manifest?.qa?.reviewed_by_native_speaker === true;
   const show = async (i) => {
@@ -203,13 +203,15 @@ export async function learn(main, alive) {
           <button class="btn round dark" id="next" aria-label="${last ? 'Làm bài tập' : 'Thẻ tiếp theo'}">${ICON.next}</button></div></div></div></section>`;
     const word = { path: v.audio, text: v.word, rate: 1, lang };
     const slow = { path: v.audio, slow: v.audio_slow, text: v.word, rate: 0.7, lang };
-    const sentence = { path: v.audio_example, text: v.example, rate: 1, lang };
+    // Ghép chữ: đánh vần trước, đọc trơn sau (theo sách giáo viên).
+    const whole = v.audio_tron && { path: v.audio_tron, text: v.word, rate: 1, lang };
+    const sentence = whole || { path: v.audio_example, text: v.example, rate: 1, lang };
     const here = () => alive() && P.word === i0;
     const i0 = P.word;
     let taps = 0;
     const heard = async () => { if (!P.heard.includes(v.id)) P.heard.push(v.id); await touch(); await saveProgress(); };
     // Bấm loa lần đầu nghe thường, lần sau nghe chậm, rồi lặp lại.
-    $('#hear').onclick = $('#see').onclick = () => { taps++; say(taps % 2 ? word : slow); heard(); };
+    $('#hear').onclick = $('#see').onclick = () => { taps++; say(taps % 2 ? word : whole || slow); heard(); };
     if ($('#ex')) $('#ex').onclick = () => { taps++; say(sentence); heard(); };
     if ($('#eth')) $('#eth').onclick = () => { taps++; say({ path: v.ethnic_audio, text: '' }); };
     $('#prev').onclick = () => { audio.stop(); show(P.word - 1); };
@@ -222,7 +224,7 @@ export async function learn(main, alive) {
       await audio.pause(250, here);
       if (!here() || taps) return;
       const ok = await audio.play({ bundle: L.bundle_id, ...word });
-      if (!ok || !v.example) return;
+      if (!ok || !sentence.text) return;
       await audio.pause(500, () => here() && !taps);
       if (here() && !taps) audio.play({ bundle: L.bundle_id, ...sentence });
     })();
@@ -253,7 +255,7 @@ async function handsFree(main, alive, done) {
       $('#fp').innerHTML = pic; $('#fw').textContent = v.letter ? `${v.letter} – ${v.word}` : v.word;
       const lang = v.lang || 'vi', word = { path: v.audio, slow: v.audio_slow, text: v.word, rate: 0.7, lang };
       $('#fw').className = 'word' + (v.letter || v.word.length > 6 ? ' long' : '');
-      for (const [opt, label] of [[word, 'Nghe'], [word, 'Nghe lần nữa'], [{ path: v.audio_example, text: v.example, rate: 1, lang }, v.example]]) {
+      for (const [opt, label] of v.audio_tron ? [[{ ...word, rate: 1 }, 'Đánh vần'], [{ path: v.audio_tron, text: v.word, rate: 1, lang }, 'Đọc trơn']] : [[word, 'Nghe'], [word, 'Nghe lần nữa'], [{ path: v.audio_example, text: v.example, rate: 1, lang }, v.example]]) {
         if (!opt.text) continue;
         $('#fs').textContent = label;
         keepAwake();

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "bundle_id": "TV1-CH-05",
-  "bundle_version": "1.2.0",
+  "bundle_version": "1.3.0",
   "created_at": "2026-12-22",
   "title": "Nhóm 5: Học chữ",
   "subject": "Tiếng Việt",
@@ -72,14 +72,14 @@
     {
       "path": "audio/c6.mp3",
       "type": "audio",
-      "size_bytes": 15299,
-      "sha256": "2c1d5f44b49f066c95aa57c02a7022c92b3902e808998903b814ad2267fb0342"
+      "size_bytes": 10910,
+      "sha256": "795c2c7746080c0f148392f0fff6323f167638fa10ec24335477cf1f919aeed7"
     },
     {
       "path": "audio/c6_cham.mp3",
       "type": "audio",
-      "size_bytes": 18434,
-      "sha256": "a391cb2b67a10eaf44336b44df4fd9cd18f2cb965caa8e1848604d6bfcd7d40d"
+      "size_bytes": 17807,
+      "sha256": "2b233e0726e4c6abade00757d1333ec31ad6cd58836f45bfdaffe107c304f4a7"
     },
     {
       "path": "audio/c7.mp3",
@@ -235,13 +235,13 @@
       "path": "pdf/TV1-CH-05_A4.pdf",
       "type": "pdf",
       "size_bytes": 112739,
-      "sha256": "8dbc8132e02269e30f4cfac0b13cd7bff08354937c7c19321c9acc39b343de9f"
+      "sha256": "b77c829d6b8fcb13d46ea6124404fffc74da6530eb67311f4501e68883894754"
     }
   ],
   "qa": {
     "reviewed_by_teacher": false,
     "reviewed_by_native_speaker": false,
-    "notes": "Bản nháp, chưa có giáo viên duyệt. Chữ đọc theo âm (bờ, cờ). Cách đọc k, q, qu, gi, y chờ giáo viên xác nhận. Giọng máy, sẽ thu lại."
+    "notes": "Bản nháp, chưa có giáo viên duyệt. Đọc âm và đánh vần theo Sách giáo viên Tiếng Việt 1, tập một (Kết nối tri thức). Giọng máy, sẽ thu lại."
   },
   "license": {
     "images": "Noto Emoji (Google, Apache 2.0) và hình vẽ của dự án Bản Sáng",

@@ -26,6 +26,7 @@
       "join": "+",
       "meaning": "Bát phở.",
       "image": "images/pho.svg",
+      "audio_tron": "audio/t1_tron.mp3",
       "audio": "audio/t1.mp3",
       "audio_slow": "audio/t1_cham.mp3"
     },
@@ -40,6 +41,7 @@
       "join": "+",
       "meaning": "Gói quà.",
       "image": "images/qua.svg",
+      "audio_tron": "audio/t2_tron.mp3",
       "audio": "audio/t2.mp3",
       "audio_slow": "audio/t2_cham.mp3"
     },
@@ -54,6 +56,7 @@
       "join": "+",
       "meaning": "Quyển vở.",
       "image": "images/vo.svg",
+      "audio_tron": "audio/t3_tron.mp3",
       "audio": "audio/t3.mp3",
       "audio_slow": "audio/t3_cham.mp3"
     },
@@ -67,6 +70,7 @@
       "join": "+",
       "meaning": "Xe đạp.",
       "image": "images/xe.svg",
+      "audio_tron": "audio/t4_tron.mp3",
       "audio": "audio/t4.mp3",
       "audio_slow": "audio/t4_cham.mp3"
     },
@@ -81,6 +85,7 @@
       "join": "+",
       "meaning": "Tấm vé.",
       "image": "images/ve.svg",
+      "audio_tron": "audio/t5_tron.mp3",
       "audio": "audio/t5.mp3",
       "audio_slow": "audio/t5_cham.mp3"
     }

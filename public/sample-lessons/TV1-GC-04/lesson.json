@@ -26,6 +26,7 @@
       "join": "+",
       "meaning": "Con gà.",
       "image": "images/ga.svg",
+      "audio_tron": "audio/t1_tron.mp3",
       "audio": "audio/t1.mp3",
       "audio_slow": "audio/t1_cham.mp3"
     },
@@ -40,6 +41,7 @@
       "join": "+",
       "meaning": "Ngôi nhà.",
       "image": "images/nha.svg",
+      "audio_tron": "audio/t2_tron.mp3",
       "audio": "audio/t2.mp3",
       "audio_slow": "audio/t2_cham.mp3"
     },
@@ -54,6 +56,7 @@
       "join": "+",
       "meaning": "Cái ghế.",
       "image": "images/ghe.svg",
+      "audio_tron": "audio/t3_tron.mp3",
       "audio": "audio/t3.mp3",
       "audio_slow": "audio/t3_cham.mp3"
     },
@@ -68,6 +71,7 @@
       "join": "+",
       "meaning": "Mẹ của em.",
       "image": "images/me.svg",
+      "audio_tron": "audio/t4_tron.mp3",
       "audio": "audio/t4.mp3",
       "audio_slow": "audio/t4_cham.mp3"
     },
@@ -82,6 +86,7 @@
       "join": "+",
       "meaning": "Con nghé là con của trâu.",
       "image": "images/nghe.svg",
+      "audio_tron": "audio/t5_tron.mp3",
       "audio": "audio/t5.mp3",
       "audio_slow": "audio/t5_cham.mp3"
     }

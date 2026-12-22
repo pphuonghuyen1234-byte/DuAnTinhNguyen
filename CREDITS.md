@@ -6,4 +6,4 @@
 - **JSZip 3.10.1:** giấy phép MIT hoặc GPLv3.
 - **Hình trong bài Bảng chữ cái, Chữ a b c e ê, Ghép chữ, Ghép từ:** phần lớn từ bộ Noto Emoji của Google (https://github.com/googlefonts/noto-emoji), giấy phép Apache 2.0; có chỉnh nền và ghép hình. Hình cờ, số 3, ba ba, bà, mẹ do dự án vẽ.
 - **Các hình còn lại:** vẽ riêng cho dự án Bản Sáng.
-- **Thứ tự chữ:** theo mục lục sách Tiếng Việt 1, tập một, bộ Kết nối tri thức với cuộc sống. Tranh, câu và bài đọc của sách không được dùng.
+- **Thứ tự chữ:** theo mục lục sách Tiếng Việt 1, tập một, bộ Kết nối tri thức với cuộc sống. Cách đọc âm và đánh vần theo Sách giáo viên Tiếng Việt 1, tập một. Tranh, câu và bài đọc của sách không được dùng.

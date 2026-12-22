@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "bundle_id": "TV1-GC-03",
-  "bundle_version": "1.2.0",
+  "bundle_version": "1.3.0",
   "created_at": "2026-12-22",
   "title": "Nhóm 3: Ghép chữ",
   "subject": "Tiếng Việt",
@@ -94,6 +94,12 @@
       "sha256": "d10a0292776ca79d82aed769a6583dc2b3c74cd10e6744a312823fa8c36c4adf"
     },
     {
+      "path": "audio/t1_tron.mp3",
+      "type": "audio",
+      "size_bytes": 6940,
+      "sha256": "6db890d0bd83e756c98a919257ce7f6337b488f999c2eeb89faa7c31ebe359d5"
+    },
+    {
       "path": "audio/t2.mp3",
       "type": "audio",
       "size_bytes": 36824,
@@ -104,6 +110,12 @@
       "type": "audio",
       "size_bytes": 48318,
       "sha256": "e43a856edd15c14aa603d38493d01f56979f78ad8c6205a4af4262236b8afb72"
+    },
+    {
+      "path": "audio/t2_tron.mp3",
+      "type": "audio",
+      "size_bytes": 7149,
+      "sha256": "e4393a37e14d0140699adf0f9027a3a02fe084c26058866a8de1afb93e8847f6"
     },
     {
       "path": "audio/t3.mp3",
@@ -118,6 +130,12 @@
       "sha256": "615f1e8d447706f1b603085f13210c6e273746b6c669599b89dd4a44c0617958"
     },
     {
+      "path": "audio/t3_tron.mp3",
+      "type": "audio",
+      "size_bytes": 6940,
+      "sha256": "115b35bd9ccd7574af45a6b8f2d616577501f2b47125d8bfa1a5012bb20a8ec4"
+    },
+    {
       "path": "audio/t4.mp3",
       "type": "audio",
       "size_bytes": 33898,
@@ -130,6 +148,12 @@
       "sha256": "05b4739627d60ea771489ee8aab03734117ac8138b0e377a7705db8bc7a47a1e"
     },
     {
+      "path": "audio/t4_tron.mp3",
+      "type": "audio",
+      "size_bytes": 9448,
+      "sha256": "241addba2315421d735f48ecc2995b3503a3afe12150628ea265e5e81d57286d"
+    },
+    {
       "path": "audio/t5.mp3",
       "type": "audio",
       "size_bytes": 34107,
@@ -140,6 +164,12 @@
       "type": "audio",
       "size_bytes": 43720,
       "sha256": "4323eaa83f6ff99fa0fed0568eae9ccbb0192492ef95eb746db03e773f7147df"
+    },
+    {
+      "path": "audio/t5_tron.mp3",
+      "type": "audio",
+      "size_bytes": 6731,
+      "sha256": "cf5801c61cb122d6da46d4c165e5ac59135b49ad5605533bc0d0b948b650a4b4"
     },
     {
       "path": "images/cho.svg",
@@ -174,20 +204,20 @@
     {
       "path": "lesson.json",
       "type": "lesson",
-      "size_bytes": 4973,
-      "sha256": "65835b1ae21e59f1e89cd1ba32105dce29d2f712e3837b36dbd4da5ab3fe773c"
+      "size_bytes": 5178,
+      "sha256": "8375766b0c72415e040fe661536243449eb74689e986f5bcafd62c09b3fb1e76"
     },
     {
       "path": "pdf/TV1-GC-03_A4.pdf",
       "type": "pdf",
       "size_bytes": 82762,
-      "sha256": "0f3a48f412e90497ff678ac69e9360bd7b9416a3615b4a7160003902f583aa23"
+      "sha256": "7f496598f75079e44d3347ac89bbc23f9faad80e1b74984c7cd38c98d60c4913"
     }
   ],
   "qa": {
     "reviewed_by_teacher": false,
     "reviewed_by_native_speaker": false,
-    "notes": "Bản nháp, chưa có giáo viên duyệt. Chữ đọc theo âm (bờ, cờ). Cách đọc k, q, qu, gi, y chờ giáo viên xác nhận. Giọng máy, sẽ thu lại."
+    "notes": "Bản nháp, chưa có giáo viên duyệt. Đọc âm và đánh vần theo Sách giáo viên Tiếng Việt 1, tập một (Kết nối tri thức). Giọng máy, sẽ thu lại."
   },
   "license": {
     "images": "Noto Emoji (Google, Apache 2.0) và hình vẽ của dự án Bản Sáng",
