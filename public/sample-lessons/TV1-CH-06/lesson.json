@@ -88,8 +88,8 @@
       "explain_right": "Voi.",
       "audio_right": "audio/q1_dung.mp3",
       "explain_wrong": {
-        "a": "Chưa đúng. Em nghe lại nhé: voi.",
-        "c": "Chưa đúng. Em nghe lại nhé: voi."
+        "a": "Chưa đúng. Em nghe lại nhé. Voi.",
+        "c": "Chưa đúng. Em nghe lại nhé. Voi."
       },
       "explain_audio": {
         "a": "audio/q1_a.mp3",
@@ -122,8 +122,8 @@
       "explain_right": "Xe.",
       "audio_right": "audio/q2_dung.mp3",
       "explain_wrong": {
-        "b": "Chưa đúng. Em nghe lại nhé: xe.",
-        "c": "Chưa đúng. Em nghe lại nhé: xe."
+        "b": "Chưa đúng. Em nghe lại nhé. Xe.",
+        "c": "Chưa đúng. Em nghe lại nhé. Xe."
       },
       "explain_audio": {
         "b": "audio/q2_b.mp3",
@@ -156,8 +156,8 @@
       "explain_right": "Phở.",
       "audio_right": "audio/q3_dung.mp3",
       "explain_wrong": {
-        "a": "Chưa đúng. Em nghe lại nhé: phở.",
-        "b": "Chưa đúng. Em nghe lại nhé: phở."
+        "a": "Chưa đúng. Em nghe lại nhé. Phở.",
+        "b": "Chưa đúng. Em nghe lại nhé. Phở."
       },
       "explain_audio": {
         "a": "audio/q3_a.mp3",

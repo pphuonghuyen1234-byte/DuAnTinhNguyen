@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "bundle_id": "TV1-CH-01",
-  "bundle_version": "1.3.0",
+  "bundle_version": "1.4.0",
   "created_at": "2026-12-22",
   "title": "Nhóm 1: Học chữ",
   "subject": "Tiếng Việt",
@@ -13,133 +13,133 @@
       "path": "audio/c1.mp3",
       "type": "audio",
       "size_bytes": 12164,
-      "sha256": "a8af262e1f1502872a6a083b910dfe41a97cdbcd35c14be4a73d0b0825a83fc5"
+      "sha256": "c2203ba0322c1c98535d91f916e821d28a12e864a33a278056480b510b31752a"
     },
     {
       "path": "audio/c1_cham.mp3",
       "type": "audio",
-      "size_bytes": 13627,
-      "sha256": "00d8625875d17857e5837305ae3ecc09cdd94427f2a4ffa73efde320f60eefb3"
+      "size_bytes": 14463,
+      "sha256": "d64e4ce9e20869403c691eab36d9fd868b7c151c91d2b68eba0fddddfd0cdc4f"
     },
     {
       "path": "audio/c2.mp3",
       "type": "audio",
       "size_bytes": 12791,
-      "sha256": "c664fc2cdfd74b7327441cfbc84f46fc67beb6ca6395337c78d291e6d9d6fbcf"
+      "sha256": "e1a9588f45eb5347f9ae702ce0d9cf86a70b8a83c8001ed8ad69c6be3f04dfd7"
     },
     {
       "path": "audio/c2_cham.mp3",
       "type": "audio",
-      "size_bytes": 18643,
-      "sha256": "dc0006d3e888adfe752f589cc72fecd10c57ef7a823bdb2fbf691e870aa5bd0f"
+      "size_bytes": 15299,
+      "sha256": "050f2eb8048e2c8e128da69b4c147d23564226b491ae739d064d4a89692d27d6"
     },
     {
       "path": "audio/c3.mp3",
       "type": "audio",
-      "size_bytes": 20106,
-      "sha256": "ddf6b396e6b0054935ec43c84dafb6eb46e9123ab0abe2d30f2d3462582deb48"
+      "size_bytes": 13209,
+      "sha256": "db1161ef26a5e1ddfeea288ebf9284547862ea5624c6d4aeb67ff4ce9bbec2f8"
     },
     {
       "path": "audio/c3_cham.mp3",
       "type": "audio",
-      "size_bytes": 21568,
-      "sha256": "00f838d6b5c3f08c0c8a8a8ed7a11d1017f66ab6f92920106d2da1dcfcb18215"
+      "size_bytes": 15926,
+      "sha256": "1af87d01ef2da7579d466f215c31b92247dd5dad4482244f2aa6972bee1dc091"
     },
     {
       "path": "audio/c4.mp3",
       "type": "audio",
-      "size_bytes": 19479,
-      "sha256": "7eb03a5707e0610683064c209d9b93923ceb7216d3c4e6478a3af4ba885627f1"
+      "size_bytes": 16344,
+      "sha256": "5e3279ce5a01c7b1d8877d2fc91536fe3e3a3252c6bb07375e9b8fc98dee2807"
     },
     {
       "path": "audio/c4_cham.mp3",
       "type": "audio",
-      "size_bytes": 18434,
-      "sha256": "cc66e02786359b6a256e4130515e477dd1d92c2224b6e73ab48fe2c608611da5"
+      "size_bytes": 15508,
+      "sha256": "9a4525396854490e227526026d1ecc25f8d923ca4afdbb6a9ff4daf1d2c4106b"
     },
     {
       "path": "audio/c5.mp3",
       "type": "audio",
-      "size_bytes": 13209,
-      "sha256": "aead4efe4a72bfab0b6798d67ca3bdd20495de428b4e5c0a92da53232d129ac7"
+      "size_bytes": 12582,
+      "sha256": "079d2da5444b3b234267e51cd1ed9908b73fb919583c4bfa67824d9164d70303"
     },
     {
       "path": "audio/c5_cham.mp3",
       "type": "audio",
-      "size_bytes": 15717,
-      "sha256": "d762f0fda6fa407ccbaa2f06069ac304935ce2b2c11a01d513793c255533a285"
+      "size_bytes": 14463,
+      "sha256": "f8772786d6d929d89b44e667fa77e4b08b9474061623ad64d76ccc298e03d98a"
     },
     {
       "path": "audio/q1.mp3",
       "type": "audio",
-      "size_bytes": 21568,
-      "sha256": "1dd1b7c030b15fd8b29aad55aca7939096e8681bb1e7498f454f5c0913fb46e6"
+      "size_bytes": 16762,
+      "sha256": "8d4b74a841298747e187df3295339778aa0f0ea91557eb7f5a124b4f392849b3"
     },
     {
       "path": "audio/q1_a.mp3",
       "type": "audio",
-      "size_bytes": 28674,
-      "sha256": "e609dbf67841f5c7e7d61bb33de7bff352aee6cf5de7cfcdedcbdcd09f424f88"
+      "size_bytes": 23031,
+      "sha256": "2c597d01531ca7c9c985f1bc9a4599324090b4755917e842f9128526c557f59c"
     },
     {
       "path": "audio/q1_c.mp3",
       "type": "audio",
-      "size_bytes": 28674,
-      "sha256": "e609dbf67841f5c7e7d61bb33de7bff352aee6cf5de7cfcdedcbdcd09f424f88"
+      "size_bytes": 23031,
+      "sha256": "2c597d01531ca7c9c985f1bc9a4599324090b4755917e842f9128526c557f59c"
     },
     {
       "path": "audio/q1_dung.mp3",
       "type": "audio",
       "size_bytes": 12791,
-      "sha256": "c664fc2cdfd74b7327441cfbc84f46fc67beb6ca6395337c78d291e6d9d6fbcf"
+      "sha256": "e1a9588f45eb5347f9ae702ce0d9cf86a70b8a83c8001ed8ad69c6be3f04dfd7"
     },
     {
       "path": "audio/q2.mp3",
       "type": "audio",
-      "size_bytes": 22404,
-      "sha256": "c39501d0d67af992923fae7f50cc079ff52c1310eaf5897820b3b1f0163a1e77"
+      "size_bytes": 17598,
+      "sha256": "3935811b03926e5b103e9c1c8cb6d2f43cf2cc1bdc211896a230ddb3050e51ba"
     },
     {
       "path": "audio/q2_b.mp3",
       "type": "audio",
-      "size_bytes": 29301,
-      "sha256": "9221b9c1bf46bf07945efc0ea4b1bf95745c2a4889d8b2ec28485b511cf261cc"
+      "size_bytes": 23867,
+      "sha256": "b006410de6304d708eb8a39d6c062dc5eee0af270edaa1eb5c21410160d40695"
     },
     {
       "path": "audio/q2_c.mp3",
       "type": "audio",
-      "size_bytes": 29301,
-      "sha256": "9221b9c1bf46bf07945efc0ea4b1bf95745c2a4889d8b2ec28485b511cf261cc"
+      "size_bytes": 23867,
+      "sha256": "b006410de6304d708eb8a39d6c062dc5eee0af270edaa1eb5c21410160d40695"
     },
     {
       "path": "audio/q2_dung.mp3",
       "type": "audio",
-      "size_bytes": 20106,
-      "sha256": "ddf6b396e6b0054935ec43c84dafb6eb46e9123ab0abe2d30f2d3462582deb48"
+      "size_bytes": 13209,
+      "sha256": "db1161ef26a5e1ddfeea288ebf9284547862ea5624c6d4aeb67ff4ce9bbec2f8"
     },
     {
       "path": "audio/q3.mp3",
       "type": "audio",
-      "size_bytes": 29092,
-      "sha256": "eccf5e2243ea2af5b84deefb9111a5eb254a0ed4decb0e5c53c1e6da3c230b50"
+      "size_bytes": 21150,
+      "sha256": "564cdfd06b3cb3d66d94d26de73923e2022e2045eb807466a2c6a112cbbe4ff3"
     },
     {
       "path": "audio/q3_a.mp3",
       "type": "audio",
-      "size_bytes": 30346,
-      "sha256": "70801275809cb80dd0a16af98a2479c9433144c819d28860fe7e7ff617210d24"
+      "size_bytes": 27420,
+      "sha256": "6d4091e1c6b1458a8b1d6cfe463452e2dd5cd450efbc347eaa941031993479fc"
     },
     {
       "path": "audio/q3_b.mp3",
       "type": "audio",
-      "size_bytes": 30346,
-      "sha256": "70801275809cb80dd0a16af98a2479c9433144c819d28860fe7e7ff617210d24"
+      "size_bytes": 27420,
+      "sha256": "6d4091e1c6b1458a8b1d6cfe463452e2dd5cd450efbc347eaa941031993479fc"
     },
     {
       "path": "audio/q3_dung.mp3",
       "type": "audio",
-      "size_bytes": 19479,
-      "sha256": "7eb03a5707e0610683064c209d9b93923ceb7216d3c4e6478a3af4ba885627f1"
+      "size_bytes": 16344,
+      "sha256": "5e3279ce5a01c7b1d8877d2fc91536fe3e3a3252c6bb07375e9b8fc98dee2807"
     },
     {
       "path": "images/a.svg",
@@ -175,13 +175,13 @@
       "path": "lesson.json",
       "type": "lesson",
       "size_bytes": 4130,
-      "sha256": "3cbfe1af90a0082afbf986fc43625221422eb06fdd86a58875a507f0eccdbc95"
+      "sha256": "6010f544b3d6c895c792a3b27f3d854496340b612d88860c2481086817085dc0"
     },
     {
       "path": "pdf/TV1-CH-01_A4.pdf",
       "type": "pdf",
       "size_bytes": 65743,
-      "sha256": "1dedd4073352d376e72fc46b6fcce0fb3cf58008d0e42dd00f63afde3f5344a3"
+      "sha256": "a43a61892b9237c31209e3980788084cfca30b1cdbaa1fa60083f396d8a33b8f"
     }
   ],
   "qa": {

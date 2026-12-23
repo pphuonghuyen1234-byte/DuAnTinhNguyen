@@ -115,8 +115,8 @@
       "explain_right": "Lá.",
       "audio_right": "audio/q1_dung.mp3",
       "explain_wrong": {
-        "a": "Chưa đúng. Em nghe lại nhé: lá.",
-        "c": "Chưa đúng. Em nghe lại nhé: lá."
+        "a": "Chưa đúng. Em nghe lại nhé. Lá.",
+        "c": "Chưa đúng. Em nghe lại nhé. Lá."
       },
       "explain_audio": {
         "a": "audio/q1_a.mp3",
@@ -149,8 +149,8 @@
       "explain_right": "Hoa.",
       "audio_right": "audio/q2_dung.mp3",
       "explain_wrong": {
-        "b": "Chưa đúng. Em nghe lại nhé: hoa.",
-        "c": "Chưa đúng. Em nghe lại nhé: hoa."
+        "b": "Chưa đúng. Em nghe lại nhé. Hoa.",
+        "c": "Chưa đúng. Em nghe lại nhé. Hoa."
       },
       "explain_audio": {
         "b": "audio/q2_b.mp3",
@@ -183,8 +183,8 @@
       "explain_right": "Khỉ.",
       "audio_right": "audio/q3_dung.mp3",
       "explain_wrong": {
-        "a": "Chưa đúng. Em nghe lại nhé: khỉ.",
-        "b": "Chưa đúng. Em nghe lại nhé: khỉ."
+        "a": "Chưa đúng. Em nghe lại nhé. Khỉ.",
+        "b": "Chưa đúng. Em nghe lại nhé. Khỉ."
       },
       "explain_audio": {
         "a": "audio/q3_a.mp3",
