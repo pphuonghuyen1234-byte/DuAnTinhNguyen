@@ -164,6 +164,77 @@
         "b": "audio/q3_b.mp3"
       },
       "teacher_tip": "Cho so e với ê, chỉ vào dấu mũ của ê."
+    },
+    {
+      "id": "q4",
+      "type": "single_choice",
+      "prompt": "Chữ nào đứng đầu?",
+      "label": "áo",
+      "image": "images/a.svg",
+      "audio": "audio/q4.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "b"
+        },
+        {
+          "id": "b",
+          "text": "a"
+        },
+        {
+          "id": "c",
+          "text": "c"
+        }
+      ],
+      "correct": "b",
+      "explain_right": "Áo.",
+      "audio_right": "audio/q4_dung.mp3",
+      "explain_wrong": {
+        "a": "Chưa đúng. Em nghe lại nhé. Áo.",
+        "c": "Chưa đúng. Em nghe lại nhé. Áo."
+      },
+      "explain_audio": {
+        "a": "audio/q4_a.mp3",
+        "c": "audio/q4_c.mp3"
+      },
+      "teacher_tip": "Cho các em há to miệng khi nói “áo”."
+    },
+    {
+      "id": "q5",
+      "type": "single_choice",
+      "prompt": "Em tìm chữ giống chữ này.",
+      "label": "ê",
+      "frame": [
+        "ê"
+      ],
+      "join": "",
+      "audio": "audio/q5.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "e"
+        },
+        {
+          "id": "b",
+          "text": "a"
+        },
+        {
+          "id": "c",
+          "text": "ê"
+        }
+      ],
+      "correct": "c",
+      "explain_right": "Đúng chữ này.",
+      "audio_right": "audio/q5_dung.mp3",
+      "explain_wrong": {
+        "a": "Chưa giống. Em nhìn lại nhé!",
+        "b": "Chưa giống. Em nhìn lại nhé!"
+      },
+      "explain_audio": {
+        "a": "audio/q5_a.mp3",
+        "b": "audio/q5_b.mp3"
+      },
+      "teacher_tip": "Chỉ vào dấu mũ của ê."
     }
   ],
   "pdf_fallback": "pdf/TV1-CH-01_A4.pdf"

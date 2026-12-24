@@ -218,6 +218,76 @@
         "d": "audio/q3_d.mp3"
       },
       "teacher_tip": "Đặt hai thẻ anh và chị cạnh nhau. Hỏi: “Nhà em có anh hay chị không?” Em nào không có thì gọi một bạn lớn hơn ở trường."
+    },
+    {
+      "id": "q4",
+      "type": "single_choice",
+      "prompt": "Ai là bố?",
+      "audio": "audio/q4.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "mẹ",
+          "image": "images/me.svg"
+        },
+        {
+          "id": "b",
+          "text": "bố",
+          "image": "images/bo.svg"
+        },
+        {
+          "id": "c",
+          "text": "ông",
+          "image": "images/ong.svg"
+        }
+      ],
+      "correct": "b",
+      "explain_right": "Đây là bố.",
+      "audio_right": "audio/q4_dung.mp3",
+      "explain_wrong": {
+        "a": "Đây là mẹ. Em nghe lại nhé. Bố.",
+        "c": "Đây là ông. Em nghe lại nhé. Bố."
+      },
+      "explain_audio": {
+        "a": "audio/q4_a.mp3",
+        "c": "audio/q4_c.mp3"
+      },
+      "teacher_tip": "Cho học sinh chỉ hình và nói: “Đây là bố.” Lưu ý em không ở cùng bố, có thể hỏi về người chăm sóc em."
+    },
+    {
+      "id": "q5",
+      "type": "single_choice",
+      "prompt": "Ai là chị?",
+      "audio": "audio/q5.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "chị",
+          "image": "images/chi.svg"
+        },
+        {
+          "id": "b",
+          "text": "bà",
+          "image": "images/ba.svg"
+        },
+        {
+          "id": "c",
+          "text": "anh",
+          "image": "images/anh.svg"
+        }
+      ],
+      "correct": "a",
+      "explain_right": "Đây là chị.",
+      "audio_right": "audio/q5_dung.mp3",
+      "explain_wrong": {
+        "b": "Đây là bà. Em nghe lại nhé. Chị.",
+        "c": "Đây là anh. Em nghe lại nhé. Chị."
+      },
+      "explain_audio": {
+        "b": "audio/q5_b.mp3",
+        "c": "audio/q5_c.mp3"
+      },
+      "teacher_tip": "Hỏi: nhà em có anh, chị hay em không?"
     }
   ],
   "pdf_fallback": "pdf/TV12-GD-01_A4.pdf"

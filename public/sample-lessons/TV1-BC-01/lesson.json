@@ -387,6 +387,80 @@
         "c": "audio/q3_c.mp3"
       },
       "teacher_tip": "Chỉ vào nét ngang của đ."
+    },
+    {
+      "id": "q4",
+      "type": "single_choice",
+      "prompt": "Em tìm chữ giống chữ này.",
+      "label": "b",
+      "frame": [
+        "b"
+      ],
+      "join": "",
+      "audio": "audio/q4.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "d"
+        },
+        {
+          "id": "b",
+          "text": "b"
+        },
+        {
+          "id": "c",
+          "text": "h"
+        }
+      ],
+      "correct": "b",
+      "explain_right": "Đúng chữ này.",
+      "audio_right": "audio/q4_dung.mp3",
+      "explain_wrong": {
+        "a": "Chưa giống. Em nhìn lại nhé!",
+        "c": "Chưa giống. Em nhìn lại nhé!"
+      },
+      "explain_audio": {
+        "a": "audio/q4_a.mp3",
+        "c": "audio/q4_c.mp3"
+      },
+      "teacher_tip": "Cho tô chữ b trên không, bụng chữ quay sang phải."
+    },
+    {
+      "id": "q5",
+      "type": "single_choice",
+      "prompt": "Em tìm chữ giống chữ này.",
+      "label": "ă",
+      "frame": [
+        "ă"
+      ],
+      "join": "",
+      "audio": "audio/q5.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "a"
+        },
+        {
+          "id": "b",
+          "text": "â"
+        },
+        {
+          "id": "c",
+          "text": "ă"
+        }
+      ],
+      "correct": "c",
+      "explain_right": "Đúng chữ này.",
+      "audio_right": "audio/q5_dung.mp3",
+      "explain_wrong": {
+        "a": "Chưa giống. Em nhìn lại nhé!",
+        "b": "Chưa giống. Em nhìn lại nhé!"
+      },
+      "explain_audio": {
+        "a": "audio/q5_a.mp3",
+        "b": "audio/q5_b.mp3"
+      },
+      "teacher_tip": "Chỉ vào dấu trên đầu chữ ă và chữ â."
     }
   ],
   "pdf_fallback": "pdf/TV1-BC-01_A4.pdf"

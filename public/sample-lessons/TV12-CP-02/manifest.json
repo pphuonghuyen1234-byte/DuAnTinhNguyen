@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "bundle_id": "TV12-CP-02",
-  "bundle_version": "1.1.0",
+  "bundle_version": "1.2.0",
   "created_at": "2026-12-22",
   "title": "Đi chợ phiên",
   "subject": "Tiếng Việt",
@@ -154,6 +154,66 @@
       "sha256": "d03423d810e6d881f54bbea2e7323f057ab40c1c5adb74f0b2b48ace632482f6"
     },
     {
+      "path": "audio/q4.mp3",
+      "type": "audio",
+      "size_bytes": 15926,
+      "sha256": "b3ec29a380b54f09f31977c577d4c43a3e084195e4e2a238ab84e7719cd9d3cd"
+    },
+    {
+      "path": "audio/q4_b.mp3",
+      "type": "audio",
+      "size_bytes": 22822,
+      "sha256": "5de35a2635bf45b7303e1c4153094b10d12363a4cf1e832ce4a46b8c8fdf539c"
+    },
+    {
+      "path": "audio/q4_c.mp3",
+      "type": "audio",
+      "size_bytes": 22822,
+      "sha256": "4a048ed6132999adf3ef170d00a35a7ac8f1da2279014e3e19dedbb269fa2436"
+    },
+    {
+      "path": "audio/q4_d.mp3",
+      "type": "audio",
+      "size_bytes": 28465,
+      "sha256": "12878674c3b2cff801a8b4dc76eb456c502ffe5d3b9095d1ad1e69490aa06dde"
+    },
+    {
+      "path": "audio/q4_dung.mp3",
+      "type": "audio",
+      "size_bytes": 9657,
+      "sha256": "03c5839dd031f782dc209b2668a679c727fcf7c78d90bdb93ff37c94e193797e"
+    },
+    {
+      "path": "audio/q5.mp3",
+      "type": "audio",
+      "size_bytes": 10284,
+      "sha256": "65c1312d0135672db02adc3cee89d8b2ab0a3df539c56644d6fa5d305d54a8b5"
+    },
+    {
+      "path": "audio/q5_a.mp3",
+      "type": "audio",
+      "size_bytes": 23449,
+      "sha256": "a0562d251c7b1201b5083700d3ef82e8cde2c069c879e33fb5b3f9be297b3e83"
+    },
+    {
+      "path": "audio/q5_c.mp3",
+      "type": "audio",
+      "size_bytes": 29092,
+      "sha256": "908f2317a02706fa03f0c5511cbce7d63d84afd75847dfb88552c89d1468da2f"
+    },
+    {
+      "path": "audio/q5_d.mp3",
+      "type": "audio",
+      "size_bytes": 22195,
+      "sha256": "50cf9b9e4aace0c78314ebac6b07f344364bcf2b13e9614a2883a4a80391c31e"
+    },
+    {
+      "path": "audio/q5_dung.mp3",
+      "type": "audio",
+      "size_bytes": 11328,
+      "sha256": "3543cd0c2b5404ea3c3338d8c24b66969f3ca415d3506845f4d24d9adac9f993"
+    },
+    {
       "path": "audio/rau.mp3",
       "type": "audio",
       "size_bytes": 7985,
@@ -222,14 +282,14 @@
     {
       "path": "lesson.json",
       "type": "lesson",
-      "size_bytes": 5806,
-      "sha256": "09186755dfd3cb8ae2b0748e2bf3bf98df9eb315cf973f1ed68cd2b03e44f000"
+      "size_bytes": 8033,
+      "sha256": "99e0a46f5a0be9110ec00ae3ce3837a28a6d56d916dfab5e01d440cccd28a05b"
     },
     {
       "path": "pdf/TV12-CP-02_A4.pdf",
       "type": "pdf",
-      "size_bytes": 82534,
-      "sha256": "c2d05576f2b4183dc9635a8db712b986aab537522b9eefb54781ec4be801d7d0"
+      "size_bytes": 82947,
+      "sha256": "d8affddd3518570eb0ec51084d56c43131c5b4dc8d5fadb78dce834d8db48137"
     }
   ],
   "qa": {

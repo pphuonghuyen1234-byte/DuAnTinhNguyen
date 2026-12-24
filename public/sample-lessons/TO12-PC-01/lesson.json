@@ -189,6 +189,72 @@
         "b": "audio/q3_b.mp3"
       },
       "teacher_tip": "Ôn các cặp số cộng lại bằng 10: 6 và 4, 7 và 3, 8 và 2."
+    },
+    {
+      "id": "q4",
+      "type": "single_choice",
+      "prompt": "4 + 2 = ?",
+      "image": "images/c42.svg",
+      "audio": "audio/q4.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        }
+      ],
+      "correct": "a",
+      "explain_right": "Bốn cộng hai bằng sáu.",
+      "audio_right": "audio/q4_dung.mp3",
+      "explain_wrong": {
+        "b": "Mình đếm tiếp từ bốn: năm, sáu. Vậy bốn cộng hai bằng sáu. Em hãy chọn lại.",
+        "c": "Mình đếm tiếp từ bốn: năm, sáu. Vậy bốn cộng hai bằng sáu. Em hãy chọn lại."
+      },
+      "explain_audio": {
+        "b": "audio/q4_b.mp3",
+        "c": "audio/q4_c.mp3"
+      },
+      "teacher_tip": "Cho học sinh giơ 4 ngón tay, thêm 2 ngón rồi đếm tiếp."
+    },
+    {
+      "id": "q5",
+      "type": "single_choice",
+      "prompt": "5 + 3 = ?",
+      "image": "images/c53.svg",
+      "audio": "audio/q5.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "7"
+        },
+        {
+          "id": "b",
+          "text": "9"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        }
+      ],
+      "correct": "c",
+      "explain_right": "Năm cộng ba bằng tám.",
+      "audio_right": "audio/q5_dung.mp3",
+      "explain_wrong": {
+        "a": "Mình đếm tiếp từ năm: sáu, bảy, tám. Vậy năm cộng ba bằng tám. Em hãy chọn lại.",
+        "b": "Mình đếm tiếp từ năm: sáu, bảy, tám. Vậy năm cộng ba bằng tám. Em hãy chọn lại."
+      },
+      "explain_audio": {
+        "a": "audio/q5_a.mp3",
+        "b": "audio/q5_b.mp3"
+      },
+      "teacher_tip": "Dùng hạt ngô: đặt 5, thêm 3, đếm tiếp 6, 7, 8."
     }
   ],
   "pdf_fallback": "pdf/TO12-PC-01_A4.pdf"

@@ -205,6 +205,90 @@
         "d": "audio/q3_d.mp3"
       },
       "teacher_tip": "Hỏi: “Chợ quê em còn bán gì nữa?” Cho học sinh nói bằng tiếng mẹ đẻ trước cũng được."
+    },
+    {
+      "id": "q4",
+      "type": "single_choice",
+      "prompt": "Đâu là quả cam?",
+      "audio": "audio/q4.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "quả cam",
+          "image": "images/cam.svg"
+        },
+        {
+          "id": "b",
+          "text": "quả trứng",
+          "image": "images/trung.svg"
+        },
+        {
+          "id": "c",
+          "text": "con gà",
+          "image": "images/ga.svg"
+        },
+        {
+          "id": "d",
+          "text": "bắp ngô",
+          "image": "images/ngo.svg"
+        }
+      ],
+      "correct": "a",
+      "explain_right": "Đây là quả cam.",
+      "audio_right": "audio/q4_dung.mp3",
+      "explain_wrong": {
+        "b": "Đây là quả trứng. Em tìm quả cam nhé!",
+        "c": "Đây là con gà. Em tìm quả cam nhé!",
+        "d": "Đây là bắp ngô. Em tìm quả cam nhé!"
+      },
+      "explain_audio": {
+        "b": "audio/q4_b.mp3",
+        "c": "audio/q4_c.mp3",
+        "d": "audio/q4_d.mp3"
+      },
+      "teacher_tip": "Hỏi: “Em thích ăn quả gì?”"
+    },
+    {
+      "id": "q5",
+      "type": "single_choice",
+      "prompt": "Đâu là rổ rau?",
+      "audio": "audio/q5.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "con gà",
+          "image": "images/ga.svg"
+        },
+        {
+          "id": "b",
+          "text": "rổ rau",
+          "image": "images/rau.svg"
+        },
+        {
+          "id": "c",
+          "text": "bắp ngô",
+          "image": "images/ngo.svg"
+        },
+        {
+          "id": "d",
+          "text": "quả cam",
+          "image": "images/cam.svg"
+        }
+      ],
+      "correct": "b",
+      "explain_right": "Đây là rổ rau.",
+      "audio_right": "audio/q5_dung.mp3",
+      "explain_wrong": {
+        "a": "Đây là con gà. Em tìm rổ rau nhé!",
+        "c": "Đây là bắp ngô. Em tìm rổ rau nhé!",
+        "d": "Đây là quả cam. Em tìm rổ rau nhé!"
+      },
+      "explain_audio": {
+        "a": "audio/q5_a.mp3",
+        "c": "audio/q5_c.mp3",
+        "d": "audio/q5_d.mp3"
+      },
+      "teacher_tip": "Cho kể tên các loại rau nhà em trồng."
     }
   ],
   "pdf_fallback": "pdf/TV12-CP-02_A4.pdf"

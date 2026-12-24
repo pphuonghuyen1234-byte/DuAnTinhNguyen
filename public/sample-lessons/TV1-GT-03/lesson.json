@@ -220,6 +220,45 @@
         "c": "audio/q4_c.mp3"
       },
       "teacher_tip": "Cho bắt chước chú khỉ."
+    },
+    {
+      "id": "q5",
+      "type": "single_choice",
+      "prompt": "Em chọn tiếng còn thiếu.",
+      "label": "chú khỉ",
+      "image": "images/chukhi.svg",
+      "frame": [
+        "?",
+        "khỉ"
+      ],
+      "join": "",
+      "audio": "audio/q5.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "cá"
+        },
+        {
+          "id": "b",
+          "text": "chú"
+        },
+        {
+          "id": "c",
+          "text": "lá"
+        }
+      ],
+      "correct": "b",
+      "explain_right": "Chú khỉ.",
+      "audio_right": "audio/q5_dung.mp3",
+      "explain_wrong": {
+        "a": "Chưa đúng. Em nghe lại nhé. Chú khỉ.",
+        "c": "Chưa đúng. Em nghe lại nhé. Chú khỉ."
+      },
+      "explain_audio": {
+        "a": "audio/q5_a.mp3",
+        "c": "audio/q5_c.mp3"
+      },
+      "teacher_tip": "Cho bắt chước chú khỉ."
     }
   ],
   "pdf_fallback": "pdf/TV1-GT-03_A4.pdf"

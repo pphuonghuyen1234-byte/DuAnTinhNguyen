@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "bundle_id": "TO12-PC-01",
-  "bundle_version": "1.4.0",
+  "bundle_version": "1.5.0",
   "created_at": "2026-12-22",
   "title": "Cộng trong phạm vi 10",
   "subject": "Toán",
@@ -190,6 +190,54 @@
       "sha256": "c32822f6101194dccaf34256b6da5462fbf9369e8c12cce7ee7dc4ba1226e20f"
     },
     {
+      "path": "audio/q4.mp3",
+      "type": "audio",
+      "size_bytes": 11955,
+      "sha256": "eb65c7c80e8889f5066d91018b04f9fd8a67c5ed97f268150d26ff5403647841"
+    },
+    {
+      "path": "audio/q4_b.mp3",
+      "type": "audio",
+      "size_bytes": 48945,
+      "sha256": "ec780462ac038aa775b4f8a1f905a87e8dc57135f55b4174c082a3c6e4476555"
+    },
+    {
+      "path": "audio/q4_c.mp3",
+      "type": "audio",
+      "size_bytes": 48945,
+      "sha256": "ec780462ac038aa775b4f8a1f905a87e8dc57135f55b4174c082a3c6e4476555"
+    },
+    {
+      "path": "audio/q4_dung.mp3",
+      "type": "audio",
+      "size_bytes": 12582,
+      "sha256": "15f233d3f22b7df210bd6c3c3825231061304e5bbce88ad0cf2004c76e16f242"
+    },
+    {
+      "path": "audio/q5.mp3",
+      "type": "audio",
+      "size_bytes": 12164,
+      "sha256": "b2b829143e916fb975f002a0e86f9a9596e54dee0a7417c8362fb2f518c5e458"
+    },
+    {
+      "path": "audio/q5_a.mp3",
+      "type": "audio",
+      "size_bytes": 55214,
+      "sha256": "780e83e148848871dc5f4a95c0d01c9572f06ca7067cd35b43473a12b92e3f8c"
+    },
+    {
+      "path": "audio/q5_b.mp3",
+      "type": "audio",
+      "size_bytes": 55214,
+      "sha256": "780e83e148848871dc5f4a95c0d01c9572f06ca7067cd35b43473a12b92e3f8c"
+    },
+    {
+      "path": "audio/q5_dung.mp3",
+      "type": "audio",
+      "size_bytes": 12582,
+      "sha256": "c8539f44cc856e074ac881f68bfea68973ca0a34b1330bff787ab2d1ba1ea27e"
+    },
+    {
       "path": "images/c21.svg",
       "type": "image",
       "size_bytes": 503,
@@ -228,14 +276,14 @@
     {
       "path": "lesson.json",
       "type": "lesson",
-      "size_bytes": 5719,
-      "sha256": "b08732d1a4a701743a69a0ecb0832eedb48900d98ee3d85e6e3607c3f3756c71"
+      "size_bytes": 7615,
+      "sha256": "046413a687b5268b638e41956561defd69f6f552eae2c699f64ffc724ceabac3"
     },
     {
       "path": "pdf/TO12-PC-01_A4.pdf",
       "type": "pdf",
-      "size_bytes": 74345,
-      "sha256": "933559dd16df0f1a5cea767bb8a705994f90ac6b4d8f8233df2dacb2943c9ec0"
+      "size_bytes": 74451,
+      "sha256": "5b378846673390fdf9afc676a67561ec97cae9823532270017444efba75e3e67"
     }
   ],
   "qa": {

@@ -164,6 +164,74 @@
         "b": "audio/q3_b.mp3"
       },
       "teacher_tip": "Chỉ hai chữ p và h đứng liền nhau."
+    },
+    {
+      "id": "q4",
+      "type": "single_choice",
+      "prompt": "Chữ nào đứng đầu?",
+      "label": "quả cam",
+      "image": "images/q.svg",
+      "audio": "audio/q4.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "ph"
+        },
+        {
+          "id": "b",
+          "text": "qu"
+        },
+        {
+          "id": "c",
+          "text": "v"
+        }
+      ],
+      "correct": "b",
+      "explain_right": "Quả cam.",
+      "audio_right": "audio/q4_dung.mp3",
+      "explain_wrong": {
+        "a": "Chưa đúng. Em nghe lại nhé. Quả cam.",
+        "c": "Chưa đúng. Em nghe lại nhé. Quả cam."
+      },
+      "explain_audio": {
+        "a": "audio/q4_a.mp3",
+        "c": "audio/q4_c.mp3"
+      },
+      "teacher_tip": "Chỉ hai chữ q và u đứng liền nhau."
+    },
+    {
+      "id": "q5",
+      "type": "single_choice",
+      "prompt": "Chữ nào đứng đầu?",
+      "label": "y tá",
+      "image": "images/yta.svg",
+      "audio": "audio/q5.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "v"
+        },
+        {
+          "id": "b",
+          "text": "x"
+        },
+        {
+          "id": "c",
+          "text": "y"
+        }
+      ],
+      "correct": "c",
+      "explain_right": "Y tá.",
+      "audio_right": "audio/q5_dung.mp3",
+      "explain_wrong": {
+        "a": "Chưa đúng. Em nghe lại nhé. Y tá.",
+        "b": "Chưa đúng. Em nghe lại nhé. Y tá."
+      },
+      "explain_audio": {
+        "a": "audio/q5_a.mp3",
+        "b": "audio/q5_b.mp3"
+      },
+      "teacher_tip": "Cho so chữ y và chữ v."
     }
   ],
   "pdf_fallback": "pdf/TV1-CH-06_A4.pdf"

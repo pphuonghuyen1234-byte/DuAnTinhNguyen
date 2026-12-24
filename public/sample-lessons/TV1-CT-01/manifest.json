@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "bundle_id": "TV1-CT-01",
-  "bundle_version": "2.0.0",
+  "bundle_version": "2.1.0",
   "created_at": "2026-12-22",
   "title": "Luyện chính tả: c hay k, g hay gh, ng hay ngh",
   "subject": "Tiếng Việt",
@@ -252,8 +252,8 @@
     {
       "path": "images/nghe.svg",
       "type": "image",
-      "size_bytes": 3586,
-      "sha256": "d7fed6ff82f5d6d620f8cd1cf3b26955440368be1e6f8174c1d883185bf9f3df"
+      "size_bytes": 4651,
+      "sha256": "6efe9fd2acec2f8dc1263ee4ab4136688e9f94d310b953f3248386a14cfe5b3e"
     },
     {
       "path": "images/ngo.svg",
@@ -270,8 +270,8 @@
     {
       "path": "pdf/TV1-CT-01_A4.pdf",
       "type": "pdf",
-      "size_bytes": 85780,
-      "sha256": "7a358ac62e83b0d26c2144b94087c31f6b9d2650cb37bc57fdcfb34a29cac6de"
+      "size_bytes": 89317,
+      "sha256": "eba66167d76555a6b70846c7b340fe091185c302e2dc056e7a675a1c370aef7b"
     }
   ],
   "qa": {

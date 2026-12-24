@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "bundle_id": "TA12-SC-01",
-  "bundle_version": "1.3.0",
+  "bundle_version": "1.4.0",
   "created_at": "2026-12-22",
   "title": "School things",
   "subject": "Tiếng Anh",
@@ -154,6 +154,54 @@
       "sha256": "7625e163c198c70b98818e414818581adef7581e288b571157748a2e0f4d8419"
     },
     {
+      "path": "audio/q4.mp3",
+      "type": "audio",
+      "size_bytes": 19897,
+      "sha256": "c3387d056732b33c79be894e86a44635b4b3f6181d606b0bbd27724a743d2f00"
+    },
+    {
+      "path": "audio/q4_b.mp3",
+      "type": "audio",
+      "size_bytes": 40795,
+      "sha256": "5da985a0678f00a21e87e994c9062bb358b5bd0596d23480d219a426f99f4367"
+    },
+    {
+      "path": "audio/q4_c.mp3",
+      "type": "audio",
+      "size_bytes": 37033,
+      "sha256": "61ec35dff5665eb14af0d2a4bdfef04e2501f44eed7cb3c82d32a7b13dcd35aa"
+    },
+    {
+      "path": "audio/q4_dung.mp3",
+      "type": "audio",
+      "size_bytes": 9448,
+      "sha256": "96cbec76c5ec42bedc70d76e1a15cb68104c64a6f0c75e1ce54f4e0a79a8f19e"
+    },
+    {
+      "path": "audio/q5.mp3",
+      "type": "audio",
+      "size_bytes": 20733,
+      "sha256": "0a32e21c2017636a6cca68b6be5191be5870908104813fb7f892b789f7b09eed"
+    },
+    {
+      "path": "audio/q5_a.mp3",
+      "type": "audio",
+      "size_bytes": 37451,
+      "sha256": "41d97bb5dc9d145397329448c93e85d9fc3f97e0077485447dc5c9f080fdbcea"
+    },
+    {
+      "path": "audio/q5_c.mp3",
+      "type": "audio",
+      "size_bytes": 36824,
+      "sha256": "6bd1cea363bbfc8e024e31a9f4c80fb8efdb6d236c05fbf38942cf8dfe319ac3"
+    },
+    {
+      "path": "audio/q5_dung.mp3",
+      "type": "audio",
+      "size_bytes": 10493,
+      "sha256": "3b09f1396daab5a8750fd2cf989f859b62efbb28927d91abf93a0efcbf3618a6"
+    },
+    {
       "path": "audio/ruler.mp3",
       "type": "audio",
       "size_bytes": 6940,
@@ -228,14 +276,14 @@
     {
       "path": "lesson.json",
       "type": "lesson",
-      "size_bytes": 6001,
-      "sha256": "1d17fb748d4937002004e7f23cdba7e1648bc1c67a0f9066e55c7b32da3cc3d8"
+      "size_bytes": 8062,
+      "sha256": "32f570a0dbe2674fcc2f5ae77eb1803073c3c99ea4360c4bbe8bf3465404fb1f"
     },
     {
       "path": "pdf/TA12-SC-01_A4.pdf",
       "type": "pdf",
-      "size_bytes": 66417,
-      "sha256": "59555bbe27135b99943dd9cd32965afb4fd315d344c117e1d2654f9366b937b8"
+      "size_bytes": 66827,
+      "sha256": "7178d81183e13bb99ceca7a0f5077517c8c6f2edb2a3a9f40e720ad6b08d4e1c"
     }
   ],
   "qa": {

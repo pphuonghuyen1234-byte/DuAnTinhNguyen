@@ -66,9 +66,11 @@ export async function simulate(lessons, onStep) {
   for (const [device, rows] of Object.entries(plan)) {
     onStep(`${device}: đang nhận kết quả…`);
     await wait(700);
-    for (const lesson of lessons) for (const [student, marks] of rows) {
-      const session = 'demo-' + uid(), done = marks.length >= lesson.questions.length;
-      await db.record('sessions', { id: session, student, bundle_id: lesson.bundle_id, ts: now, duration_ms: 520000 + marks.length * 30000 + parseInt(student.slice(3), 10) * 9000, completed: done, device, demo: true });
+    for (const lesson of lessons) for (const [student, pattern] of rows) {
+      // Mẫu 3 kí tự lặp cho đủ số câu của bài; mẫu ngắn hơn là em học dở.
+      const done = pattern.length >= 3, marks = done ? lesson.questions.map((_, i) => pattern[i % 3]).join('') : pattern;
+      const session = 'demo-' + uid();
+      await db.record('sessions', { id: session, student, bundle_id: lesson.bundle_id, ts: now, duration_ms: 520000 + pattern.length * 30000 + parseInt(student.slice(3), 10) * 9000, completed: done, device, demo: true });
       for (let i = 0; i < lesson.questions.length && i < marks.length; i++) {
         const q = lesson.questions[i], ok = marks[i] === '1';
         const wrong = q.options.find((o) => o.id !== q.correct).id;

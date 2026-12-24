@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "bundle_id": "TV1-CH-03",
-  "bundle_version": "2.0.0",
+  "bundle_version": "2.1.0",
   "created_at": "2026-12-22",
   "title": "Nhóm 3: Học chữ",
   "subject": "Tiếng Việt",
@@ -178,6 +178,54 @@
       "sha256": "bcc7b8bb7abc821fce95000dc15b067087ff070f4816494f431e04de67adb41e"
     },
     {
+      "path": "audio/q4.mp3",
+      "type": "audio",
+      "size_bytes": 18643,
+      "sha256": "2311af6757b4a69c88a5035bec50f908a700ac79aa3e98f4fefeba409c4a68bf"
+    },
+    {
+      "path": "audio/q4_b.mp3",
+      "type": "audio",
+      "size_bytes": 26166,
+      "sha256": "551c92265493ce40ad9eb26c149f5e41dcde018309559b90757a9c599363c725"
+    },
+    {
+      "path": "audio/q4_c.mp3",
+      "type": "audio",
+      "size_bytes": 26166,
+      "sha256": "551c92265493ce40ad9eb26c149f5e41dcde018309559b90757a9c599363c725"
+    },
+    {
+      "path": "audio/q4_dung.mp3",
+      "type": "audio",
+      "size_bytes": 13418,
+      "sha256": "78f055b1bbcc92a69461feb51ce3a753e8ce3056c7f228bdd7dde48e3be4a3d7"
+    },
+    {
+      "path": "audio/q5.mp3",
+      "type": "audio",
+      "size_bytes": 18225,
+      "sha256": "f3d5264cb28c9dcdd6a3c26a842089a5edc407eae8679a486831d5a9747948ab"
+    },
+    {
+      "path": "audio/q5_a.mp3",
+      "type": "audio",
+      "size_bytes": 25748,
+      "sha256": "31c7ab48a675df0e0a12d56f32184be2f43edc77cf6953c7b84c58f65a55ebe1"
+    },
+    {
+      "path": "audio/q5_b.mp3",
+      "type": "audio",
+      "size_bytes": 25748,
+      "sha256": "31c7ab48a675df0e0a12d56f32184be2f43edc77cf6953c7b84c58f65a55ebe1"
+    },
+    {
+      "path": "audio/q5_dung.mp3",
+      "type": "audio",
+      "size_bytes": 12791,
+      "sha256": "97d2e8670613208e4deca8d687b91d6de270743639d56dace3e64c27d0f1658f"
+    },
+    {
       "path": "images/cho.svg",
       "type": "image",
       "size_bytes": 3553,
@@ -228,14 +276,14 @@
     {
       "path": "lesson.json",
       "type": "lesson",
-      "size_bytes": 4801,
-      "sha256": "b2637b9851ec8448ec7ef8adf07a53db958703cda79ae28992a513e8c5d95509"
+      "size_bytes": 6419,
+      "sha256": "aa065d740b9bb421dd306fa4d245d924964d03fee091b76a08037f87ae910342"
     },
     {
       "path": "pdf/TV1-CH-03_A4.pdf",
       "type": "pdf",
-      "size_bytes": 105206,
-      "sha256": "22e05ceed7af23351c2a5e77d58b7f1e90f1c18b72b60bbac5770ad2f29a8d3b"
+      "size_bytes": 105563,
+      "sha256": "614b275c63749ca5ec57cebd19a128124ad921aa534962d45cd938d3383bc2d7"
     }
   ],
   "qa": {

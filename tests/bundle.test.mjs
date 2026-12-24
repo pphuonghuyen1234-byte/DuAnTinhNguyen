@@ -29,7 +29,7 @@ test('sha256 thuần JS khớp với Node ở mọi độ dài biên', () => {
 });
 test('bài mẫu hợp lệ', async () => {
   const b = await validateBundle(await sample());
-  assert.equal(b.lesson.vocabulary.length, 6); assert.equal(b.lesson.questions.length, 3);
+  assert.equal(b.lesson.vocabulary.length, 6); assert.equal(b.lesson.questions.length, 5);
   assert.ok(b.lesson.vocabulary.every((v) => v.ethnic_meaning === '' && v.ethnic_audio === ''));
 });
 test('E01 thiếu manifest', async () => { const e = await sample(); e.delete('manifest.json'); await rejects(e, 'E01'); });

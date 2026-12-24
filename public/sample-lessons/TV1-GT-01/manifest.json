@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "bundle_id": "TV1-GT-01",
-  "bundle_version": "2.0.0",
+  "bundle_version": "2.1.0",
   "created_at": "2026-12-22",
   "title": "Nhóm 1: Ghép từ",
   "subject": "Tiếng Việt",
@@ -106,6 +106,30 @@
       "sha256": "708de5d8b96be53fc373da07225d74d0827335c4ce9888c1f648d9cebd935310"
     },
     {
+      "path": "audio/q5.mp3",
+      "type": "audio",
+      "size_bytes": 23031,
+      "sha256": "4ee440e23edeb6ed4f9240d1dae2ff901135b795c760d84c68320e7145e3b355"
+    },
+    {
+      "path": "audio/q5_a.mp3",
+      "type": "audio",
+      "size_bytes": 21359,
+      "sha256": "a3292529969f423f27f19e4d08a441e2bb770ee3f50dd12ce11939e0e6161ebb"
+    },
+    {
+      "path": "audio/q5_b.mp3",
+      "type": "audio",
+      "size_bytes": 21359,
+      "sha256": "e43fe37d537e56023c1223f6ae7dfd3ad8a6cc29da29a0845fc033a33c544900"
+    },
+    {
+      "path": "audio/q5_dung.mp3",
+      "type": "audio",
+      "size_bytes": 8821,
+      "sha256": "708de5d8b96be53fc373da07225d74d0827335c4ce9888c1f648d9cebd935310"
+    },
+    {
       "path": "audio/w1.mp3",
       "type": "audio",
       "size_bytes": 8612,
@@ -168,8 +192,8 @@
     {
       "path": "images/bees.svg",
       "type": "image",
-      "size_bytes": 6614,
-      "sha256": "ef5c2a53a0c05f77a487cbe75a47029aa8edcba60e4fbabcae484ab1a604ac35"
+      "size_bytes": 2324,
+      "sha256": "d27ee96a08bb1117326798497a081d8d4088835f26da2c45e2f9166eb89d5977"
     },
     {
       "path": "images/cabe.svg",
@@ -180,14 +204,14 @@
     {
       "path": "lesson.json",
       "type": "lesson",
-      "size_bytes": 5062,
-      "sha256": "0cc316c5f10c42fc7df21db3dd69556782d08e00fdb355b348fbf3e629e7c81c"
+      "size_bytes": 5931,
+      "sha256": "94e76108c72cefc883ed1482b8b3c58e29d31c6e76bac059d0b651b4d20223a9"
     },
     {
       "path": "pdf/TV1-GT-01_A4.pdf",
       "type": "pdf",
-      "size_bytes": 70747,
-      "sha256": "c3f001630a50f60e847107337ad019481e4f6fb65e7e96db505f2a047b03ead2"
+      "size_bytes": 73453,
+      "sha256": "b213c1755f9d0b918edd3247b6e6ef10234a8c3932ca2884ccae779ca3702a65"
     }
   ],
   "qa": {

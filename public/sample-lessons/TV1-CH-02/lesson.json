@@ -164,6 +164,77 @@
         "b": "audio/q3_b.mp3"
       },
       "teacher_tip": "Chỉ vào dấu mũ của ô và dấu râu của ơ."
+    },
+    {
+      "id": "q4",
+      "type": "single_choice",
+      "prompt": "Chữ nào đứng đầu?",
+      "label": "bò",
+      "image": "images/bo2.svg",
+      "audio": "audio/q4.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "đ"
+        },
+        {
+          "id": "b",
+          "text": "b"
+        },
+        {
+          "id": "c",
+          "text": "d"
+        }
+      ],
+      "correct": "b",
+      "explain_right": "Bò.",
+      "audio_right": "audio/q4_dung.mp3",
+      "explain_wrong": {
+        "a": "Chưa đúng. Em nghe lại nhé. Bò.",
+        "c": "Chưa đúng. Em nghe lại nhé. Bò."
+      },
+      "explain_audio": {
+        "a": "audio/q4_a.mp3",
+        "c": "audio/q4_c.mp3"
+      },
+      "teacher_tip": "Cho so b và d, bụng chữ quay hai phía khác nhau."
+    },
+    {
+      "id": "q5",
+      "type": "single_choice",
+      "prompt": "Em tìm chữ giống chữ này.",
+      "label": "ơ",
+      "frame": [
+        "ơ"
+      ],
+      "join": "",
+      "audio": "audio/q5.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "ơ"
+        },
+        {
+          "id": "b",
+          "text": "o"
+        },
+        {
+          "id": "c",
+          "text": "ô"
+        }
+      ],
+      "correct": "a",
+      "explain_right": "Đúng chữ này.",
+      "audio_right": "audio/q5_dung.mp3",
+      "explain_wrong": {
+        "b": "Chưa giống. Em nhìn lại nhé!",
+        "c": "Chưa giống. Em nhìn lại nhé!"
+      },
+      "explain_audio": {
+        "b": "audio/q5_b.mp3",
+        "c": "audio/q5_c.mp3"
+      },
+      "teacher_tip": "Chỉ vào dấu râu của ơ."
     }
   ],
   "pdf_fallback": "pdf/TV1-CH-02_A4.pdf"

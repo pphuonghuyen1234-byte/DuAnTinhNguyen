@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "bundle_id": "TV1-GT-02",
-  "bundle_version": "2.0.0",
+  "bundle_version": "2.1.0",
   "created_at": "2026-12-22",
   "title": "Nhóm 2: Ghép từ",
   "subject": "Tiếng Việt",
@@ -106,6 +106,30 @@
       "sha256": "c4d4f6bfdfd4262c39974797881292dcc1545e4be62fa9a0fcf055e40f3e1e76"
     },
     {
+      "path": "audio/q5.mp3",
+      "type": "audio",
+      "size_bytes": 24076,
+      "sha256": "c3c3b88ac6394bf8237ee4caa8e0e86b2a4cba8071ed8760371bc02d7a6f01bf"
+    },
+    {
+      "path": "audio/q5_b.mp3",
+      "type": "audio",
+      "size_bytes": 28256,
+      "sha256": "7ab7950d1cc4c41c74d666462e50e25081239320dc29e12b7344c80e60d65381"
+    },
+    {
+      "path": "audio/q5_c.mp3",
+      "type": "audio",
+      "size_bytes": 28256,
+      "sha256": "7ab7950d1cc4c41c74d666462e50e25081239320dc29e12b7344c80e60d65381"
+    },
+    {
+      "path": "audio/q5_dung.mp3",
+      "type": "audio",
+      "size_bytes": 9657,
+      "sha256": "e168bf3cb89abd6392e2e3ab6e640e1a5e7b1aea7fafb0eb134512e477ba71b2"
+    },
+    {
       "path": "audio/w1.mp3",
       "type": "audio",
       "size_bytes": 7985,
@@ -180,14 +204,14 @@
     {
       "path": "lesson.json",
       "type": "lesson",
-      "size_bytes": 5104,
-      "sha256": "38e517a90b4ce1e30e17bf131c02cefb9414cc94137e9c1ae48d2a8cef4a3e53"
+      "size_bytes": 6006,
+      "sha256": "a22a7747a48e032731babdc60dae7e716975731c7f8daaccfa2ea71309c28a35"
     },
     {
       "path": "pdf/TV1-GT-02_A4.pdf",
       "type": "pdf",
-      "size_bytes": 61305,
-      "sha256": "a6505fbe2f09be6c4bfda4acac4ff0d2487283b672e3987e4c8ffc5ea6e24301"
+      "size_bytes": 61526,
+      "sha256": "a1b9608290387e40e7ff05a6f380ea6c7e6d8782eb5185cfb4565fe375b1339a"
     }
   ],
   "qa": {

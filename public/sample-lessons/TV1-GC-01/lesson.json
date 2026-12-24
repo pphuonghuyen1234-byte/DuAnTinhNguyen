@@ -229,6 +229,40 @@
         "b": "audio/q4_b.mp3"
       },
       "teacher_tip": "Cho so bé và bế, chỉ vào dấu mũ."
+    },
+    {
+      "id": "q5",
+      "type": "single_choice",
+      "prompt": "Em chọn chữ còn thiếu.",
+      "label": "bế",
+      "image": "images/bees.svg",
+      "frame": [
+        "b",
+        "?",
+        "sắc"
+      ],
+      "join": "+",
+      "audio": "audio/q5.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "e"
+        },
+        {
+          "id": "b",
+          "text": "ê"
+        }
+      ],
+      "correct": "b",
+      "explain_right": "Bế.",
+      "audio_right": "audio/q5_dung.mp3",
+      "explain_wrong": {
+        "a": "Chưa đúng. Em nghe lại nhé. Bế."
+      },
+      "explain_audio": {
+        "a": "audio/q5_a.mp3"
+      },
+      "teacher_tip": "Chỉ vào dấu mũ của ê."
     }
   ],
   "pdf_fallback": "pdf/TV1-GC-01_A4.pdf"

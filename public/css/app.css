@@ -133,7 +133,15 @@ dialog{border:0;border-radius:22px;padding:26px;max-width:460px;width:calc(100% 
 .update{position:fixed;right:16px;bottom:16px;background:#fff;border:2px solid var(--leaf);border-radius:16px;padding:10px 14px;display:flex;gap:12px;align-items:center;z-index:7}
 #sheet{display:none}
 
+.fw{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}main{position:relative;z-index:1}
+.sao{width:28px;height:28px;fill:#F2A51E;stroke:#C97F08;stroke-width:1;stroke-linejoin:round}
+.stars{display:flex;align-items:center;gap:5px;background:#fff;border-radius:22px;padding:5px 13px 5px 8px;font-size:21px;color:var(--moss);flex:none}.stars[hidden]{display:none}.stars.up{animation:pop .6s 2}
+.cheer{width:64px;height:64px;flex:none;animation:hop .5s ease-in-out 4}.cheer svg{width:100%;height:100%}.done .pic{animation:hop .6s ease-in-out 3}
+.gift{display:flex;justify-content:center;gap:12px}.gift .sao{width:92px;height:92px;stroke-width:.6;animation:pop .7s}.done .won{font-size:25px;font-weight:700;margin:4px 0 16px}.done h1{margin-bottom:10px}
+.pts{display:flex;gap:10px;justify-content:center}.pts i{width:34px;height:34px;border-radius:50%;background:#fff;border:3px solid var(--line)}.pts .on{background:var(--leaf);border-color:var(--leaf)}.pts .new{animation:pop .7s .4s both}.done .how{font-size:20px;margin:10px 0 22px}
+@keyframes hop{50%{transform:translateY(-16px) scale(1.06)}}@keyframes pop{0%{transform:scale(.3)}60%{transform:scale(1.3)}}
 @media(max-width:760px){
+ .kid .bar .steps i{flex-basis:20px}.cheer{width:52px;height:52px}.stars{padding:4px 10px 4px 6px;font-size:19px}.gift .sao{width:76px;height:76px}.done{padding-top:4px}.done .pic{width:150px;height:150px;margin-bottom:12px;padding:16px}
  main{padding:16px 14px 28px}h1{font-size:26px}.home h1{font-size:28px}
  .bar{flex-wrap:wrap;gap:6px 10px;padding-left:14px;padding-right:14px}.brand{font-size:18px}.brand img{width:34px;height:34px}.badge{font-size:14px;order:3}
  .animals{grid-template-columns:repeat(3,1fr);gap:10px}.animal .pic{height:88px}.animal svg{width:76px;height:76px}.animal b{font-size:16px}

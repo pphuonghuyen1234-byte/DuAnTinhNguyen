@@ -231,6 +231,42 @@
         "a": "audio/q4_a.mp3"
       },
       "teacher_tip": "Chỉ vào nét ngang của đ."
+    },
+    {
+      "id": "q5",
+      "type": "single_choice",
+      "prompt": "Em chọn dấu còn thiếu.",
+      "label": "bò",
+      "image": "images/bo2.svg",
+      "frame": [
+        "b",
+        "o",
+        "?"
+      ],
+      "join": "+",
+      "audio": "audio/q5.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "hỏi",
+          "tone": "hoi"
+        },
+        {
+          "id": "b",
+          "text": "huyền",
+          "tone": "huyen"
+        }
+      ],
+      "correct": "b",
+      "explain_right": "Bò.",
+      "audio_right": "audio/q5_dung.mp3",
+      "explain_wrong": {
+        "a": "Chưa đúng. Em nghe lại nhé. Bò."
+      },
+      "explain_audio": {
+        "a": "audio/q5_a.mp3"
+      },
+      "teacher_tip": "Đưa tay đi xuống theo dấu huyền."
     }
   ],
   "pdf_fallback": "pdf/TV1-GC-02_A4.pdf"

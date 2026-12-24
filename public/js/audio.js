@@ -129,7 +129,16 @@ function speak(text, rate, my, lang) {
   });
 }
 
-/** Âm thanh của ứng dụng (tên môn), nằm sẵn trong cache. */
+/** Tiếng pháo nổ nhỏ, tự tạo nên không cần tệp. Phát chồng dưới lời khen, không ngắt lời đang đọc. */
+export function bang() {
+  if (!ctx || ctx.state !== 'running') return;
+  const n = Math.floor(ctx.sampleRate * .35), b = ctx.createBuffer(1, n, ctx.sampleRate), d = b.getChannelData(0);
+  for (let i = 0; i < n; i++) d[i] = (Math.random() * 2 - 1) * Math.exp(-i / n * 7);
+  const src = ctx.createBufferSource(), low = ctx.createBiquadFilter(), g = ctx.createGain();
+  src.buffer = b; low.type = 'lowpass'; low.frequency.value = 900; g.gain.value = .16;
+  src.connect(low); low.connect(g); g.connect(ctx.destination); src.start();
+}
+/** Âm thanh của ứng dụng (tên môn, nằm sẵn trong cache. */
 export async function playApp(path) {
   stop();
   const my = token;

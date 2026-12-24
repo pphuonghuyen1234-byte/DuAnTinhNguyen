@@ -220,6 +220,45 @@
         "c": "audio/q4_c.mp3"
       },
       "teacher_tip": "Cho nói một câu về bố mẹ."
+    },
+    {
+      "id": "q5",
+      "type": "single_choice",
+      "prompt": "Em chọn tiếng còn thiếu.",
+      "label": "ghế gỗ",
+      "image": "images/gheg.svg",
+      "frame": [
+        "?",
+        "gỗ"
+      ],
+      "join": "",
+      "audio": "audio/q5.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "ghế"
+        },
+        {
+          "id": "b",
+          "text": "gà"
+        },
+        {
+          "id": "c",
+          "text": "mẹ"
+        }
+      ],
+      "correct": "a",
+      "explain_right": "Ghế gỗ.",
+      "audio_right": "audio/q5_dung.mp3",
+      "explain_wrong": {
+        "b": "Đây là gà. Em tìm ghế nhé!",
+        "c": "Đây là mẹ. Em tìm ghế nhé!"
+      },
+      "explain_audio": {
+        "b": "audio/q5_b.mp3",
+        "c": "audio/q5_c.mp3"
+      },
+      "teacher_tip": "Cho chỉ cái ghế trong lớp."
     }
   ],
   "pdf_fallback": "pdf/TV1-GT-04_A4.pdf"

@@ -229,6 +229,40 @@
         "b": "audio/q4_b.mp3"
       },
       "teacher_tip": "Dấu nặng nằm dưới chữ."
+    },
+    {
+      "id": "q5",
+      "type": "single_choice",
+      "prompt": "Em chọn chữ còn thiếu.",
+      "label": "nghé",
+      "image": "images/nghe.svg",
+      "frame": [
+        "?",
+        "e",
+        "sắc"
+      ],
+      "join": "+",
+      "audio": "audio/q5.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "gh"
+        },
+        {
+          "id": "b",
+          "text": "ngh"
+        }
+      ],
+      "correct": "b",
+      "explain_right": "Nghé.",
+      "audio_right": "audio/q5_dung.mp3",
+      "explain_wrong": {
+        "a": "Chưa đúng. Em nghe lại nhé. Nghé."
+      },
+      "explain_audio": {
+        "a": "audio/q5_a.mp3"
+      },
+      "teacher_tip": "Cho đọc nối nghé, ghé."
     }
   ],
   "pdf_fallback": "pdf/TV1-GC-04_A4.pdf"

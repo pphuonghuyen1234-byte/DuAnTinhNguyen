@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "bundle_id": "TV1-CH-04",
-  "bundle_version": "2.0.0",
+  "bundle_version": "2.1.0",
   "created_at": "2026-12-22",
   "title": "Nhóm 4: Học chữ",
   "subject": "Tiếng Việt",
@@ -178,6 +178,54 @@
       "sha256": "bfe80b416d87b694c4cf0473f1fab361c43e7d60eac6968f863b7396d1032fef"
     },
     {
+      "path": "audio/q4.mp3",
+      "type": "audio",
+      "size_bytes": 17807,
+      "sha256": "b98bbbe22603781b43d2ba9a914e25e81c9edcb4bc8a5dd6e32b2a93bd6d7085"
+    },
+    {
+      "path": "audio/q4_a.mp3",
+      "type": "audio",
+      "size_bytes": 25330,
+      "sha256": "a0d31f088e173b8554a42d8a5fdcf085f7e77bba0b56ab78187ae90a83bc0e0f"
+    },
+    {
+      "path": "audio/q4_b.mp3",
+      "type": "audio",
+      "size_bytes": 25330,
+      "sha256": "a0d31f088e173b8554a42d8a5fdcf085f7e77bba0b56ab78187ae90a83bc0e0f"
+    },
+    {
+      "path": "audio/q4_dung.mp3",
+      "type": "audio",
+      "size_bytes": 12582,
+      "sha256": "9a45711e45785af4f2e26d726da52a608dd547b6682b44592e44e0614cfe9fe4"
+    },
+    {
+      "path": "audio/q5.mp3",
+      "type": "audio",
+      "size_bytes": 18643,
+      "sha256": "9ab7451e6f57f7893973ecf42566d3dd9270a8a0ef0879414d2c238e5c881474"
+    },
+    {
+      "path": "audio/q5_b.mp3",
+      "type": "audio",
+      "size_bytes": 26166,
+      "sha256": "e8bc368677dda6f8b5b9310e5aa966d429ff9cd7d0476b69c22f55e3dc0b77df"
+    },
+    {
+      "path": "audio/q5_c.mp3",
+      "type": "audio",
+      "size_bytes": 26166,
+      "sha256": "e8bc368677dda6f8b5b9310e5aa966d429ff9cd7d0476b69c22f55e3dc0b77df"
+    },
+    {
+      "path": "audio/q5_dung.mp3",
+      "type": "audio",
+      "size_bytes": 13627,
+      "sha256": "501ca26d6b626d23daccce6642e9f144358aad05e5cb8684796db1c0f7112618"
+    },
+    {
       "path": "images/ga.svg",
       "type": "image",
       "size_bytes": 2783,
@@ -210,8 +258,8 @@
     {
       "path": "images/nghe.svg",
       "type": "image",
-      "size_bytes": 3586,
-      "sha256": "d7fed6ff82f5d6d620f8cd1cf3b26955440368be1e6f8174c1d883185bf9f3df"
+      "size_bytes": 4651,
+      "sha256": "6efe9fd2acec2f8dc1263ee4ab4136688e9f94d310b953f3248386a14cfe5b3e"
     },
     {
       "path": "images/ngua.svg",
@@ -228,14 +276,14 @@
     {
       "path": "lesson.json",
       "type": "lesson",
-      "size_bytes": 4826,
-      "sha256": "68222196850614aa07220f3a338bafbbb3e0b55beae660d3cbb6694eac8036a1"
+      "size_bytes": 6463,
+      "sha256": "c261ea843f5bfecb00c0345f1e1184c88282398df4e8d58f8a1e5cb0228e3338"
     },
     {
       "path": "pdf/TV1-CH-04_A4.pdf",
       "type": "pdf",
-      "size_bytes": 119883,
-      "sha256": "8e65712d1cd6da470da2e78337392ec071dbb341cd2704bd475f2d557d886c7e"
+      "size_bytes": 123934,
+      "sha256": "d4e8d41e255a6097e899f06793c53514dc4e3d5c5067f5297bcec33fc51fc55d"
     }
   ],
   "qa": {

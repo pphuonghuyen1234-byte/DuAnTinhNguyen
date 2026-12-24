@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "bundle_id": "TV1-BC-01",
-  "bundle_version": "2.0.0",
+  "bundle_version": "2.1.0",
   "created_at": "2026-12-22",
   "title": "Bảng chữ cái",
   "subject": "Tiếng Việt",
@@ -328,6 +328,54 @@
       "sha256": "404f542092d5eb46592b30fd469286533ffe9dc6b06a2addfa1be538106e23f6"
     },
     {
+      "path": "audio/q4.mp3",
+      "type": "audio",
+      "size_bytes": 17389,
+      "sha256": "9d721a07f07048df167bd400c4a20ff661263d60c36438f0293d86dbb4284aa8"
+    },
+    {
+      "path": "audio/q4_a.mp3",
+      "type": "audio",
+      "size_bytes": 19270,
+      "sha256": "a5f3b8469ee2b77903b2c4cf68ca93126e448568fcfe1861fb8e286eac3165f8"
+    },
+    {
+      "path": "audio/q4_c.mp3",
+      "type": "audio",
+      "size_bytes": 19270,
+      "sha256": "a5f3b8469ee2b77903b2c4cf68ca93126e448568fcfe1861fb8e286eac3165f8"
+    },
+    {
+      "path": "audio/q4_dung.mp3",
+      "type": "audio",
+      "size_bytes": 17598,
+      "sha256": "277a00232df5771f57d08c16a3d7f8c3b09d9c45b5c32bb0de331cff54c5b527"
+    },
+    {
+      "path": "audio/q5.mp3",
+      "type": "audio",
+      "size_bytes": 17389,
+      "sha256": "9d721a07f07048df167bd400c4a20ff661263d60c36438f0293d86dbb4284aa8"
+    },
+    {
+      "path": "audio/q5_a.mp3",
+      "type": "audio",
+      "size_bytes": 19270,
+      "sha256": "a5f3b8469ee2b77903b2c4cf68ca93126e448568fcfe1861fb8e286eac3165f8"
+    },
+    {
+      "path": "audio/q5_b.mp3",
+      "type": "audio",
+      "size_bytes": 19270,
+      "sha256": "a5f3b8469ee2b77903b2c4cf68ca93126e448568fcfe1861fb8e286eac3165f8"
+    },
+    {
+      "path": "audio/q5_dung.mp3",
+      "type": "audio",
+      "size_bytes": 16762,
+      "sha256": "73447614830f76875b777f5da84c2d02a12f5008ab88539e791b5334711692f7"
+    },
+    {
       "path": "audio/q_cham.mp3",
       "type": "audio",
       "size_bytes": 10701,
@@ -612,14 +660,14 @@
     {
       "path": "lesson.json",
       "type": "lesson",
-      "size_bytes": 9477,
-      "sha256": "d5b10ef0c7bcac407a00e596ae7da10580b55cb0eda46533c3aca608acf316dd"
+      "size_bytes": 11205,
+      "sha256": "a35cd18594066f235f682f6863e1a726c7f5df054546543608cfdbf275131f29"
     },
     {
       "path": "pdf/TV1-BC-01_A4.pdf",
       "type": "pdf",
-      "size_bytes": 196822,
-      "sha256": "0704377cc551ba30910c6df0ed18d964cb57b61d65e7e77f92268e59f1ff962b"
+      "size_bytes": 197456,
+      "sha256": "99afbd91788a5206d6d5321cf53d26c3ab27b1654bb527f19b63b0b46e3806e0"
     }
   ],
   "qa": {

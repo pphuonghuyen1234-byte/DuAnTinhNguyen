@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "bundle_id": "TV1-GC-02",
-  "bundle_version": "2.0.0",
+  "bundle_version": "2.1.0",
   "created_at": "2026-12-22",
   "title": "Nhóm 2: Ghép chữ",
   "subject": "Tiếng Việt",
@@ -80,6 +80,24 @@
       "type": "audio",
       "size_bytes": 7358,
       "sha256": "ea91e1a3ddeedeb0a0750778eedd2e9d39a93ce634026c002b03ac72d60da604"
+    },
+    {
+      "path": "audio/q5.mp3",
+      "type": "audio",
+      "size_bytes": 21777,
+      "sha256": "b168f544aba6b2164d7c4666b259a28475ffeaa8472a189905eea09a9389d825"
+    },
+    {
+      "path": "audio/q5_a.mp3",
+      "type": "audio",
+      "size_bytes": 26166,
+      "sha256": "6f3340a9f6737cabe203dd56d4b7d0073201fd2e6db721d78638350c5023814e"
+    },
+    {
+      "path": "audio/q5_dung.mp3",
+      "type": "audio",
+      "size_bytes": 7776,
+      "sha256": "add1af48c20035c2a3530c93946df2871a1bdb3eb6712a4f68f44511c471e668"
     },
     {
       "path": "audio/t1.mp3",
@@ -204,14 +222,14 @@
     {
       "path": "lesson.json",
       "type": "lesson",
-      "size_bytes": 5291,
-      "sha256": "699a88c50020dfcebbe5e29f40c05fdea2073d2867d6027fc8da937ce9b7e31f"
+      "size_bytes": 6100,
+      "sha256": "3f6125bbb9fb23afc4f6f9aa8e51647aa21b30eff649780031c1f8fb107b2e3b"
     },
     {
       "path": "pdf/TV1-GC-02_A4.pdf",
       "type": "pdf",
-      "size_bytes": 83607,
-      "sha256": "f0a06058a98c64d72af37c4b66a779d9b1032ce2dcbb54c173f2a1a701d18d53"
+      "size_bytes": 83811,
+      "sha256": "55f62398ddecf822d7aa9182dd31d5413779d6104d53b3710dac989b80fcfb12"
     }
   ],
   "qa": {

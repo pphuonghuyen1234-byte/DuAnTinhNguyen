@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "bundle_id": "TV12-GD-01",
-  "bundle_version": "1.5.0",
+  "bundle_version": "1.6.0",
   "created_at": "2026-12-22",
   "title": "Gia đình em",
   "subject": "Tiếng Việt",
@@ -208,6 +208,54 @@
       "sha256": "b8e6514d85c01bae72e140fd27a78a7c2d4cf092f8079dc65b36532992bf8076"
     },
     {
+      "path": "audio/q4.mp3",
+      "type": "audio",
+      "size_bytes": 6522,
+      "sha256": "6caeb61f8315dba875435addf5052aae1b3fce0ac8d19abf6de8945a3f3823e6"
+    },
+    {
+      "path": "audio/q4_a.mp3",
+      "type": "audio",
+      "size_bytes": 25539,
+      "sha256": "65cec69aa3c716de53c98991bfe5acd0ff67271d0bb400ccc2a87b233262e181"
+    },
+    {
+      "path": "audio/q4_c.mp3",
+      "type": "audio",
+      "size_bytes": 25957,
+      "sha256": "e51e0ec39275297b1df8f0779a2e592f3209007b220dbe580672c752ef8da107"
+    },
+    {
+      "path": "audio/q4_dung.mp3",
+      "type": "audio",
+      "size_bytes": 10284,
+      "sha256": "2d832c933904287716b14725a4c5ed5eac3ade49e5b496e94fac06900ea95a24"
+    },
+    {
+      "path": "audio/q5.mp3",
+      "type": "audio",
+      "size_bytes": 5686,
+      "sha256": "f11d0640a9c95d90220b687657d86a67ec92c5f8e835922161b015976005a4c7"
+    },
+    {
+      "path": "audio/q5_b.mp3",
+      "type": "audio",
+      "size_bytes": 25748,
+      "sha256": "43e3343b753ee738ff5abcb2a6e2d7ef603f89f07df413bb92845623f5d6c76d"
+    },
+    {
+      "path": "audio/q5_c.mp3",
+      "type": "audio",
+      "size_bytes": 25121,
+      "sha256": "f29d689332c33fb9e6c9f8e3483da4806999c5b7ba62eb81eb848d648114d8f6"
+    },
+    {
+      "path": "audio/q5_dung.mp3",
+      "type": "audio",
+      "size_bytes": 9030,
+      "sha256": "14dd85923dac6d7b48cbce51285e50a6a44331edfee80ffb44ec3d3dbe68240c"
+    },
+    {
       "path": "images/anh.svg",
       "type": "image",
       "size_bytes": 951,
@@ -246,14 +294,14 @@
     {
       "path": "lesson.json",
       "type": "lesson",
-      "size_bytes": 6133,
-      "sha256": "09deea45b5bafa6a48261e586b45826e08475644ee3f890ec001811cd3f4feef"
+      "size_bytes": 7988,
+      "sha256": "dcd2e8b191ef1aa197a74cc710e52ef011ca1d67ef05e7c0bb59dce300e14211"
     },
     {
       "path": "pdf/TV12-GD-01_A4.pdf",
       "type": "pdf",
       "size_bytes": 93721,
-      "sha256": "a80babd1fa69a3182d3eb2e28d0025c9dd704bffd469f75a4f0ea2742b1fe6c8"
+      "sha256": "cb36dab7cdb3a652e91e4022ba0398f0c7e70f470f70f864aade66ca5e6295ea"
     }
   ],
   "qa": {

@@ -220,6 +220,45 @@
         "b": "audio/q4_b.mp3"
       },
       "teacher_tip": "Cho so dưa và dừa."
+    },
+    {
+      "id": "q5",
+      "type": "single_choice",
+      "prompt": "Em chọn tiếng còn thiếu.",
+      "label": "quả dừa",
+      "image": "images/quadua.svg",
+      "frame": [
+        "?",
+        "dừa"
+      ],
+      "join": "",
+      "audio": "audio/q5.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "xe"
+        },
+        {
+          "id": "b",
+          "text": "quả"
+        },
+        {
+          "id": "c",
+          "text": "vé"
+        }
+      ],
+      "correct": "b",
+      "explain_right": "Quả dừa.",
+      "audio_right": "audio/q5_dung.mp3",
+      "explain_wrong": {
+        "a": "Chưa đúng. Em nghe lại nhé. Quả dừa.",
+        "c": "Chưa đúng. Em nghe lại nhé. Quả dừa."
+      },
+      "explain_audio": {
+        "a": "audio/q5_a.mp3",
+        "c": "audio/q5_c.mp3"
+      },
+      "teacher_tip": "Cho kể tên các loại quả."
     }
   ],
   "pdf_fallback": "pdf/TV1-GT-06_A4.pdf"

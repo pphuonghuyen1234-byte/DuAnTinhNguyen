@@ -6,6 +6,8 @@ import { ANIMALS } from './animals.js';
 import { state, go, paintBar, keepAwake, dots } from './app.js';
 import { quietPush } from './lan.js';
 import { allSubjects, subjectOf } from './subjects.js';
+import { reckon, NEED } from './rewards.js';
+import { fireworks, clearFireworks } from './fireworks.js';
 
 export const GROUPS = ['Xanh', 'Vàng', 'Đỏ', 'Tím'];
 export const codeOf = (i) => 'HS-' + String(i + 1).padStart(2, '0');
@@ -17,6 +19,7 @@ const ICON = {
   ear: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14v-2a8 8 0 0 1 16 0v2M4 14h3v6H5a1 1 0 0 1-1-1zM20 14h-3v6h2a1 1 0 0 0 1-1z"/></svg>',
   next: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>',
   back: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>',
+  star: '<svg class="sao" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.800l3.100 6.500 7.100.9-5.200 4.900 1.300 7L12 17.700 5.700 21.100l1.300-7L1.800 9.200l7.100-.9z"/></svg>',
   stop: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6h12v12H6z"/></svg>',
 };
 
@@ -56,6 +59,7 @@ const saveProgress = () => db.setProgress(state.student, state.lesson.bundle_id,
 export async function leaveStudent(goHome = true) {
   await save();
   ses = null; state.student = null; state.lesson = null; state.subject = null;
+  clearFireworks(); $('#stars').hidden = true;
   quietPush();
   if (goHome) go('#/'); else paintBar();
 }
@@ -72,6 +76,20 @@ const imgTag = async (path, alt = '') => {
   const u = path && await audio.fileUrl(state.lesson.bundle_id, path);
   return u ? `<img src="${u}" alt="${esc(alt)}" draggable="false">` : `<span class="noimg">${esc(alt)}</span>`;
 };
+
+/* ---------- Ngôi sao, điểm, lời khen ---------- */
+const rewards = async () => reckon(state.student, await db.all('sessions'), await db.all('attempts'));
+/** Số sao trên thanh đầu trang. */
+async function paintStars(w) {
+  const who = state.student, el = $('#stars');
+  if (!who) { el.hidden = true; return; }
+  w ||= await rewards();
+  if (state.student !== who) return;
+  el.innerHTML = `${ICON.star}<b>${w.stars}</b>`;
+  el.setAttribute('aria-label', `Em có ${w.stars} ngôi sao`);
+  el.hidden = false;
+}
+const praise = () => audio.playApp('audio/khen1.mp3');
 
 /* ---------- 1. Chọn thẻ hình ---------- */
 let group = 0;
@@ -102,15 +120,12 @@ export async function home(main, alive, quiet) {
 
 /* ---------- 2. Chọn môn, chọn bài ---------- */
 const star = '<i class="star" aria-label="Đã học">★</i>';
-async function doneToday() {
-  const today = new Date().toDateString();
-  return new Set((await db.all('sessions')).filter((s) => s.student === state.student && s.completed && !s.demo && new Date(s.ts).toDateString() === today).map((s) => s.bundle_id));
-}
+const doneEver = async () => { const w = await rewards(); paintStars(w); return w.lessons; };   // bài đã học xong thì giữ sao
 const inSubject = (s) => state.lessons.filter((l) => subjectOf(l.lesson) === s);   // đã xếp theo thứ tự bài
 
 export async function choose(main, alive, quiet) {
   if (!quiet) { await closeLesson(); state.subject = null; }
-  const done = await doneToday();
+  const done = await doneEver();
   if (!alive()) return;
   const groups = allSubjects.map((s) => ({ s, list: inSubject(s) })).filter((g) => g.list.length);
   main.innerHTML = `<section class="choose"><h1>Em học gì nào?</h1><div class="tiles k${Math.min(groups.length, 5)}">${groups.map(({ s, list }, i) => `<button class="tile" data-i="${i}" data-subject="${s.id}">${s.icon}<b>${esc(s.name)}</b>${list.every((l) => done.has(l.bundle_id)) ? star : ''}</button>`).join('')}</div></section>`;
@@ -126,7 +141,7 @@ const head = (l, before) => { const g = l.lesson.group || ''; return g !== (befo
 /** Trang riêng của môn: kéo xuống để chọn bài. */
 export async function subject(main, alive, quiet) {
   if (!quiet) await closeLesson();
-  const s = allSubjects.find((x) => x.id === state.subject), list = inSubject(s), done = await doneToday();
+  const s = allSubjects.find((x) => x.id === state.subject), list = inSubject(s), done = await doneEver();
   const pics = await Promise.all(list.map(async (l) => {
     const u = await audio.fileUrl(l.bundle_id, l.lesson.cover) || await audio.fileUrl(l.bundle_id, l.lesson.vocabulary[0]?.image);
     return u ? `<img src="${u}" alt="" draggable="false">` : s.icon;
@@ -306,9 +321,12 @@ export async function quiz(main, alive) {
         if (gap) { gap.innerHTML = glyph(right.tone || right.text); gap.classList.add('full'); }
         $$('.opt', main).forEach((x) => { x.disabled = true; });
         const lastOne = nextQ() < 0;
-        fb.innerHTML = `<div class="fb ok"><p><b>Đúng rồi!</b>${q.explain_right ? ` ${esc(q.explain_right)}` : ''}</p><button class="btn round dark" id="go" aria-label="${lastOne ? 'Hoàn thành' : 'Câu tiếp theo'}">${ICON.next}</button></div>`;
-        if (q.audio_right || q.explain_right) say({ path: q.audio_right, text: q.explain_right, rate: 1 });
-        $('#go').onclick = () => { audio.stop(); show(); };
+        fb.innerHTML = `<div class="fb ok"><span class="cheer">${animalOf(state.student).svg}</span><p><b>Đúng rồi, bé giỏi quá!</b>${q.explain_right ? ` ${esc(q.explain_right)}` : ''}</p><button class="btn round dark" id="go" aria-label="${lastOne ? 'Hoàn thành' : 'Câu tiếp theo'}">${ICON.next}</button></div>`;
+        const here = $('#go');
+        fireworks(1, audio.bang);
+        // Khen trước, rồi đọc lại đáp án. Em bấm sang câu khác thì thôi, không đọc đè.
+        praise().then(() => { if (alive() && here.isConnected && (q.audio_right || q.explain_right)) say({ path: q.audio_right, text: q.explain_right, rate: 1 }); });
+        here.onclick = () => { here.remove(); clearFireworks(); audio.stop(); show(); };
       } else {
         // Đọc gợi ý, làm mờ hình vừa chọn; em chạm hình khác luôn, không phải bấm thêm nút.
         const text = q.explain_wrong[choice], play = () => say({ path: q.explain_audio?.[choice], text, rate: 1 });
@@ -322,14 +340,23 @@ export async function quiz(main, alive) {
     }; });
   };
   const finish = async () => {
+    const was = await rewards();
     ses.rec.completed = true; await touch();
+    const now = await rewards(), id = L.bundle_id;
+    const newStar = !was.lessons.has(id), newPoint = !was.pointed.has(id) && now.pointed.has(id), bonus = newPoint && now.points === 0;
     await db.clearProgress(state.student, L.bundle_id);
     const a = animalOf(state.student);
     if (!alive()) return;
     dots(L.questions.map(() => 'done'), 'Đã xong bài');
-    main.innerHTML = `<section class="done"><div class="pic">${a.svg}</div><h1>Em học xong rồi!</h1>
+    main.innerHTML = `<section class="done"><div class="pic">${a.svg}</div><h1>${bonus ? `Đủ ${NEED} điểm rồi!` : 'Em học xong rồi!'}</h1>
+      <div class="gift">${ICON.star}${bonus && newStar ? ICON.star : ''}</div>
+      <p class="won">${bonus ? `Em được ${newStar ? 2 : 1} ngôi sao` : newStar ? 'Em được 1 ngôi sao' : 'Bài này em đã có sao'}</p>
+      ${L.questions.length >= NEED ? `<div class="pts" role="img" aria-label="${bonus ? NEED : now.points} trên ${NEED} điểm">${Array.from({ length: NEED }, (_, k) => `<i class="${k < (bonus ? NEED : now.points) ? 'on' : ''}${newPoint && k === (bonus ? NEED : now.points) - 1 ? ' new' : ''}"></i>`).join('')}</div>
+      <p class="how">${newPoint ? `Đúng ngay ${NEED} câu, thêm 1 điểm` : now.pointed.has(id) ? 'Bài này em đã có điểm' : `Lần sau đúng ngay ${NEED} câu, em được 1 điểm`}</p>` : ''}
       <div class="row center"><button class="btn primary big" id="more">Học tiếp</button><button class="btn ghost big" id="hand">Đưa máy cho bạn</button></div></section>`;
     $('.pic', main).style.background = a.bg;
+    paintStars(now);
+    if (newStar || newPoint) { fireworks(bonus ? 4 : 2, audio.bang); $('#stars').classList.add('up'); setTimeout(() => $('#stars').classList.remove('up'), 1200); }
     $('#hand').onclick = () => leaveStudent();
     $('#more').onclick = () => go('#/mon');
     quietPush();

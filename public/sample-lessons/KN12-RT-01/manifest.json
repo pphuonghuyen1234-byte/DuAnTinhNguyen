@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "bundle_id": "KN12-RT-01",
-  "bundle_version": "1.4.0",
+  "bundle_version": "1.5.0",
   "created_at": "2026-12-22",
   "title": "Rửa tay sạch",
   "subject": "Kĩ năng sống",
@@ -112,6 +112,54 @@
       "sha256": "3a402536b111451e7aad26c5187aca29ec4e3b0d407e87efd543e0a57d044cf3"
     },
     {
+      "path": "audio/q4.mp3",
+      "type": "audio",
+      "size_bytes": 14254,
+      "sha256": "49b54e1f16c385ca4565c044eaca3039ac966bd8e2d76077fced0694d63ce422"
+    },
+    {
+      "path": "audio/q4_b.mp3",
+      "type": "audio",
+      "size_bytes": 46646,
+      "sha256": "680a21697420b460616eefc5975ab5197fe50feb95c1b16d2e193542c4956f81"
+    },
+    {
+      "path": "audio/q4_c.mp3",
+      "type": "audio",
+      "size_bytes": 41839,
+      "sha256": "27a48b4ba9b19432afa258f15269d121f7eaec78f44aa019681922db397300d2"
+    },
+    {
+      "path": "audio/q4_dung.mp3",
+      "type": "audio",
+      "size_bytes": 17807,
+      "sha256": "019619a1e35c38193667d339629fd0960106790f442fbeb8967266c912f7ae4a"
+    },
+    {
+      "path": "audio/q5.mp3",
+      "type": "audio",
+      "size_bytes": 17389,
+      "sha256": "115c3b81d982d5413cdea5062b555682db222a537b882d8d0fde76afad6e48b1"
+    },
+    {
+      "path": "audio/q5_a.mp3",
+      "type": "audio",
+      "size_bytes": 54169,
+      "sha256": "c00722464438369f91d2a09220c88478d5efc1c09507517c5763a4c96b0a131a"
+    },
+    {
+      "path": "audio/q5_b.mp3",
+      "type": "audio",
+      "size_bytes": 39750,
+      "sha256": "11946fda15e2858f919fe58a12d7d0673b396a58755c4d0272e55ff4ad8c32e9"
+    },
+    {
+      "path": "audio/q5_dung.mp3",
+      "type": "audio",
+      "size_bytes": 18643,
+      "sha256": "38171926f11d319217e7ba7785b90dac9391f06385371ce0e7a8533b2e502c6a"
+    },
+    {
       "path": "audio/uot.mp3",
       "type": "audio",
       "size_bytes": 11328,
@@ -204,14 +252,14 @@
     {
       "path": "lesson.json",
       "type": "lesson",
-      "size_bytes": 5428,
-      "sha256": "c4a331646873e08154dc2d87485b570d3eec163ad5f38bdef96116a43225ba74"
+      "size_bytes": 7535,
+      "sha256": "e288a37f01f47cd0a74b9ef161adff77f3264560527b4257728fa816dc00cbd0"
     },
     {
       "path": "pdf/KN12-RT-01_A4.pdf",
       "type": "pdf",
-      "size_bytes": 80776,
-      "sha256": "84e3c878d1a35e2aa3181c07a7b7d3968e222ab2d5d9329ccc58ca2d24e2fee1"
+      "size_bytes": 81265,
+      "sha256": "a6f02d1c47400df7ee5bd1ebbb37facac39c021e29998d08703d9ba86daa986a"
     }
   ],
   "qa": {

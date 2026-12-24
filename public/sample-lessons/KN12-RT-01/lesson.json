@@ -172,6 +172,76 @@
         "b": "audio/q3_b.mp3"
       },
       "teacher_tip": "Hỏi học sinh: hôm nay em đã rửa tay những lúc nào? Nhắc thêm sau khi đi vệ sinh."
+    },
+    {
+      "id": "q4",
+      "type": "single_choice",
+      "prompt": "Chà tay xong, em làm gì?",
+      "audio": "audio/q4.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "Xả sạch",
+          "image": "images/xar.svg"
+        },
+        {
+          "id": "b",
+          "text": "Lấy xà phòng",
+          "image": "images/xa.svg"
+        },
+        {
+          "id": "c",
+          "text": "Đi ăn",
+          "image": "images/an.svg"
+        }
+      ],
+      "correct": "a",
+      "explain_right": "Chà tay xong, em xả sạch bọt.",
+      "audio_right": "audio/q4_dung.mp3",
+      "explain_wrong": {
+        "b": "Mình đã lấy xà phòng rồi. Chà tay xong, mình xả sạch bọt. Em hãy chọn lại.",
+        "c": "Tay còn bọt xà phòng. Mình xả sạch trước đã. Em hãy chọn lại."
+      },
+      "explain_audio": {
+        "b": "audio/q4_b.mp3",
+        "c": "audio/q4_c.mp3"
+      },
+      "teacher_tip": "Cho học sinh làm động tác xả tay dưới vòi nước."
+    },
+    {
+      "id": "q5",
+      "type": "single_choice",
+      "prompt": "Xả sạch tay xong, em làm gì?",
+      "audio": "audio/q5.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "Làm ướt tay",
+          "image": "images/uot.svg"
+        },
+        {
+          "id": "b",
+          "text": "Lấy xà phòng",
+          "image": "images/xa.svg"
+        },
+        {
+          "id": "c",
+          "text": "Lau khô",
+          "image": "images/lau.svg"
+        }
+      ],
+      "correct": "c",
+      "explain_right": "Xả sạch xong, em lau khô tay.",
+      "audio_right": "audio/q5_dung.mp3",
+      "explain_wrong": {
+        "a": "Làm ướt tay là bước đầu tiên. Xả sạch xong, mình lau khô tay. Em hãy chọn lại.",
+        "b": "Tay em hết xà phòng rồi. Bây giờ mình lau khô tay. Em hãy chọn lại."
+      },
+      "explain_audio": {
+        "a": "audio/q5_a.mp3",
+        "b": "audio/q5_b.mp3"
+      },
+      "teacher_tip": "Nhắc các em dùng khăn sạch để lau tay."
     }
   ],
   "pdf_fallback": "pdf/KN12-RT-01_A4.pdf"

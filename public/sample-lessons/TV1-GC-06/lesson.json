@@ -229,6 +229,40 @@
         "b": "audio/q4_b.mp3"
       },
       "teacher_tip": "Đưa tay đi lên theo dấu sắc."
+    },
+    {
+      "id": "q5",
+      "type": "single_choice",
+      "prompt": "Em chọn chữ còn thiếu.",
+      "label": "phở",
+      "image": "images/pho.svg",
+      "frame": [
+        "?",
+        "ơ",
+        "hỏi"
+      ],
+      "join": "+",
+      "audio": "audio/q5.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "ph"
+        },
+        {
+          "id": "b",
+          "text": "v"
+        }
+      ],
+      "correct": "a",
+      "explain_right": "Phở.",
+      "audio_right": "audio/q5_dung.mp3",
+      "explain_wrong": {
+        "b": "Chưa đúng. Em nghe lại nhé. Phở."
+      },
+      "explain_audio": {
+        "b": "audio/q5_b.mp3"
+      },
+      "teacher_tip": "Cho đọc nối phở, vở."
     }
   ],
   "pdf_fallback": "pdf/TV1-GC-06_A4.pdf"

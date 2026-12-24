@@ -220,6 +220,45 @@
         "c": "audio/q4_c.mp3"
       },
       "teacher_tip": "Cho so cá to và cá bé trong hình."
+    },
+    {
+      "id": "q5",
+      "type": "single_choice",
+      "prompt": "Em chọn tiếng còn thiếu.",
+      "label": "cá bé",
+      "image": "images/cabe.svg",
+      "frame": [
+        "?",
+        "bé"
+      ],
+      "join": "",
+      "audio": "audio/q5.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "bà"
+        },
+        {
+          "id": "b",
+          "text": "ba"
+        },
+        {
+          "id": "c",
+          "text": "cá"
+        }
+      ],
+      "correct": "c",
+      "explain_right": "Cá bé.",
+      "audio_right": "audio/q5_dung.mp3",
+      "explain_wrong": {
+        "a": "Đây là bà. Em tìm cá nhé!",
+        "b": "Đây là ba. Em tìm cá nhé!"
+      },
+      "explain_audio": {
+        "a": "audio/q5_a.mp3",
+        "b": "audio/q5_b.mp3"
+      },
+      "teacher_tip": "Cho nói: con cá bé."
     }
   ],
   "pdf_fallback": "pdf/TV1-GT-01_A4.pdf"

@@ -220,6 +220,45 @@
         "c": "audio/q4_c.mp3"
       },
       "teacher_tip": "Cho đọc nối bé, bể."
+    },
+    {
+      "id": "q5",
+      "type": "single_choice",
+      "prompt": "Em chọn tiếng còn thiếu.",
+      "label": "bể cá",
+      "image": "images/beca.svg",
+      "frame": [
+        "?",
+        "cá"
+      ],
+      "join": "",
+      "audio": "audio/q5.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "bể"
+        },
+        {
+          "id": "b",
+          "text": "bé"
+        },
+        {
+          "id": "c",
+          "text": "cỏ"
+        }
+      ],
+      "correct": "a",
+      "explain_right": "Bể cá.",
+      "audio_right": "audio/q5_dung.mp3",
+      "explain_wrong": {
+        "b": "Chưa đúng. Em nghe lại nhé. Bể cá.",
+        "c": "Chưa đúng. Em nghe lại nhé. Bể cá."
+      },
+      "explain_audio": {
+        "b": "audio/q5_b.mp3",
+        "c": "audio/q5_c.mp3"
+      },
+      "teacher_tip": "Cho đọc nối bể, bé."
     }
   ],
   "pdf_fallback": "pdf/TV1-GT-02_A4.pdf"

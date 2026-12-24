@@ -6,6 +6,7 @@ import { stop as stopAudio, forget } from './audio.js';
 import { home, choose, subject, learn, quiz, leaveStudent, inSession, animalOf } from './student.js';
 import { teacher, lockTeacher } from './teacher.js';
 import { about } from './about.js';
+import { clearFireworks } from './fireworks.js';
 
 export const SAMPLES = 'sample-lessons/';
 /** lessons: mọi bài trong máy; lesson/manifest: bài học sinh đang mở. */
@@ -123,6 +124,7 @@ let rendering = 0;
 export async function render() {
   const my = ++rendering;
   stopAudio();
+  clearFireworks();
   const name = location.hash.replace(/^#\/?/, '').split('/')[0];
   if (name !== 'giao-vien') lockTeacher();
   if (/^(chon-bai|mon|hoc|bai-tap)$/.test(name) && !state.student) return void location.replace('#/');

@@ -220,6 +220,45 @@
         "c": "audio/q4_c.mp3"
       },
       "teacher_tip": "Cho bắt chước tiếng ô tô."
+    },
+    {
+      "id": "q5",
+      "type": "single_choice",
+      "prompt": "Em chọn tiếng còn thiếu.",
+      "label": "cà chua",
+      "image": "images/cachua.svg",
+      "frame": [
+        "?",
+        "chua"
+      ],
+      "join": "",
+      "audio": "audio/q5.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "sư"
+        },
+        {
+          "id": "b",
+          "text": "cửa"
+        },
+        {
+          "id": "c",
+          "text": "cà"
+        }
+      ],
+      "correct": "c",
+      "explain_right": "Cà chua.",
+      "audio_right": "audio/q5_dung.mp3",
+      "explain_wrong": {
+        "a": "Chưa đúng. Em nghe lại nhé. Cà chua.",
+        "b": "Chưa đúng. Em nghe lại nhé. Cà chua."
+      },
+      "explain_audio": {
+        "a": "audio/q5_a.mp3",
+        "b": "audio/q5_b.mp3"
+      },
+      "teacher_tip": "Hỏi các em cà chua màu gì."
     }
   ],
   "pdf_fallback": "pdf/TV1-GT-05_A4.pdf"

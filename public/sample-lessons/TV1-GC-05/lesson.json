@@ -224,6 +224,39 @@
         "b": "audio/q4_b.mp3"
       },
       "teacher_tip": "Cho đọc lại thờ, ia."
+    },
+    {
+      "id": "q5",
+      "type": "single_choice",
+      "prompt": "Em chọn chữ còn thiếu.",
+      "label": "dưa",
+      "image": "images/dua.svg",
+      "frame": [
+        "?",
+        "ưa"
+      ],
+      "join": "+",
+      "audio": "audio/q5.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "c"
+        },
+        {
+          "id": "b",
+          "text": "d"
+        }
+      ],
+      "correct": "b",
+      "explain_right": "Dưa.",
+      "audio_right": "audio/q5_dung.mp3",
+      "explain_wrong": {
+        "a": "Chưa đúng. Em nghe lại nhé. Dưa."
+      },
+      "explain_audio": {
+        "a": "audio/q5_a.mp3"
+      },
+      "teacher_tip": "Cho đọc nối dưa, cưa."
     }
   ],
   "pdf_fallback": "pdf/TV1-GC-05_A4.pdf"

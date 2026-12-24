@@ -229,6 +229,42 @@
         "a": "audio/q4_a.mp3"
       },
       "teacher_tip": "Cho đọc lại khờ, i."
+    },
+    {
+      "id": "q5",
+      "type": "single_choice",
+      "prompt": "Em chọn dấu còn thiếu.",
+      "label": "lọ",
+      "image": "images/lo.svg",
+      "frame": [
+        "l",
+        "o",
+        "?"
+      ],
+      "join": "+",
+      "audio": "audio/q5.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "nặng",
+          "tone": "nang"
+        },
+        {
+          "id": "b",
+          "text": "sắc",
+          "tone": "sac"
+        }
+      ],
+      "correct": "a",
+      "explain_right": "Lọ.",
+      "audio_right": "audio/q5_dung.mp3",
+      "explain_wrong": {
+        "b": "Chưa đúng. Em nghe lại nhé. Lọ."
+      },
+      "explain_audio": {
+        "b": "audio/q5_b.mp3"
+      },
+      "teacher_tip": "Dấu nặng nằm dưới chữ."
     }
   ],
   "pdf_fallback": "pdf/TV1-GC-03_A4.pdf"

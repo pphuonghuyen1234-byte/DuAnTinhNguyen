@@ -191,6 +191,74 @@
         "b": "audio/q3_b.mp3"
       },
       "teacher_tip": "Chỉ hai chữ k và h đứng liền nhau."
+    },
+    {
+      "id": "q4",
+      "type": "single_choice",
+      "prompt": "Chữ nào đứng đầu?",
+      "label": "chó",
+      "image": "images/cho.svg",
+      "audio": "audio/q4.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "ch"
+        },
+        {
+          "id": "b",
+          "text": "h"
+        },
+        {
+          "id": "c",
+          "text": "kh"
+        }
+      ],
+      "correct": "a",
+      "explain_right": "Chó.",
+      "audio_right": "audio/q4_dung.mp3",
+      "explain_wrong": {
+        "b": "Chưa đúng. Em nghe lại nhé. Chó.",
+        "c": "Chưa đúng. Em nghe lại nhé. Chó."
+      },
+      "explain_audio": {
+        "b": "audio/q4_b.mp3",
+        "c": "audio/q4_c.mp3"
+      },
+      "teacher_tip": "Chỉ hai chữ c và h đứng liền nhau."
+    },
+    {
+      "id": "q5",
+      "type": "single_choice",
+      "prompt": "Chữ nào đứng đầu?",
+      "label": "kéo",
+      "image": "images/k.svg",
+      "audio": "audio/q5.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "h"
+        },
+        {
+          "id": "b",
+          "text": "l"
+        },
+        {
+          "id": "c",
+          "text": "k"
+        }
+      ],
+      "correct": "c",
+      "explain_right": "Kéo.",
+      "audio_right": "audio/q5_dung.mp3",
+      "explain_wrong": {
+        "a": "Chưa đúng. Em nghe lại nhé. Kéo.",
+        "b": "Chưa đúng. Em nghe lại nhé. Kéo."
+      },
+      "explain_audio": {
+        "a": "audio/q5_a.mp3",
+        "b": "audio/q5_b.mp3"
+      },
+      "teacher_tip": "Cho so nét của k và h."
     }
   ],
   "pdf_fallback": "pdf/TV1-CH-03_A4.pdf"

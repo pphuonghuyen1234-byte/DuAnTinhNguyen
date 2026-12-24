@@ -191,6 +191,74 @@
         "b": "audio/q3_b.mp3"
       },
       "teacher_tip": "Chỉ hai chữ t và h đứng liền nhau."
+    },
+    {
+      "id": "q4",
+      "type": "single_choice",
+      "prompt": "Chữ nào đứng đầu?",
+      "label": "trứng",
+      "image": "images/trung.svg",
+      "audio": "audio/q4.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "th"
+        },
+        {
+          "id": "b",
+          "text": "tr"
+        },
+        {
+          "id": "c",
+          "text": "r"
+        }
+      ],
+      "correct": "b",
+      "explain_right": "Trứng.",
+      "audio_right": "audio/q4_dung.mp3",
+      "explain_wrong": {
+        "a": "Chưa đúng. Em nghe lại nhé. Trứng.",
+        "c": "Chưa đúng. Em nghe lại nhé. Trứng."
+      },
+      "explain_audio": {
+        "a": "audio/q4_a.mp3",
+        "c": "audio/q4_c.mp3"
+      },
+      "teacher_tip": "Chỉ hai chữ t và r đứng liền nhau."
+    },
+    {
+      "id": "q5",
+      "type": "single_choice",
+      "prompt": "Chữ nào đứng đầu?",
+      "label": "sóc",
+      "image": "images/soc.svg",
+      "audio": "audio/q5.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "s"
+        },
+        {
+          "id": "b",
+          "text": "t"
+        },
+        {
+          "id": "c",
+          "text": "r"
+        }
+      ],
+      "correct": "a",
+      "explain_right": "Sóc.",
+      "audio_right": "audio/q5_dung.mp3",
+      "explain_wrong": {
+        "b": "Chưa đúng. Em nghe lại nhé. Sóc.",
+        "c": "Chưa đúng. Em nghe lại nhé. Sóc."
+      },
+      "explain_audio": {
+        "b": "audio/q5_b.mp3",
+        "c": "audio/q5_c.mp3"
+      },
+      "teacher_tip": "Cho tô chữ s trên không."
     }
   ],
   "pdf_fallback": "pdf/TV1-CH-05_A4.pdf"

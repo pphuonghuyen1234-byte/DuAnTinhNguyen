@@ -207,6 +207,76 @@
         "b": "audio/q3_b.mp3"
       },
       "teacher_tip": "Giơ đồ vật thật và hỏi: “What is this?” Cả lớp trả lời: “This is a ruler.”"
+    },
+    {
+      "id": "q4",
+      "type": "single_choice",
+      "prompt": "Tìm hình: book",
+      "audio": "audio/q4.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "quyển sách",
+          "image": "images/book.svg"
+        },
+        {
+          "id": "b",
+          "text": "cái thước",
+          "image": "images/ruler.svg"
+        },
+        {
+          "id": "c",
+          "text": "cặp sách",
+          "image": "images/bag.svg"
+        }
+      ],
+      "correct": "a",
+      "explain_right": "This is a book.",
+      "audio_right": "audio/q4_dung.mp3",
+      "explain_wrong": {
+        "b": "Đây là cái thước, tiếng Anh là ruler. Em hãy tìm: book.",
+        "c": "Đây là cặp sách, tiếng Anh là school bag. Em hãy tìm: book."
+      },
+      "explain_audio": {
+        "b": "audio/q4_b.mp3",
+        "c": "audio/q4_c.mp3"
+      },
+      "teacher_tip": "Giơ đồ vật thật và hỏi: “What is this?” Cả lớp trả lời: “This is a book.”"
+    },
+    {
+      "id": "q5",
+      "type": "single_choice",
+      "prompt": "Tìm hình: scissors",
+      "audio": "audio/q5.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "bút chì",
+          "image": "images/pencil.svg"
+        },
+        {
+          "id": "b",
+          "text": "cái kéo",
+          "image": "images/scissors.svg"
+        },
+        {
+          "id": "c",
+          "text": "cái bảng",
+          "image": "images/board.svg"
+        }
+      ],
+      "correct": "b",
+      "explain_right": "These are scissors.",
+      "audio_right": "audio/q5_dung.mp3",
+      "explain_wrong": {
+        "a": "Đây là bút chì, tiếng Anh là pencil. Em hãy tìm: scissors.",
+        "c": "Đây là cái bảng, tiếng Anh là board. Em hãy tìm: scissors."
+      },
+      "explain_audio": {
+        "a": "audio/q5_a.mp3",
+        "c": "audio/q5_c.mp3"
+      },
+      "teacher_tip": "Giơ đồ vật thật và hỏi: “What is this?” Cả lớp trả lời: “These are scissors.”"
     }
   ],
   "pdf_fallback": "pdf/TA12-SC-01_A4.pdf"

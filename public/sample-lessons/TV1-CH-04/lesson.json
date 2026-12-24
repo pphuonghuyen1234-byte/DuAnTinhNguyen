@@ -191,6 +191,74 @@
         "c": "audio/q3_c.mp3"
       },
       "teacher_tip": "Cho tô chữ g trên không."
+    },
+    {
+      "id": "q4",
+      "type": "single_choice",
+      "prompt": "Chữ nào đứng đầu?",
+      "label": "ngựa",
+      "image": "images/ngua.svg",
+      "audio": "audio/q4.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "nh"
+        },
+        {
+          "id": "b",
+          "text": "m"
+        },
+        {
+          "id": "c",
+          "text": "ng"
+        }
+      ],
+      "correct": "c",
+      "explain_right": "Ngựa.",
+      "audio_right": "audio/q4_dung.mp3",
+      "explain_wrong": {
+        "a": "Chưa đúng. Em nghe lại nhé. Ngựa.",
+        "b": "Chưa đúng. Em nghe lại nhé. Ngựa."
+      },
+      "explain_audio": {
+        "a": "audio/q4_a.mp3",
+        "b": "audio/q4_b.mp3"
+      },
+      "teacher_tip": "Chỉ hai chữ n và g đứng liền nhau."
+    },
+    {
+      "id": "q5",
+      "type": "single_choice",
+      "prompt": "Chữ nào đứng đầu?",
+      "label": "nơ",
+      "image": "images/n.svg",
+      "audio": "audio/q5.mp3",
+      "options": [
+        {
+          "id": "a",
+          "text": "n"
+        },
+        {
+          "id": "b",
+          "text": "m"
+        },
+        {
+          "id": "c",
+          "text": "g"
+        }
+      ],
+      "correct": "a",
+      "explain_right": "Nơ.",
+      "audio_right": "audio/q5_dung.mp3",
+      "explain_wrong": {
+        "b": "Chưa đúng. Em nghe lại nhé. Nơ.",
+        "c": "Chưa đúng. Em nghe lại nhé. Nơ."
+      },
+      "explain_audio": {
+        "b": "audio/q5_b.mp3",
+        "c": "audio/q5_c.mp3"
+      },
+      "teacher_tip": "Cho đếm số nét móc của n và m."
     }
   ],
   "pdf_fallback": "pdf/TV1-CH-04_A4.pdf"
