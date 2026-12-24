@@ -36,11 +36,15 @@ for (const id of (await readdir(join(PUB, 'sample-lessons'))).sort()) {
     license: old.license || { images: 'Hình vẽ của dự án Bản Sáng', audio: 'Giọng tổng hợp Supertonic 3 (Supertone Inc.), giọng nữ số 1' },
   };
   await writeFile(join(dir, 'manifest.json'), JSON.stringify(m, null, 2) + '\n');
-  ids.push({ id, version: m.bundle_version });
+  ids.push({ id, version: m.bundle_version, subject: lesson.subject, order: lesson.order ?? 99 });
   console.log(`${id}: ${files.length} tệp, ${(files.reduce((n, f) => n + f.size_bytes, 0) / 1024).toFixed(0)} KB`);
 }
 
-await writeFile(join(PUB, 'sample-lessons/index.json'), JSON.stringify(ids) + '\n');
+// Thứ tự tải: bài đầu của mỗi môn trước, để em vào học được sớm; sau đó theo thứ tự bài.
+ids.sort((a, b) => a.order - b.order || (a.id < b.id ? -1 : 1));
+const first = new Set(ids.filter((x, i) => ids.findIndex((y) => y.subject === x.subject) === i));
+const index = [...first, ...ids.filter((x) => !first.has(x))].map(({ id, version }) => ({ id, version }));
+await writeFile(join(PUB, 'sample-lessons/index.json'), JSON.stringify(index) + '\n');
 
 const skip = new Set(['sw.js', 'index.html', '_headers', '_redirects', '404.html']);
 const all = await walk(PUB), list = ['./'], h = createHash('sha256');
@@ -48,7 +52,8 @@ for (const f of all) {
   const p = posix(relative(PUB, f));
   if (p === 'sw.js' || p.split('/').some((x) => x.startsWith('.'))) continue;
   h.update(p).update(await readFile(f));
-  if (!skip.has(p)) list.push(p);
+  // Bài học được lưu trong IndexedDB, không cache thêm lần nữa (trước đây phải tải hai lần).
+  if (!skip.has(p) && !/^sample-lessons\/.+\//.test(p)) list.push(p);
 }
 const swf = join(PUB, 'sw.js'), sw = await readFile(swf, 'utf8');
 const block = `/* BUILD:START (npm run build tự ghi lại phần này) */\nconst REV = '${h.digest('hex').slice(0, 12)}';\nconst FILES = ${JSON.stringify(list, null, 1)};\n/* BUILD:END */`;

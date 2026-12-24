@@ -75,7 +75,8 @@ const imgTag = async (path, alt = '') => {
 
 /* ---------- 1. Chọn thẻ hình ---------- */
 let group = 0;
-export async function home(main, alive) {
+export async function home(main, alive, quiet) {
+  if (quiet && !$('.note', main)) return;   // trang thẻ không phụ thuộc bài học, khỏi vẽ lại
   if (state.student) await leaveStudent(false);
   const cards = (await db.meta('cards')) || 12, groups = cards / 12;
   if (group >= groups) group = 0;
@@ -84,13 +85,13 @@ export async function home(main, alive) {
     <h1>Chọn thẻ hình của em</h1>
         ${groups > 1 ? `<div class="tabs center" role="group" aria-label="Nhóm thẻ">${GROUPS.slice(0, groups).map((g, i) => `<button class="tab g${i}" aria-pressed="${i === group}" data-g="${i}">Nhóm ${g}</button>`).join('')}</div>` : ''}
     <div class="animals g${group}">${ANIMALS.map((a, i) => `<button class="animal" data-code="${codeOf(group * 12 + i)}"><span class="pic">${a.svg}</span><b>${esc(a.name)}</b><small>${+codeOf(group * 12 + i).slice(3)}</small></button>`).join('')}</div>
-    ${state.lessons.length ? '' : '<p class="note bad">Máy chưa có bài học. Nhờ thầy cô mở Cổng giáo viên để nạp bài.</p>'}
+    ${state.lessons.length ? '' : state.loading ? '<p class="note">Đang tải bài học…</p>' : '<p class="note bad">Máy chưa có bài học. Nhờ thầy cô mở Cổng giáo viên để nạp bài.</p>'}
     <nav class="foot"><a href="#/giao-vien">Cổng giáo viên</a><a href="#/gioi-thieu">Về Bản Sáng</a></nav>
   </section>`;
   $$('.animal', main).forEach((b, i) => {
     $('.pic', b).style.background = ANIMALS[i].bg;
     b.onclick = async () => {
-      if (!state.lessons.length) return toast('Máy chưa có bài học. Nhờ thầy cô nạp bài.', 'bad');
+      if (!state.lessons.length) return toast(state.loading ? 'Bài đang tải, em chờ một chút nhé.' : 'Máy chưa có bài học. Nhờ thầy cô nạp bài.', state.loading ? '' : 'bad');
       state.student = b.dataset.code;
       keepAwake();
       go('#/chon-bai');
@@ -107,9 +108,8 @@ async function doneToday() {
 }
 const inSubject = (s) => state.lessons.filter((l) => subjectOf(l.lesson) === s);   // đã xếp theo thứ tự bài
 
-export async function choose(main, alive) {
-  await closeLesson();
-  state.subject = null;
+export async function choose(main, alive, quiet) {
+  if (!quiet) { await closeLesson(); state.subject = null; }
   const done = await doneToday();
   if (!alive()) return;
   const groups = allSubjects.map((s) => ({ s, list: inSubject(s) })).filter((g) => g.list.length);
@@ -124,17 +124,17 @@ export async function choose(main, alive) {
 /** Tên nhóm đứng trước bài đầu tiên của nhóm, ví dụ "a, b, c, e, ê". */
 const head = (l, before) => { const g = l.lesson.group || ''; return g !== (before?.lesson.group || '') ? `<h2 class="grp">${esc(g || 'Từ quanh em')}</h2>` : ''; };
 /** Trang riêng của môn: kéo xuống để chọn bài. */
-export async function subject(main, alive) {
-  await closeLesson();
+export async function subject(main, alive, quiet) {
+  if (!quiet) await closeLesson();
   const s = allSubjects.find((x) => x.id === state.subject), list = inSubject(s), done = await doneToday();
   const pics = await Promise.all(list.map(async (l) => {
     const u = await audio.fileUrl(l.bundle_id, l.lesson.cover) || await audio.fileUrl(l.bundle_id, l.lesson.vocabulary[0]?.image);
     return u ? `<img src="${u}" alt="" draggable="false">` : s.icon;
   }));
   if (!alive()) return;
-  main.innerHTML = `<section class="choose"><h1>${esc(s.name)}</h1><div class="list">${list.map((l, i) => `${head(l, list[i - 1])}<button class="les" data-i="${i}" data-id="${esc(l.bundle_id)}"><span class="pic">${pics[i]}</span><span class="nm"><small>Bài ${i + 1}</small><b>${esc(l.lesson.short || l.lesson.title)}</b></span>${done.has(l.bundle_id) ? star : ''}</button>`).join('')}</div></section>`;
+  main.innerHTML = `<section class="choose"><h1>${esc(s.name)}</h1><div class="list">${list.map((l, i) => `${head(l, list[i - 1])}<button class="les" data-i="${i}" data-id="${esc(l.bundle_id)}"><span class="pic">${pics[i]}</span><span class="nm"><small>Bài ${i + 1}</small><b>${esc(l.lesson.short || l.lesson.title)}</b></span>${done.has(l.bundle_id) ? star : ''}</button>`).join('')}</div>${state.loading ? '<p class="note">Đang tải thêm bài…</p>' : ''}</section>`;
   $$('.les', main).forEach((el) => { el.style.background = s.bg; el.onclick = async () => { await startSession(list[el.dataset.i]); go('#/hoc'); }; });
-  if (s.id !== 'khac') audio.playApp(`audio/${s.id}.mp3`).catch(() => {});
+  if (!quiet && s.id !== 'khac') audio.playApp(`audio/${s.id}.mp3`).catch(() => {});
 }
 
 /* ---------- Chữ cái, ghép chữ, ghép từ ---------- */

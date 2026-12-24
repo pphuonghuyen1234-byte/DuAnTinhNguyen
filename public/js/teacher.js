@@ -82,9 +82,12 @@ async function paneLoad(el, alive) {
     if (f) await importZip(f, $('#zipres'), again);
   };
   $('#sample').onclick = async () => {
-    try { const s = await fetchSample($('#which').value); download(await writeZip(s.manifest, (p) => s.files.get(p).bytes), `${s.manifest.bundle_id}.zip`); } catch (x) { toast(x.message, 'bad'); }
+    const id = $('#which').value, own = lessons.find((l) => l.bundle_id === id);
+    // Đã có trong máy thì đóng gói từ máy, không cần mạng.
+    if (own) return download(await writeZip(own.manifest, (p) => db.lessonFile(id, p)), `${id}.zip`);
+    try { const s = await fetchSample(id); download(await writeZip(s.manifest, (p) => s.files.get(p).bytes), `${s.manifest.bundle_id}.zip`); } catch (x) { toast(x.message, 'bad'); }
   };
-  if ($('#reseed')) $('#reseed').onclick = async () => { try { await seedSamples(true); await loadLessons(); again(); } catch (x) { toast(x.message, 'bad'); } };
+  if ($('#reseed')) $('#reseed').onclick = async () => { try { if (await seedSamples(true)) toast('Còn bài chưa tải được. Kiểm tra mạng rồi thử lại.', 'bad'); await loadLessons(); again(); } catch (x) { toast(x.message, 'bad'); } };
   $$('[data-pdf]', el).forEach((b) => { b.onclick = async () => {
     const l = lessons.find((x) => x.bundle_id === b.dataset.pdf), blob = await db.lessonFile(l.bundle_id, l.lesson.pdf_fallback);
     if (blob) download(blob, l.lesson.pdf_fallback.split('/').pop());

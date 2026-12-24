@@ -2,20 +2,20 @@
 import { $, ask, toast, esc } from './util.js';
 import * as db from './db.js';
 import { validateBundle, cmpVersion } from './bundle.js';
-import { stop as stopAudio } from './audio.js';
+import { stop as stopAudio, forget } from './audio.js';
 import { home, choose, subject, learn, quiz, leaveStudent, inSession, animalOf } from './student.js';
 import { teacher, lockTeacher } from './teacher.js';
 import { about } from './about.js';
 
 export const SAMPLES = 'sample-lessons/';
 /** lessons: mọi bài trong máy; lesson/manifest: bài học sinh đang mở. */
-export const state = { student: null, subject: null, lessons: [], lesson: null, manifest: null, offlineReady: false, syncing: false };
+export const state = { student: null, subject: null, lessons: [], lesson: null, manifest: null, offlineReady: false, shellReady: false, loading: false, syncing: false };
 
 /* ---------- Thanh trạng thái ---------- */
 export function paintBar() {
   const b = $('#badge');
   const [cls, text] = state.syncing ? ['sync', 'Đang đồng bộ LAN']
-    : !state.lessons.length ? ['wait', 'Chưa có bài học']
+    : !state.lessons.length ? ['wait', state.loading ? 'Đang tải bài học' : 'Chưa có bài học']
     : state.offlineReady ? ['on', 'Ngoại tuyến (Đã nạp bài)']
     : 'serviceWorker' in navigator ? ['wait', 'Đang tải để dùng offline'] : ['hub', 'Đã nạp bài, cần Local Hub'];
   b.className = 'badge ' + cls;
@@ -52,7 +52,19 @@ export async function loadLessons() {
 }
 /** Lấy bài mẫu đi kèm app, qua đúng bộ kiểm tra như gói nạp bằng USB. */
 export async function fetchSample(id) {
-  const grab = async (p) => { const r = await fetch(`${SAMPLES}${id}/${p}`); if (!r.ok) throw new Error(`Không tải được ${p}`); return new Uint8Array(await r.arrayBuffer()); };
+  // Mạng yếu hay rớt giữa chừng: mỗi tệp chờ tối đa 30 giây và thử lại 2 lần trước khi bỏ cuộc.
+  const grab = async (p, left = 2) => {
+    const stop = new AbortController(), t = setTimeout(() => stop.abort(), 30000);
+    try {
+      const r = await fetch(`${SAMPLES}${id}/${p}`, { signal: stop.signal });
+      if (!r.ok) throw new Error(`Không tải được ${p}`);
+      return new Uint8Array(await r.arrayBuffer());
+    } catch (e) {
+      if (!left || navigator.onLine === false) throw e;
+      await new Promise((ok) => setTimeout(ok, 800));
+      return grab(p, left - 1);
+    } finally { clearTimeout(t); }
+  };
   const entries = new Map([['manifest.json', await grab('manifest.json')]]);
   const m = JSON.parse(new TextDecoder().decode(entries.get('manifest.json')));
   await Promise.all(m.files.map(async (f) => entries.set(f.path, await grab(f.path))));
@@ -61,16 +73,48 @@ export async function fetchSample(id) {
 
 const sampleIndex = async () => (await fetch(SAMPLES + 'index.json')).json();
 export const sampleIds = async () => (await sampleIndex()).map((x) => x.id);
-/** Nạp các bài mẫu chưa từng có trên máy này. Bài giáo viên đã xóa thì không tự quay lại. */
-export async function seedSamples(force = false) {
+/** Nạp các bài mẫu chưa có trên máy này, tải ngầm từng bài. Bài nào xong thì hiện ngay; một bài lỗi không kéo theo bài khác.
+ *  Bài giáo viên đã xóa thì không tự quay lại. Trả về số bài chưa tải được. */
+let seeding = null;
+export function seedSamples(force = false) {
+  return seeding ??= seed(force).finally(() => { seeding = null; });
+}
+async function seed(force) {
   const seeded = (await db.meta('seeded')) || [], have = new Map((await db.all('lessons')).map((l) => [l.bundle_id, l]));
-  for (const { id, version } of await sampleIndex()) {
+  const need = (await sampleIndex()).filter(({ id, version }) => {
     const old = have.get(id);
     // Bài mẫu cũ thì tự thay bằng bản mới; bài giáo viên nạp qua USB hoặc LAN thì không đụng tới.
-    if (old ? old.source !== 'Bài mẫu' || cmpVersion(old.bundle_version, version) >= 0 : !force && seeded.includes(id)) continue;
-    await db.saveLesson(await fetchSample(id), 'Bài mẫu');
-    if (!seeded.includes(id)) { seeded.push(id); await db.setMeta('seeded', seeded); }
-  }
+    return old ? old.source === 'Bài mẫu' && cmpVersion(old.bundle_version, version) < 0 : force || !seeded.includes(id);
+  });
+  let left = 0;
+  state.loading = need.length > 0;
+  paintBar();
+  const work = async () => {
+    for (let x; (x = need.shift());) {
+      try {
+        const data = await fetchSample(x.id);
+        if (state.lesson?.bundle_id === x.id) { left++; continue; }   // em đang học bài này: để lần sau thay, không đổi giữa chừng
+        await db.saveLesson(data, 'Bài mẫu');
+        forget(x.id);
+        if (!seeded.includes(x.id)) { seeded.push(x.id); await db.setMeta('seeded', seeded); }
+        await loadLessons();
+        refresh();
+      } catch (e) { left++; console.warn('Chưa tải được bài', x.id, e.message); }
+    }
+  };
+  await Promise.all([work(), work()]);
+  state.loading = left > 0;
+  return left;
+}
+/** Tải bài ngầm, còn thiếu thì tự thử lại khi có mạng. */
+async function keepSeeding() {
+  let left = 1;
+  try { left = await seedSamples(); } catch (e) { console.warn('Bài mẫu:', e.message); }
+  state.lessonsReady = !left;
+  state.offlineReady = state.shellReady && state.lessonsReady;
+  paintBar();
+  refresh();
+  if (left) setTimeout(keepSeeding, navigator.onLine === false ? 60000 : 15000);
 }
 
 /* ---------- Định tuyến ---------- */
@@ -94,6 +138,18 @@ export async function render() {
   paintBar();
   scrollTo(0, 0);
 }
+/** Có thêm bài mới: vẽ lại trang chọn môn, chọn bài mà không đọc lại tiếng, không nhảy trang. */
+let refreshing;
+function refresh() {
+  clearTimeout(refreshing);
+  refreshing = setTimeout(async () => {
+    const name = location.hash.replace(/^#\/?/, '').split('/')[0], fn = { '': home, 'chon-bai': choose, mon: subject }[name];
+    if (!fn || (name && !state.student) || (name === 'mon' && !state.subject)) return;
+    const my = rendering, y = scrollY;
+    await fn($('#main'), () => my === rendering, true);
+    if (my === rendering) scrollTo(0, y);
+  }, 250);
+}
 export const go = (hash) => { if (location.hash === hash) render(); else location.hash = hash; };
 addEventListener('hashchange', render);
 
@@ -107,16 +163,19 @@ async function setupSW() {
   if (!('serviceWorker' in navigator)) return;
   const reg = await navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' });
   const offer = (w) => {
+    const apply = () => { navigator.serviceWorker.addEventListener('controllerchange', () => location.reload(), { once: true }); w.postMessage('skip-waiting'); };
+    // Chưa ai chọn thẻ thì tự cập nhật luôn; đang có em học thì chờ người lớn bấm.
+    if (!state.student && !/giao-vien/.test(location.hash)) return apply();
     $('#update').hidden = false;
-    $('#update-btn').onclick = () => { navigator.serviceWorker.addEventListener('controllerchange', () => location.reload(), { once: true }); w.postMessage('skip-waiting'); };
+    $('#update-btn').onclick = apply;
   };
   if (reg.waiting && navigator.serviceWorker.controller) offer(reg.waiting);
-  reg.addEventListener('updatefound', () => {
-    const w = reg.installing;
-    w?.addEventListener('statechange', () => { if (w.state === 'installed' && navigator.serviceWorker.controller) offer(w); });
-  });
-  await navigator.serviceWorker.ready;             // chỉ "ready" khi toàn bộ app đã nằm trong cache
-  state.offlineReady = true;
+  const follow = (w) => w?.addEventListener('statechange', () => { if (w.state === 'installed' && navigator.serviceWorker.controller) offer(w); });
+  follow(reg.installing);                          // bản mới có thể đã bắt đầu cài trước khi kịp gắn trình nghe
+  reg.addEventListener('updatefound', () => follow(reg.installing));
+  await navigator.serviceWorker.ready;             // chỉ "ready" khi vỏ app đã nằm trong cache; bài học nằm trong IndexedDB
+  state.shellReady = true;
+  state.offlineReady = !!state.lessonsReady;
   paintBar();
 }
 
@@ -124,11 +183,11 @@ async function setupSW() {
 if (/\/teacher\/?$/.test(location.pathname)) history.replaceState(null, '', location.pathname.replace(/teacher\/?$/, '') + '#/giao-vien');
 
 (async () => {
-  setupSW().catch((e) => console.warn('Service worker:', e.message));
-  try {
-    await seedSamples();
-    navigator.storage?.persist?.().catch(() => {});  // xin trình duyệt đừng tự xóa bài khi đầy bộ nhớ
-  } catch (e) { console.error(e); toast('Chưa nạp được bài mẫu. Nhờ giáo viên nạp gói qua USB.', 'bad'); }
+  // Hiện màn hình trước, tải bài sau: mạng yếu vẫn vào được ngay.
+  state.loading = true;
   try { await loadLessons(); } catch (e) { toast('Máy không cho lưu dữ liệu. Hãy tắt chế độ ẩn danh.', 'bad'); }
   await render();
+  setupSW().catch((e) => console.warn('Service worker:', e.message));
+  navigator.storage?.persist?.().catch(() => {});  // xin trình duyệt đừng tự xóa bài khi đầy bộ nhớ
+  keepSeeding();
 })();
