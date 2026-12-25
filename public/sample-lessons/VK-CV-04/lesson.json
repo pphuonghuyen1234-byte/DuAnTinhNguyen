@@ -1,0 +1,693 @@
+{
+  "schema_version": "1.0",
+  "bundle_id": "VK-CV-04",
+  "subject_id": "vui-kham-pha",
+  "subject": "Vui khám phá",
+  "kind": "game",
+  "game": "nuoc",
+  "play": "Tìm dưới nước",
+  "guide": "Chạm vào thẻ để nghe tên",
+  "rounds": 6,
+  "title": "Dưới nước",
+  "order": 2.3,
+  "cover": "images/ca-heo.webp",
+  "grade": "1-2",
+  "objectives": [
+    "Nhận ra và gọi tên 10 con vật sống dưới nước"
+  ],
+  "estimated_minutes": 5,
+  "vocabulary": [
+    {
+      "id": "ca-voi",
+      "word": "con cá voi",
+      "meaning": "con cá voi",
+      "image": "images/ca-voi.webp",
+      "audio": "audio/ca-voi.mp3",
+      "bg": "#FFE3A8"
+    },
+    {
+      "id": "ca-heo",
+      "word": "con cá heo",
+      "meaning": "con cá heo",
+      "image": "images/ca-heo.webp",
+      "audio": "audio/ca-heo.mp3",
+      "bg": "#F8D5DC"
+    },
+    {
+      "id": "ca-map",
+      "word": "con cá mập",
+      "meaning": "con cá mập",
+      "image": "images/ca-map.webp",
+      "audio": "audio/ca-map.mp3",
+      "bg": "#CDEBE2"
+    },
+    {
+      "id": "ca-ngua",
+      "word": "con cá ngựa",
+      "meaning": "con cá ngựa",
+      "image": "images/ca-ngua.webp",
+      "audio": "audio/ca-ngua.mp3",
+      "bg": "#CFE6F5"
+    },
+    {
+      "id": "ca-noc",
+      "word": "con cá nóc",
+      "meaning": "con cá nóc",
+      "image": "images/ca-noc.webp",
+      "audio": "audio/ca-noc.mp3",
+      "bg": "#E3DAF1"
+    },
+    {
+      "id": "bach-tuoc",
+      "word": "con bạch tuộc",
+      "meaning": "con bạch tuộc",
+      "image": "images/bach-tuoc.webp",
+      "audio": "audio/bach-tuoc.mp3",
+      "bg": "#E9EDC3"
+    },
+    {
+      "id": "con-muc",
+      "word": "con mực",
+      "meaning": "con mực",
+      "image": "images/con-muc.webp",
+      "audio": "audio/con-muc.mp3",
+      "bg": "#D9EBC9"
+    },
+    {
+      "id": "con-cua",
+      "word": "con cua",
+      "meaning": "con cua",
+      "image": "images/con-cua.webp",
+      "audio": "audio/con-cua.mp3",
+      "bg": "#FCDCC4"
+    },
+    {
+      "id": "tom-hum",
+      "word": "con tôm hùm",
+      "meaning": "con tôm hùm",
+      "image": "images/tom-hum.webp",
+      "audio": "audio/tom-hum.mp3",
+      "bg": "#FFE3A8"
+    },
+    {
+      "id": "rua-bien",
+      "word": "con rùa biển",
+      "meaning": "con rùa biển",
+      "image": "images/rua-bien.webp",
+      "audio": "audio/rua-bien.mp3",
+      "bg": "#F8D5DC"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q-ca-voi",
+      "prompt": "Con cá voi ở đâu nhỉ?",
+      "options": [
+        {
+          "id": "ca-voi",
+          "text": "con cá voi"
+        },
+        {
+          "id": "ca-heo",
+          "text": "con cá heo"
+        },
+        {
+          "id": "ca-map",
+          "text": "con cá mập"
+        },
+        {
+          "id": "ca-ngua",
+          "text": "con cá ngựa"
+        },
+        {
+          "id": "ca-noc",
+          "text": "con cá nóc"
+        },
+        {
+          "id": "bach-tuoc",
+          "text": "con bạch tuộc"
+        },
+        {
+          "id": "con-muc",
+          "text": "con mực"
+        },
+        {
+          "id": "con-cua",
+          "text": "con cua"
+        },
+        {
+          "id": "tom-hum",
+          "text": "con tôm hùm"
+        },
+        {
+          "id": "rua-bien",
+          "text": "con rùa biển"
+        }
+      ],
+      "correct": "ca-voi",
+      "explain_wrong": {
+        "ca-heo": "Đây là con cá heo. Con cá voi ở đâu nhỉ?",
+        "ca-map": "Đây là con cá mập. Con cá voi ở đâu nhỉ?",
+        "ca-ngua": "Đây là con cá ngựa. Con cá voi ở đâu nhỉ?",
+        "ca-noc": "Đây là con cá nóc. Con cá voi ở đâu nhỉ?",
+        "bach-tuoc": "Đây là con bạch tuộc. Con cá voi ở đâu nhỉ?",
+        "con-muc": "Đây là con mực. Con cá voi ở đâu nhỉ?",
+        "con-cua": "Đây là con cua. Con cá voi ở đâu nhỉ?",
+        "tom-hum": "Đây là con tôm hùm. Con cá voi ở đâu nhỉ?",
+        "rua-bien": "Đây là con rùa biển. Con cá voi ở đâu nhỉ?"
+      },
+      "audio": "audio/ca-voi_hoi.mp3"
+    },
+    {
+      "id": "q-ca-heo",
+      "prompt": "Con cá heo ở đâu nhỉ?",
+      "options": [
+        {
+          "id": "ca-voi",
+          "text": "con cá voi"
+        },
+        {
+          "id": "ca-heo",
+          "text": "con cá heo"
+        },
+        {
+          "id": "ca-map",
+          "text": "con cá mập"
+        },
+        {
+          "id": "ca-ngua",
+          "text": "con cá ngựa"
+        },
+        {
+          "id": "ca-noc",
+          "text": "con cá nóc"
+        },
+        {
+          "id": "bach-tuoc",
+          "text": "con bạch tuộc"
+        },
+        {
+          "id": "con-muc",
+          "text": "con mực"
+        },
+        {
+          "id": "con-cua",
+          "text": "con cua"
+        },
+        {
+          "id": "tom-hum",
+          "text": "con tôm hùm"
+        },
+        {
+          "id": "rua-bien",
+          "text": "con rùa biển"
+        }
+      ],
+      "correct": "ca-heo",
+      "explain_wrong": {
+        "ca-voi": "Đây là con cá voi. Con cá heo ở đâu nhỉ?",
+        "ca-map": "Đây là con cá mập. Con cá heo ở đâu nhỉ?",
+        "ca-ngua": "Đây là con cá ngựa. Con cá heo ở đâu nhỉ?",
+        "ca-noc": "Đây là con cá nóc. Con cá heo ở đâu nhỉ?",
+        "bach-tuoc": "Đây là con bạch tuộc. Con cá heo ở đâu nhỉ?",
+        "con-muc": "Đây là con mực. Con cá heo ở đâu nhỉ?",
+        "con-cua": "Đây là con cua. Con cá heo ở đâu nhỉ?",
+        "tom-hum": "Đây là con tôm hùm. Con cá heo ở đâu nhỉ?",
+        "rua-bien": "Đây là con rùa biển. Con cá heo ở đâu nhỉ?"
+      },
+      "audio": "audio/ca-heo_hoi.mp3"
+    },
+    {
+      "id": "q-ca-map",
+      "prompt": "Con cá mập ở đâu nhỉ?",
+      "options": [
+        {
+          "id": "ca-voi",
+          "text": "con cá voi"
+        },
+        {
+          "id": "ca-heo",
+          "text": "con cá heo"
+        },
+        {
+          "id": "ca-map",
+          "text": "con cá mập"
+        },
+        {
+          "id": "ca-ngua",
+          "text": "con cá ngựa"
+        },
+        {
+          "id": "ca-noc",
+          "text": "con cá nóc"
+        },
+        {
+          "id": "bach-tuoc",
+          "text": "con bạch tuộc"
+        },
+        {
+          "id": "con-muc",
+          "text": "con mực"
+        },
+        {
+          "id": "con-cua",
+          "text": "con cua"
+        },
+        {
+          "id": "tom-hum",
+          "text": "con tôm hùm"
+        },
+        {
+          "id": "rua-bien",
+          "text": "con rùa biển"
+        }
+      ],
+      "correct": "ca-map",
+      "explain_wrong": {
+        "ca-voi": "Đây là con cá voi. Con cá mập ở đâu nhỉ?",
+        "ca-heo": "Đây là con cá heo. Con cá mập ở đâu nhỉ?",
+        "ca-ngua": "Đây là con cá ngựa. Con cá mập ở đâu nhỉ?",
+        "ca-noc": "Đây là con cá nóc. Con cá mập ở đâu nhỉ?",
+        "bach-tuoc": "Đây là con bạch tuộc. Con cá mập ở đâu nhỉ?",
+        "con-muc": "Đây là con mực. Con cá mập ở đâu nhỉ?",
+        "con-cua": "Đây là con cua. Con cá mập ở đâu nhỉ?",
+        "tom-hum": "Đây là con tôm hùm. Con cá mập ở đâu nhỉ?",
+        "rua-bien": "Đây là con rùa biển. Con cá mập ở đâu nhỉ?"
+      },
+      "audio": "audio/ca-map_hoi.mp3"
+    },
+    {
+      "id": "q-ca-ngua",
+      "prompt": "Con cá ngựa ở đâu nhỉ?",
+      "options": [
+        {
+          "id": "ca-voi",
+          "text": "con cá voi"
+        },
+        {
+          "id": "ca-heo",
+          "text": "con cá heo"
+        },
+        {
+          "id": "ca-map",
+          "text": "con cá mập"
+        },
+        {
+          "id": "ca-ngua",
+          "text": "con cá ngựa"
+        },
+        {
+          "id": "ca-noc",
+          "text": "con cá nóc"
+        },
+        {
+          "id": "bach-tuoc",
+          "text": "con bạch tuộc"
+        },
+        {
+          "id": "con-muc",
+          "text": "con mực"
+        },
+        {
+          "id": "con-cua",
+          "text": "con cua"
+        },
+        {
+          "id": "tom-hum",
+          "text": "con tôm hùm"
+        },
+        {
+          "id": "rua-bien",
+          "text": "con rùa biển"
+        }
+      ],
+      "correct": "ca-ngua",
+      "explain_wrong": {
+        "ca-voi": "Đây là con cá voi. Con cá ngựa ở đâu nhỉ?",
+        "ca-heo": "Đây là con cá heo. Con cá ngựa ở đâu nhỉ?",
+        "ca-map": "Đây là con cá mập. Con cá ngựa ở đâu nhỉ?",
+        "ca-noc": "Đây là con cá nóc. Con cá ngựa ở đâu nhỉ?",
+        "bach-tuoc": "Đây là con bạch tuộc. Con cá ngựa ở đâu nhỉ?",
+        "con-muc": "Đây là con mực. Con cá ngựa ở đâu nhỉ?",
+        "con-cua": "Đây là con cua. Con cá ngựa ở đâu nhỉ?",
+        "tom-hum": "Đây là con tôm hùm. Con cá ngựa ở đâu nhỉ?",
+        "rua-bien": "Đây là con rùa biển. Con cá ngựa ở đâu nhỉ?"
+      },
+      "audio": "audio/ca-ngua_hoi.mp3"
+    },
+    {
+      "id": "q-ca-noc",
+      "prompt": "Con cá nóc ở đâu nhỉ?",
+      "options": [
+        {
+          "id": "ca-voi",
+          "text": "con cá voi"
+        },
+        {
+          "id": "ca-heo",
+          "text": "con cá heo"
+        },
+        {
+          "id": "ca-map",
+          "text": "con cá mập"
+        },
+        {
+          "id": "ca-ngua",
+          "text": "con cá ngựa"
+        },
+        {
+          "id": "ca-noc",
+          "text": "con cá nóc"
+        },
+        {
+          "id": "bach-tuoc",
+          "text": "con bạch tuộc"
+        },
+        {
+          "id": "con-muc",
+          "text": "con mực"
+        },
+        {
+          "id": "con-cua",
+          "text": "con cua"
+        },
+        {
+          "id": "tom-hum",
+          "text": "con tôm hùm"
+        },
+        {
+          "id": "rua-bien",
+          "text": "con rùa biển"
+        }
+      ],
+      "correct": "ca-noc",
+      "explain_wrong": {
+        "ca-voi": "Đây là con cá voi. Con cá nóc ở đâu nhỉ?",
+        "ca-heo": "Đây là con cá heo. Con cá nóc ở đâu nhỉ?",
+        "ca-map": "Đây là con cá mập. Con cá nóc ở đâu nhỉ?",
+        "ca-ngua": "Đây là con cá ngựa. Con cá nóc ở đâu nhỉ?",
+        "bach-tuoc": "Đây là con bạch tuộc. Con cá nóc ở đâu nhỉ?",
+        "con-muc": "Đây là con mực. Con cá nóc ở đâu nhỉ?",
+        "con-cua": "Đây là con cua. Con cá nóc ở đâu nhỉ?",
+        "tom-hum": "Đây là con tôm hùm. Con cá nóc ở đâu nhỉ?",
+        "rua-bien": "Đây là con rùa biển. Con cá nóc ở đâu nhỉ?"
+      },
+      "audio": "audio/ca-noc_hoi.mp3"
+    },
+    {
+      "id": "q-bach-tuoc",
+      "prompt": "Con bạch tuộc ở đâu nhỉ?",
+      "options": [
+        {
+          "id": "ca-voi",
+          "text": "con cá voi"
+        },
+        {
+          "id": "ca-heo",
+          "text": "con cá heo"
+        },
+        {
+          "id": "ca-map",
+          "text": "con cá mập"
+        },
+        {
+          "id": "ca-ngua",
+          "text": "con cá ngựa"
+        },
+        {
+          "id": "ca-noc",
+          "text": "con cá nóc"
+        },
+        {
+          "id": "bach-tuoc",
+          "text": "con bạch tuộc"
+        },
+        {
+          "id": "con-muc",
+          "text": "con mực"
+        },
+        {
+          "id": "con-cua",
+          "text": "con cua"
+        },
+        {
+          "id": "tom-hum",
+          "text": "con tôm hùm"
+        },
+        {
+          "id": "rua-bien",
+          "text": "con rùa biển"
+        }
+      ],
+      "correct": "bach-tuoc",
+      "explain_wrong": {
+        "ca-voi": "Đây là con cá voi. Con bạch tuộc ở đâu nhỉ?",
+        "ca-heo": "Đây là con cá heo. Con bạch tuộc ở đâu nhỉ?",
+        "ca-map": "Đây là con cá mập. Con bạch tuộc ở đâu nhỉ?",
+        "ca-ngua": "Đây là con cá ngựa. Con bạch tuộc ở đâu nhỉ?",
+        "ca-noc": "Đây là con cá nóc. Con bạch tuộc ở đâu nhỉ?",
+        "con-muc": "Đây là con mực. Con bạch tuộc ở đâu nhỉ?",
+        "con-cua": "Đây là con cua. Con bạch tuộc ở đâu nhỉ?",
+        "tom-hum": "Đây là con tôm hùm. Con bạch tuộc ở đâu nhỉ?",
+        "rua-bien": "Đây là con rùa biển. Con bạch tuộc ở đâu nhỉ?"
+      },
+      "audio": "audio/bach-tuoc_hoi.mp3"
+    },
+    {
+      "id": "q-con-muc",
+      "prompt": "Con mực ở đâu nhỉ?",
+      "options": [
+        {
+          "id": "ca-voi",
+          "text": "con cá voi"
+        },
+        {
+          "id": "ca-heo",
+          "text": "con cá heo"
+        },
+        {
+          "id": "ca-map",
+          "text": "con cá mập"
+        },
+        {
+          "id": "ca-ngua",
+          "text": "con cá ngựa"
+        },
+        {
+          "id": "ca-noc",
+          "text": "con cá nóc"
+        },
+        {
+          "id": "bach-tuoc",
+          "text": "con bạch tuộc"
+        },
+        {
+          "id": "con-muc",
+          "text": "con mực"
+        },
+        {
+          "id": "con-cua",
+          "text": "con cua"
+        },
+        {
+          "id": "tom-hum",
+          "text": "con tôm hùm"
+        },
+        {
+          "id": "rua-bien",
+          "text": "con rùa biển"
+        }
+      ],
+      "correct": "con-muc",
+      "explain_wrong": {
+        "ca-voi": "Đây là con cá voi. Con mực ở đâu nhỉ?",
+        "ca-heo": "Đây là con cá heo. Con mực ở đâu nhỉ?",
+        "ca-map": "Đây là con cá mập. Con mực ở đâu nhỉ?",
+        "ca-ngua": "Đây là con cá ngựa. Con mực ở đâu nhỉ?",
+        "ca-noc": "Đây là con cá nóc. Con mực ở đâu nhỉ?",
+        "bach-tuoc": "Đây là con bạch tuộc. Con mực ở đâu nhỉ?",
+        "con-cua": "Đây là con cua. Con mực ở đâu nhỉ?",
+        "tom-hum": "Đây là con tôm hùm. Con mực ở đâu nhỉ?",
+        "rua-bien": "Đây là con rùa biển. Con mực ở đâu nhỉ?"
+      },
+      "audio": "audio/con-muc_hoi.mp3"
+    },
+    {
+      "id": "q-con-cua",
+      "prompt": "Con cua ở đâu nhỉ?",
+      "options": [
+        {
+          "id": "ca-voi",
+          "text": "con cá voi"
+        },
+        {
+          "id": "ca-heo",
+          "text": "con cá heo"
+        },
+        {
+          "id": "ca-map",
+          "text": "con cá mập"
+        },
+        {
+          "id": "ca-ngua",
+          "text": "con cá ngựa"
+        },
+        {
+          "id": "ca-noc",
+          "text": "con cá nóc"
+        },
+        {
+          "id": "bach-tuoc",
+          "text": "con bạch tuộc"
+        },
+        {
+          "id": "con-muc",
+          "text": "con mực"
+        },
+        {
+          "id": "con-cua",
+          "text": "con cua"
+        },
+        {
+          "id": "tom-hum",
+          "text": "con tôm hùm"
+        },
+        {
+          "id": "rua-bien",
+          "text": "con rùa biển"
+        }
+      ],
+      "correct": "con-cua",
+      "explain_wrong": {
+        "ca-voi": "Đây là con cá voi. Con cua ở đâu nhỉ?",
+        "ca-heo": "Đây là con cá heo. Con cua ở đâu nhỉ?",
+        "ca-map": "Đây là con cá mập. Con cua ở đâu nhỉ?",
+        "ca-ngua": "Đây là con cá ngựa. Con cua ở đâu nhỉ?",
+        "ca-noc": "Đây là con cá nóc. Con cua ở đâu nhỉ?",
+        "bach-tuoc": "Đây là con bạch tuộc. Con cua ở đâu nhỉ?",
+        "con-muc": "Đây là con mực. Con cua ở đâu nhỉ?",
+        "tom-hum": "Đây là con tôm hùm. Con cua ở đâu nhỉ?",
+        "rua-bien": "Đây là con rùa biển. Con cua ở đâu nhỉ?"
+      },
+      "audio": "audio/con-cua_hoi.mp3"
+    },
+    {
+      "id": "q-tom-hum",
+      "prompt": "Con tôm hùm ở đâu nhỉ?",
+      "options": [
+        {
+          "id": "ca-voi",
+          "text": "con cá voi"
+        },
+        {
+          "id": "ca-heo",
+          "text": "con cá heo"
+        },
+        {
+          "id": "ca-map",
+          "text": "con cá mập"
+        },
+        {
+          "id": "ca-ngua",
+          "text": "con cá ngựa"
+        },
+        {
+          "id": "ca-noc",
+          "text": "con cá nóc"
+        },
+        {
+          "id": "bach-tuoc",
+          "text": "con bạch tuộc"
+        },
+        {
+          "id": "con-muc",
+          "text": "con mực"
+        },
+        {
+          "id": "con-cua",
+          "text": "con cua"
+        },
+        {
+          "id": "tom-hum",
+          "text": "con tôm hùm"
+        },
+        {
+          "id": "rua-bien",
+          "text": "con rùa biển"
+        }
+      ],
+      "correct": "tom-hum",
+      "explain_wrong": {
+        "ca-voi": "Đây là con cá voi. Con tôm hùm ở đâu nhỉ?",
+        "ca-heo": "Đây là con cá heo. Con tôm hùm ở đâu nhỉ?",
+        "ca-map": "Đây là con cá mập. Con tôm hùm ở đâu nhỉ?",
+        "ca-ngua": "Đây là con cá ngựa. Con tôm hùm ở đâu nhỉ?",
+        "ca-noc": "Đây là con cá nóc. Con tôm hùm ở đâu nhỉ?",
+        "bach-tuoc": "Đây là con bạch tuộc. Con tôm hùm ở đâu nhỉ?",
+        "con-muc": "Đây là con mực. Con tôm hùm ở đâu nhỉ?",
+        "con-cua": "Đây là con cua. Con tôm hùm ở đâu nhỉ?",
+        "rua-bien": "Đây là con rùa biển. Con tôm hùm ở đâu nhỉ?"
+      },
+      "audio": "audio/tom-hum_hoi.mp3"
+    },
+    {
+      "id": "q-rua-bien",
+      "prompt": "Con rùa biển ở đâu nhỉ?",
+      "options": [
+        {
+          "id": "ca-voi",
+          "text": "con cá voi"
+        },
+        {
+          "id": "ca-heo",
+          "text": "con cá heo"
+        },
+        {
+          "id": "ca-map",
+          "text": "con cá mập"
+        },
+        {
+          "id": "ca-ngua",
+          "text": "con cá ngựa"
+        },
+        {
+          "id": "ca-noc",
+          "text": "con cá nóc"
+        },
+        {
+          "id": "bach-tuoc",
+          "text": "con bạch tuộc"
+        },
+        {
+          "id": "con-muc",
+          "text": "con mực"
+        },
+        {
+          "id": "con-cua",
+          "text": "con cua"
+        },
+        {
+          "id": "tom-hum",
+          "text": "con tôm hùm"
+        },
+        {
+          "id": "rua-bien",
+          "text": "con rùa biển"
+        }
+      ],
+      "correct": "rua-bien",
+      "explain_wrong": {
+        "ca-voi": "Đây là con cá voi. Con rùa biển ở đâu nhỉ?",
+        "ca-heo": "Đây là con cá heo. Con rùa biển ở đâu nhỉ?",
+        "ca-map": "Đây là con cá mập. Con rùa biển ở đâu nhỉ?",
+        "ca-ngua": "Đây là con cá ngựa. Con rùa biển ở đâu nhỉ?",
+        "ca-noc": "Đây là con cá nóc. Con rùa biển ở đâu nhỉ?",
+        "bach-tuoc": "Đây là con bạch tuộc. Con rùa biển ở đâu nhỉ?",
+        "con-muc": "Đây là con mực. Con rùa biển ở đâu nhỉ?",
+        "con-cua": "Đây là con cua. Con rùa biển ở đâu nhỉ?",
+        "tom-hum": "Đây là con tôm hùm. Con rùa biển ở đâu nhỉ?"
+      },
+      "audio": "audio/rua-bien_hoi.mp3"
+    }
+  ]
+}

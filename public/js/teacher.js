@@ -161,7 +161,7 @@ async function paneReport(el, alive) {
 
 /* ---------- Dữ liệu và bảo vệ trẻ em ---------- */
 async function paneData(el, alive) {
-  const ses = (await db.all('sessions')).filter((s) => !s.demo), cards = (await db.meta('cards')) || 12, pin = await db.meta('pin');
+  const ses = (await db.all('sessions')).filter((s) => !s.demo), pin = await db.meta('pin');
   const prog = await db.all('progress');
   const codes = [...new Set([...roster().students.map((s) => s.id), ...[...ses, ...prog].map((s) => s.student)])];
   if (!alive()) return;
@@ -170,7 +170,7 @@ async function paneData(el, alive) {
       ${codes.length ? `<label class="field">Học sinh<select id="code">${codes.map((c) => `<option value="${esc(c)}">${esc(nameOf(c))}</option>`).join('')}</select></label><button class="btn danger" id="erase">Xóa toàn bộ dữ liệu</button>` : '<p class="hint">Chưa có dữ liệu học sinh trong máy này.</p>'}
       <details><summary>Mã không có trong danh sách?</summary><p>Mã có thể nằm ở máy khác. Nhập mã để đánh dấu xóa, dấu này sẽ gửi tới các máy khi đồng bộ LAN.</p><button class="btn small ghost" id="erase2">Nhập mã</button></details></div>
     <div class="card"><h2>Sao lưu</h2><p>File JSON có tên gọi, nhân vật và kết quả của các em. Cất cẩn thận, không gửi lên nhóm chung.</p><div class="row"><button class="btn primary" id="exp">Export JSON</button><label class="btn ghost file">Import JSON<input type="file" id="imp" accept=".json,application/json"></label></div><p class="hint">Nhập cùng một file nhiều lần không bị trùng. Em đã xóa sẽ không quay lại. Nhớ xóa cả file sao lưu cũ có mã đó.</p></div>
-    <div class="card"><h2>Học thử và phiên học</h2><label class="field">Số thẻ học thử trên máy này<select id="cards">${[12, 24, 36, 48].map((n) => `<option ${n === cards ? 'selected' : ''}>${n}</option>`).join('')}</select></label><p class="hint">Trên 12 thẻ sẽ chia theo nhóm màu.</p>
+    <div class="card"><h2>Học thử và phiên học</h2>
       ${prog.length ? `<label class="field">Cho học lại từ đầu<select id="rs">${prog.map((p) => `<option value="${esc(p.student)}|${esc(p.bundle_id)}">${esc(nameOf(p.student))}, ${esc(p.bundle_id)}</option>`).join('')}</select></label><button class="btn ghost" id="reset">Đặt lại phiên</button>` : '<p class="hint">Không có phiên học dở nào.</p>'}</div>
     <div class="card"><h2>Mã PIN của cổng này</h2><p>${pin ? 'Đang bật. Học sinh cần mã PIN mới vào được đây.' : 'Chưa đặt. Học sinh có thể mở cổng này trên máy dùng chung.'}</p><div class="row"><button class="btn ${pin ? 'ghost' : 'primary'}" id="setpin">${pin ? 'Đổi mã PIN' : 'Đặt mã PIN'}</button>${pin ? '<button class="btn ghost" id="nopin">Tắt mã PIN</button>' : ''}</div><p class="hint">PIN chỉ ngăn bấm nhầm, không mã hóa dữ liệu.</p></div></div>`;
   const again = () => paneData(el, alive);
@@ -195,7 +195,6 @@ async function paneData(el, alive) {
       toast(`Đã nhập ${r.sessions} lượt học, ${r.attempts} câu trả lời${r.skipped ? `, bỏ qua ${r.skipped} bản ghi` : ''}.`); again();
     } catch (x) { toast(x.message, 'bad'); }
   };
-  $('#cards').onchange = async (e) => { await db.setMeta('cards', +e.target.value); toast('Đã đổi số thẻ.'); };
   if ($('#reset')) $('#reset').onclick = async () => { const [s, b] = $('#rs').value.split('|'); await db.clearProgress(s, b); toast(`${s} sẽ học lại từ đầu.`); again(); };
   $('#setpin').onclick = async () => {
     const p = await ask({ title: 'Đặt mã PIN', body: 'Dùng 4 đến 8 chữ số. Nếu quên, phải xóa dữ liệu trang web trong trình duyệt, nên hãy sao lưu trước.', ok: 'Lưu', input: { label: 'Mã PIN mới', mode: 'numeric' } });

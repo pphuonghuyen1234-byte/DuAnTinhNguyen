@@ -1,6 +1,6 @@
 // Danh sách lớp: tên gọi và nhân vật của từng em. Lưu trong máy (meta "roster"), tách khỏi kết quả học.
 import * as db from './db.js';
-import { ANIMALS, GUEST, DUNG, nextAnimal } from './animals.js';
+import { ANIMALS, DUNG, nextAnimal } from './animals.js';
 import { sha256js } from './util.js';
 
 let R = { classes: [], students: [], cur: '' };
@@ -40,7 +40,7 @@ export const currentClass = () => R.classes.find((c) => c.id === R.cur) || R.cla
 export function animalOf(id) {
   const s = find(id);
   if (s) return ANIMALS[s.avatar];
-  return /^HS-\d{2}$/.test(id) ? GUEST[(parseInt(id.slice(3), 10) - 1) % 12] : ANIMALS[0];
+  return /^HS-\d{2}$/.test(id) ? ANIMALS[parseInt(id.slice(3), 10) - 1] || ANIMALS[0] : ANIMALS[0];
 }
 export function nameOf(id) {
   const s = find(id);

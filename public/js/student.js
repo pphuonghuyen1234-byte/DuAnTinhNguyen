@@ -2,7 +2,7 @@
 import { $, $$, esc, uid, toast } from './util.js';
 import * as db from './db.js';
 import * as audio from './audio.js';
-import { GUEST } from './animals.js';
+import { ANIMALS, DUNG, MUC } from './animals.js';
 import { animalOf, roster } from './roster.js';
 import { state, go, paintBar, keepAwake, dots } from './app.js';
 import { topline, hello, names } from './door.js';
@@ -12,7 +12,6 @@ import { reckon, NEED, RUN } from './rewards.js';
 import { fireworks, clearFireworks } from './fireworks.js';
 import { isGame, intro, pickRound, round } from './game.js';
 
-export const GROUPS = ['Xanh', 'Vàng', 'Đỏ', 'Tím'];
 export const codeOf = (i) => 'HS-' + String(i + 1).padStart(2, '0');
 
 const ICON = {
@@ -98,18 +97,15 @@ let group = 0;
 export async function guest(main, alive, quiet, atHome = !roster().students.length) {
   if (quiet && !$('.note', main)) return;   // trang thẻ không phụ thuộc bài học, khỏi vẽ lại
   if (state.student) await leaveStudent(false);
-  const cards = (await db.meta('cards')) || 12, groups = cards / 12;
-  if (group >= groups) group = 0;
   if (!alive()) return;
   main.innerHTML = `<section class="home">${atHome ? hello('Em là bạn nào?') : topline('#/')}
     <h1>Em chọn thẻ của mình</h1><p class="lead">Lần sau em vẫn chọn đúng thẻ này nhé!</p>
-        ${groups > 1 ? `<div class="tabs center" role="group" aria-label="Nhóm thẻ">${GROUPS.slice(0, groups).map((g, i) => `<button class="tab g${i}" aria-pressed="${i === group}" data-g="${i}">Nhóm ${g}</button>`).join('')}</div>` : ''}
-    <div class="animals g${group}">${GUEST.map((a, i) => `<button class="animal" data-code="${codeOf(group * 12 + i)}"><span class="pic">${a.svg}</span><b>${esc(a.name)}</b><small>${+codeOf(group * 12 + i).slice(3)}</small></button>`).join('')}</div>
+    ${MUC.map((m, k) => `<h2 class="grp">${m}</h2><div class="animals">${DUNG.filter((i) => ANIMALS[i].muc === k).map((i) => `<button class="animal" data-code="${codeOf(i)}" data-i="${i}"><span class="pic">${ANIMALS[i].svg}</span><b>${esc(ANIMALS[i].name)}</b></button>`).join('')}</div>`).join('')}
     ${state.lessons.length ? '' : state.loading ? '<p class="note">Đang tải bài học…</p>' : '<p class="note bad">Máy chưa có bài học. Nhờ thầy cô mở Cổng giáo viên để nạp bài.</p>'}
     ${atHome ? '<nav class="foot"><a href="#/gioi-thieu">Về Bản Sáng</a></nav>' : ''}
   </section>`;
-  $$('.animal', main).forEach((b, i) => {
-    $('.pic', b).style.background = GUEST[i].bg;
+  $$('.animal', main).forEach((b) => {
+    $('.pic', b).style.background = ANIMALS[b.dataset.i].bg;
     b.onclick = async () => {
       if (!state.lessons.length) return toast(state.loading ? 'Bài đang tải, em chờ một chút nhé.' : 'Máy chưa có bài học. Nhờ thầy cô nạp bài.', state.loading ? '' : 'bad');
       state.student = b.dataset.code;
@@ -117,7 +113,6 @@ export async function guest(main, alive, quiet, atHome = !roster().students.leng
       go('#/chon-bai');
     };
   });
-  $$('.tab', main).forEach((b) => { b.onclick = () => { group = +b.dataset.g; guest(main, alive, false, atHome); }; });
 }
 
 /* ---------- Trang đầu: lời chào và thẻ tên, bấm tên mình rồi mới vào học ---------- */

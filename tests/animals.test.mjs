@@ -20,3 +20,12 @@ test('lớp đông hơn thì vẫn không trùng hình cho tới khi hết bộ'
 test('chia đều bốn mục', () => { const c = [0, 0, 0, 0]; lop(24, 3).forEach((i) => c[ANIMALS[i].muc]++); assert.ok(Math.max(...c) - Math.min(...c) <= 1, c.join()); });
 test('không tự gán con vật chỉ để trong kho', () => { for (const i of lop(120)) assert.ok(!ANIMALS[i].kho); });
 test('đổi con vật thì ra con khác, chưa bạn nào dùng', () => { const u = lop(30), ban = u.slice(1), moi = nextAnimal(ban, DUNG.indexOf(u[0]) + 1, u[0]); assert.notEqual(moi, u[0]); assert.ok(!ban.includes(moi)); });
+test('ba bài con vật: đủ hình, đủ tiếng, không trùng tên', async () => {
+  const { readFile } = await import('node:fs/promises');
+  for (const id of ['VK-CV-02', 'VK-CV-03', 'VK-CV-04']) {
+    const d = new URL(`../public/sample-lessons/${id}/`, import.meta.url), L = JSON.parse(await readFile(new URL('lesson.json', d), 'utf8'));
+    assert.equal(new Set(L.vocabulary.map((v) => v.word)).size, L.vocabulary.length); assert.equal(L.questions.length, L.vocabulary.length);
+    for (const v of L.vocabulary) for (const f of [v.image, v.audio]) assert.ok(existsSync(new URL(f, d)), f);
+    for (const q of L.questions) { assert.ok(existsSync(new URL(q.audio, d))); assert.ok(q.prompt.toLowerCase().startsWith(L.vocabulary.find((v) => v.id === q.correct).word)); }
+  }
+});

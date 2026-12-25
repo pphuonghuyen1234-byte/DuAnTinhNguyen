@@ -1,0 +1,479 @@
+{
+  "schema_version": "1.0",
+  "bundle_id": "VK-CV-03",
+  "subject_id": "vui-kham-pha",
+  "subject": "Vui khám phá",
+  "kind": "game",
+  "game": "troi",
+  "play": "Tìm trên trời",
+  "guide": "Chạm vào thẻ để nghe tên",
+  "rounds": 6,
+  "title": "Trên trời",
+  "order": 2.2,
+  "cover": "images/dai-bang.webp",
+  "grade": "1-2",
+  "objectives": [
+    "Nhận ra và gọi tên 8 con vật biết bay"
+  ],
+  "estimated_minutes": 5,
+  "vocabulary": [
+    {
+      "id": "dai-bang",
+      "word": "con đại bàng",
+      "meaning": "con đại bàng",
+      "image": "images/dai-bang.webp",
+      "audio": "audio/dai-bang.mp3",
+      "bg": "#FFE3A8"
+    },
+    {
+      "id": "cu-meo",
+      "word": "con cú mèo",
+      "meaning": "con cú mèo",
+      "image": "images/cu-meo.webp",
+      "audio": "audio/cu-meo.mp3",
+      "bg": "#F8D5DC"
+    },
+    {
+      "id": "con-qua",
+      "word": "con quạ",
+      "meaning": "con quạ",
+      "image": "images/con-qua.webp",
+      "audio": "audio/con-qua.mp3",
+      "bg": "#CDEBE2"
+    },
+    {
+      "id": "bo-nong",
+      "word": "con bồ nông",
+      "meaning": "con bồ nông",
+      "image": "images/bo-nong.webp",
+      "audio": "audio/bo-nong.mp3",
+      "bg": "#CFE6F5"
+    },
+    {
+      "id": "con-doi",
+      "word": "con dơi",
+      "meaning": "con dơi",
+      "image": "images/con-doi.webp",
+      "audio": "audio/con-doi.mp3",
+      "bg": "#E3DAF1"
+    },
+    {
+      "id": "con-ong",
+      "word": "con ong",
+      "meaning": "con ong",
+      "image": "images/con-ong.webp",
+      "audio": "audio/con-ong.mp3",
+      "bg": "#E9EDC3"
+    },
+    {
+      "id": "con-buom",
+      "word": "con bướm",
+      "meaning": "con bướm",
+      "image": "images/con-buom.webp",
+      "audio": "audio/con-buom.mp3",
+      "bg": "#D9EBC9"
+    },
+    {
+      "id": "chuon-chuon",
+      "word": "con chuồn chuồn",
+      "meaning": "con chuồn chuồn",
+      "image": "images/chuon-chuon.webp",
+      "audio": "audio/chuon-chuon.mp3",
+      "bg": "#FCDCC4"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q-dai-bang",
+      "prompt": "Con đại bàng ở đâu nhỉ?",
+      "options": [
+        {
+          "id": "dai-bang",
+          "text": "con đại bàng"
+        },
+        {
+          "id": "cu-meo",
+          "text": "con cú mèo"
+        },
+        {
+          "id": "con-qua",
+          "text": "con quạ"
+        },
+        {
+          "id": "bo-nong",
+          "text": "con bồ nông"
+        },
+        {
+          "id": "con-doi",
+          "text": "con dơi"
+        },
+        {
+          "id": "con-ong",
+          "text": "con ong"
+        },
+        {
+          "id": "con-buom",
+          "text": "con bướm"
+        },
+        {
+          "id": "chuon-chuon",
+          "text": "con chuồn chuồn"
+        }
+      ],
+      "correct": "dai-bang",
+      "explain_wrong": {
+        "cu-meo": "Đây là con cú mèo. Con đại bàng ở đâu nhỉ?",
+        "con-qua": "Đây là con quạ. Con đại bàng ở đâu nhỉ?",
+        "bo-nong": "Đây là con bồ nông. Con đại bàng ở đâu nhỉ?",
+        "con-doi": "Đây là con dơi. Con đại bàng ở đâu nhỉ?",
+        "con-ong": "Đây là con ong. Con đại bàng ở đâu nhỉ?",
+        "con-buom": "Đây là con bướm. Con đại bàng ở đâu nhỉ?",
+        "chuon-chuon": "Đây là con chuồn chuồn. Con đại bàng ở đâu nhỉ?"
+      },
+      "audio": "audio/dai-bang_hoi.mp3"
+    },
+    {
+      "id": "q-cu-meo",
+      "prompt": "Con cú mèo ở đâu nhỉ?",
+      "options": [
+        {
+          "id": "dai-bang",
+          "text": "con đại bàng"
+        },
+        {
+          "id": "cu-meo",
+          "text": "con cú mèo"
+        },
+        {
+          "id": "con-qua",
+          "text": "con quạ"
+        },
+        {
+          "id": "bo-nong",
+          "text": "con bồ nông"
+        },
+        {
+          "id": "con-doi",
+          "text": "con dơi"
+        },
+        {
+          "id": "con-ong",
+          "text": "con ong"
+        },
+        {
+          "id": "con-buom",
+          "text": "con bướm"
+        },
+        {
+          "id": "chuon-chuon",
+          "text": "con chuồn chuồn"
+        }
+      ],
+      "correct": "cu-meo",
+      "explain_wrong": {
+        "dai-bang": "Đây là con đại bàng. Con cú mèo ở đâu nhỉ?",
+        "con-qua": "Đây là con quạ. Con cú mèo ở đâu nhỉ?",
+        "bo-nong": "Đây là con bồ nông. Con cú mèo ở đâu nhỉ?",
+        "con-doi": "Đây là con dơi. Con cú mèo ở đâu nhỉ?",
+        "con-ong": "Đây là con ong. Con cú mèo ở đâu nhỉ?",
+        "con-buom": "Đây là con bướm. Con cú mèo ở đâu nhỉ?",
+        "chuon-chuon": "Đây là con chuồn chuồn. Con cú mèo ở đâu nhỉ?"
+      },
+      "audio": "audio/cu-meo_hoi.mp3"
+    },
+    {
+      "id": "q-con-qua",
+      "prompt": "Con quạ ở đâu nhỉ?",
+      "options": [
+        {
+          "id": "dai-bang",
+          "text": "con đại bàng"
+        },
+        {
+          "id": "cu-meo",
+          "text": "con cú mèo"
+        },
+        {
+          "id": "con-qua",
+          "text": "con quạ"
+        },
+        {
+          "id": "bo-nong",
+          "text": "con bồ nông"
+        },
+        {
+          "id": "con-doi",
+          "text": "con dơi"
+        },
+        {
+          "id": "con-ong",
+          "text": "con ong"
+        },
+        {
+          "id": "con-buom",
+          "text": "con bướm"
+        },
+        {
+          "id": "chuon-chuon",
+          "text": "con chuồn chuồn"
+        }
+      ],
+      "correct": "con-qua",
+      "explain_wrong": {
+        "dai-bang": "Đây là con đại bàng. Con quạ ở đâu nhỉ?",
+        "cu-meo": "Đây là con cú mèo. Con quạ ở đâu nhỉ?",
+        "bo-nong": "Đây là con bồ nông. Con quạ ở đâu nhỉ?",
+        "con-doi": "Đây là con dơi. Con quạ ở đâu nhỉ?",
+        "con-ong": "Đây là con ong. Con quạ ở đâu nhỉ?",
+        "con-buom": "Đây là con bướm. Con quạ ở đâu nhỉ?",
+        "chuon-chuon": "Đây là con chuồn chuồn. Con quạ ở đâu nhỉ?"
+      },
+      "audio": "audio/con-qua_hoi.mp3"
+    },
+    {
+      "id": "q-bo-nong",
+      "prompt": "Con bồ nông ở đâu nhỉ?",
+      "options": [
+        {
+          "id": "dai-bang",
+          "text": "con đại bàng"
+        },
+        {
+          "id": "cu-meo",
+          "text": "con cú mèo"
+        },
+        {
+          "id": "con-qua",
+          "text": "con quạ"
+        },
+        {
+          "id": "bo-nong",
+          "text": "con bồ nông"
+        },
+        {
+          "id": "con-doi",
+          "text": "con dơi"
+        },
+        {
+          "id": "con-ong",
+          "text": "con ong"
+        },
+        {
+          "id": "con-buom",
+          "text": "con bướm"
+        },
+        {
+          "id": "chuon-chuon",
+          "text": "con chuồn chuồn"
+        }
+      ],
+      "correct": "bo-nong",
+      "explain_wrong": {
+        "dai-bang": "Đây là con đại bàng. Con bồ nông ở đâu nhỉ?",
+        "cu-meo": "Đây là con cú mèo. Con bồ nông ở đâu nhỉ?",
+        "con-qua": "Đây là con quạ. Con bồ nông ở đâu nhỉ?",
+        "con-doi": "Đây là con dơi. Con bồ nông ở đâu nhỉ?",
+        "con-ong": "Đây là con ong. Con bồ nông ở đâu nhỉ?",
+        "con-buom": "Đây là con bướm. Con bồ nông ở đâu nhỉ?",
+        "chuon-chuon": "Đây là con chuồn chuồn. Con bồ nông ở đâu nhỉ?"
+      },
+      "audio": "audio/bo-nong_hoi.mp3"
+    },
+    {
+      "id": "q-con-doi",
+      "prompt": "Con dơi ở đâu nhỉ?",
+      "options": [
+        {
+          "id": "dai-bang",
+          "text": "con đại bàng"
+        },
+        {
+          "id": "cu-meo",
+          "text": "con cú mèo"
+        },
+        {
+          "id": "con-qua",
+          "text": "con quạ"
+        },
+        {
+          "id": "bo-nong",
+          "text": "con bồ nông"
+        },
+        {
+          "id": "con-doi",
+          "text": "con dơi"
+        },
+        {
+          "id": "con-ong",
+          "text": "con ong"
+        },
+        {
+          "id": "con-buom",
+          "text": "con bướm"
+        },
+        {
+          "id": "chuon-chuon",
+          "text": "con chuồn chuồn"
+        }
+      ],
+      "correct": "con-doi",
+      "explain_wrong": {
+        "dai-bang": "Đây là con đại bàng. Con dơi ở đâu nhỉ?",
+        "cu-meo": "Đây là con cú mèo. Con dơi ở đâu nhỉ?",
+        "con-qua": "Đây là con quạ. Con dơi ở đâu nhỉ?",
+        "bo-nong": "Đây là con bồ nông. Con dơi ở đâu nhỉ?",
+        "con-ong": "Đây là con ong. Con dơi ở đâu nhỉ?",
+        "con-buom": "Đây là con bướm. Con dơi ở đâu nhỉ?",
+        "chuon-chuon": "Đây là con chuồn chuồn. Con dơi ở đâu nhỉ?"
+      },
+      "audio": "audio/con-doi_hoi.mp3"
+    },
+    {
+      "id": "q-con-ong",
+      "prompt": "Con ong ở đâu nhỉ?",
+      "options": [
+        {
+          "id": "dai-bang",
+          "text": "con đại bàng"
+        },
+        {
+          "id": "cu-meo",
+          "text": "con cú mèo"
+        },
+        {
+          "id": "con-qua",
+          "text": "con quạ"
+        },
+        {
+          "id": "bo-nong",
+          "text": "con bồ nông"
+        },
+        {
+          "id": "con-doi",
+          "text": "con dơi"
+        },
+        {
+          "id": "con-ong",
+          "text": "con ong"
+        },
+        {
+          "id": "con-buom",
+          "text": "con bướm"
+        },
+        {
+          "id": "chuon-chuon",
+          "text": "con chuồn chuồn"
+        }
+      ],
+      "correct": "con-ong",
+      "explain_wrong": {
+        "dai-bang": "Đây là con đại bàng. Con ong ở đâu nhỉ?",
+        "cu-meo": "Đây là con cú mèo. Con ong ở đâu nhỉ?",
+        "con-qua": "Đây là con quạ. Con ong ở đâu nhỉ?",
+        "bo-nong": "Đây là con bồ nông. Con ong ở đâu nhỉ?",
+        "con-doi": "Đây là con dơi. Con ong ở đâu nhỉ?",
+        "con-buom": "Đây là con bướm. Con ong ở đâu nhỉ?",
+        "chuon-chuon": "Đây là con chuồn chuồn. Con ong ở đâu nhỉ?"
+      },
+      "audio": "audio/con-ong_hoi.mp3"
+    },
+    {
+      "id": "q-con-buom",
+      "prompt": "Con bướm ở đâu nhỉ?",
+      "options": [
+        {
+          "id": "dai-bang",
+          "text": "con đại bàng"
+        },
+        {
+          "id": "cu-meo",
+          "text": "con cú mèo"
+        },
+        {
+          "id": "con-qua",
+          "text": "con quạ"
+        },
+        {
+          "id": "bo-nong",
+          "text": "con bồ nông"
+        },
+        {
+          "id": "con-doi",
+          "text": "con dơi"
+        },
+        {
+          "id": "con-ong",
+          "text": "con ong"
+        },
+        {
+          "id": "con-buom",
+          "text": "con bướm"
+        },
+        {
+          "id": "chuon-chuon",
+          "text": "con chuồn chuồn"
+        }
+      ],
+      "correct": "con-buom",
+      "explain_wrong": {
+        "dai-bang": "Đây là con đại bàng. Con bướm ở đâu nhỉ?",
+        "cu-meo": "Đây là con cú mèo. Con bướm ở đâu nhỉ?",
+        "con-qua": "Đây là con quạ. Con bướm ở đâu nhỉ?",
+        "bo-nong": "Đây là con bồ nông. Con bướm ở đâu nhỉ?",
+        "con-doi": "Đây là con dơi. Con bướm ở đâu nhỉ?",
+        "con-ong": "Đây là con ong. Con bướm ở đâu nhỉ?",
+        "chuon-chuon": "Đây là con chuồn chuồn. Con bướm ở đâu nhỉ?"
+      },
+      "audio": "audio/con-buom_hoi.mp3"
+    },
+    {
+      "id": "q-chuon-chuon",
+      "prompt": "Con chuồn chuồn ở đâu nhỉ?",
+      "options": [
+        {
+          "id": "dai-bang",
+          "text": "con đại bàng"
+        },
+        {
+          "id": "cu-meo",
+          "text": "con cú mèo"
+        },
+        {
+          "id": "con-qua",
+          "text": "con quạ"
+        },
+        {
+          "id": "bo-nong",
+          "text": "con bồ nông"
+        },
+        {
+          "id": "con-doi",
+          "text": "con dơi"
+        },
+        {
+          "id": "con-ong",
+          "text": "con ong"
+        },
+        {
+          "id": "con-buom",
+          "text": "con bướm"
+        },
+        {
+          "id": "chuon-chuon",
+          "text": "con chuồn chuồn"
+        }
+      ],
+      "correct": "chuon-chuon",
+      "explain_wrong": {
+        "dai-bang": "Đây là con đại bàng. Con chuồn chuồn ở đâu nhỉ?",
+        "cu-meo": "Đây là con cú mèo. Con chuồn chuồn ở đâu nhỉ?",
+        "con-qua": "Đây là con quạ. Con chuồn chuồn ở đâu nhỉ?",
+        "bo-nong": "Đây là con bồ nông. Con chuồn chuồn ở đâu nhỉ?",
+        "con-doi": "Đây là con dơi. Con chuồn chuồn ở đâu nhỉ?",
+        "con-ong": "Đây là con ong. Con chuồn chuồn ở đâu nhỉ?",
+        "con-buom": "Đây là con bướm. Con chuồn chuồn ở đâu nhỉ?"
+      },
+      "audio": "audio/chuon-chuon_hoi.mp3"
+    }
+  ]
+}

@@ -1,6 +1,7 @@
-// Vui khám phá: bốn trò chơi nhận biết màu sắc, con vật, loại quả, phương tiện.
+// Vui khám phá: các trò chơi nhận biết màu sắc, con vật, loại quả, phương tiện.
 // Mỗi lượt 6 câu, không tính giờ, không có thua. Điểm và sao tính như mọi bài khác.
 import { $, $$, esc } from './util.js';
+import { canh, CANH } from './scene.js';
 
 const still = matchMedia('(prefers-reduced-motion: reduce)');
 export const isGame = (l) => l.kind === 'game';
@@ -13,14 +14,14 @@ export function pickRound(lesson, saved, rnd) {
 /** Các hình cùng hiện với đáp án, đã trộn chỗ. */
 export function pickItems(lesson, answer, rnd) {
   const all = lesson.vocabulary, right = all.find((v) => v.id === answer), others = shuffle(all.filter((v) => v !== right), rnd);
-  return shuffle([right, ...others.slice(0, lesson.game === 'tron' ? 3 : 5)], rnd);
+  return shuffle([right, ...others.slice(0, lesson.game === 'tron' ? 3 : CANH.includes(lesson.game) ? 4 : 5)], rnd);
 }
 
 /* ---------- Làm quen: chạm hình nào nghe hình đó ---------- */
 export async function intro(main, alive, K) {
-  const { L, P, img, icon } = K, words = L.vocabulary, pics = await Promise.all(words.map((v) => img(v.image, v.word)));
+  const { L, P, img, icon } = K, named = L.game === 'tron' || CANH.includes(L.game), words = L.vocabulary, pics = await Promise.all(words.map((v) => img(v.image, v.word)));
   if (!alive()) return;
-  main.innerHTML = `<section class="abc gintro"><h1>${esc(L.guide)}</h1><div class="gkeys">${words.map((v, i) => `<button class="gkey${P.heard.includes(v.id) ? ' heard' : ''}" data-i="${i}" aria-label="${esc(v.word)}">${pics[i]}</button>`).join('')}</div>
+  main.innerHTML = `<section class="abc gintro"><h1>${esc(L.guide)}</h1><div class="gkeys${named ? ' named' : ''}">${words.map((v, i) => `<button class="gkey${P.heard.includes(v.id) ? ' heard' : ''}" data-i="${i}" aria-label="${esc(v.word)}">${pics[i]}${named ? `<b>${esc(v.word)}</b>` : ''}</button>`).join('')}</div>
     <div class="gfoot"><p id="gname" aria-live="polite">&nbsp;</p><button class="btn primary big" id="next">${esc(L.play)}${icon.next}</button></div></section>`;
   $$('.gkey', main).forEach((b, i) => { if (words[i].bg) { b.style.background = words[i].bg; b.classList.add('tinted'); } b.onclick = async () => {
     const v = words[i];
@@ -54,13 +55,27 @@ export async function round(main, alive, K, q) {
   const basket = L.game === 'cho' ? (await Promise.all(P.done.map((id) => L.vocabulary.find((v) => 'q-' + v.id === id)).filter(Boolean).slice(-5).map((v) => img(v.image, '')))).join('') : '';
   if (!alive()) return;
   main.innerHTML = `<section class="gplay g-${L.game}"><div class="gask"><button class="btn primary round" id="hq" aria-label="Nghe câu hỏi">${icon.play}</button><h1>${esc(q.prompt)}</h1></div>
-    <div class="stage">${scene(L.game, items, pics, basket)}</div><div id="fb" aria-live="polite"></div></section>`;
-  $$('.thing', main).forEach((b, i) => { b.style.setProperty('--k', i); if (items.find((v) => v.id === b.dataset.id)?.bg) b.style.background = items.find((v) => v.id === b.dataset.id).bg; b.style.setProperty('--d', `${-(i * 0.9 + Math.random()).toFixed(2)}s`); });
+    <div class="stage">${CANH.includes(L.game) ? '' : scene(L.game, items, pics, basket)}</div><div id="fb" aria-live="polite"></div></section>`;
+  const box = $('.stage', main), draw = () => canh(box, L.game, items.map((v, i) => ({ id: v.id, word: v.word, pic: pics[i] })), $('.gask', main).offsetHeight + 16);
+  if (CANH.includes(L.game)) {
+    draw();
+    // Xoay máy giữa chừng thì vẽ lại cho vừa khung, con đã chọn nhầm vẫn mờ.
+    let w = box.clientWidth, h = box.clientHeight;
+    new ResizeObserver((_, o) => {
+      if (!box.isConnected) return o.disconnect();
+      if (Math.abs(box.clientWidth - w) < 40 && Math.abs(box.clientHeight - h) < 90) return;
+      w = box.clientWidth; h = box.clientHeight;
+      const tried = $$('.thing.tried', box).map((b) => b.dataset.id);
+      if ($('.thing.won', box)) return;
+      draw(); bind(); $$('.thing', box).forEach((b) => b.classList.toggle('tried', tried.includes(b.dataset.id)));
+    }).observe(box);
+  }
+  else $$('.thing', main).forEach((b, i) => { b.style.setProperty('--k', i); if (items.find((v) => v.id === b.dataset.id)?.bg) b.style.background = items.find((v) => v.id === b.dataset.id).bg; b.style.setProperty('--d', `${-(i * 0.9 + Math.random()).toFixed(2)}s`); });
   const ask = () => K.ask(q);
   $('#hq').onclick = ask;
   ask();
   let busy = false;
-  $$('.thing', main).forEach((b) => { b.onclick = async () => {
+  const bind = () => $$('.thing', main).forEach((b) => { b.onclick = async () => {
     if (busy || b.classList.contains('tried')) return;
     busy = true;
     const right = await K.answer(q, b.dataset.id);
@@ -70,6 +85,7 @@ export async function round(main, alive, K, q) {
     K.wrong(q, b.dataset.id);
     busy = false;
   }; });
+  bind();
 }
 
 /** Động tác khi chọn đúng: bóng nổ, con vật nhảy ra, quả bay vào giỏ, thẻ nhún. */

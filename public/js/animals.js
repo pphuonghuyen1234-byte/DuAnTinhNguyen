@@ -17,7 +17,7 @@ export const ANIMALS = [
   { name: 'Cú Nhỏ', bg: '#e5d8ec', svg: pic('assets/illustrations/dai-dien/cu-nho.webp'), muc: 1, loai: 'cu' },
   { name: 'Khỉ Con', bg: '#eedcc4', svg: pic('assets/illustrations/dai-dien/khi-con.webp'), muc: 2, loai: 'khi' },
 ];
-/** 12 thẻ đầu dùng cho Học thử, khi chưa có danh sách lớp. */
+/** 12 con đầu tiên, có từ bản cũ. */
 export const GUEST = ANIMALS.slice(0, 12);
 
 // Bộ hình dự trữ, chia 4 mục như ảnh nhóm gửi: tên tệp, tên gọi, loài, màu nền.

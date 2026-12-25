@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0",
+  "bundle_id": "VK-CV-03",
+  "bundle_version": "1.0.0",
+  "created_at": "2026-12-25",
+  "title": "Trên trời",
+  "subject": "Vui khám phá",
+  "grade": "1-2",
+  "language": "vi",
+  "estimated_minutes": 5,
+  "files": [
+    {
+      "path": "audio/bo-nong.mp3",
+      "type": "audio",
+      "size_bytes": 11955,
+      "sha256": "7c4bd5a38b27109dc683fad190d2300c25a8c7713efa276d41b85cb91a979708"
+    },
+    {
+      "path": "audio/bo-nong_hoi.mp3",
+      "type": "audio",
+      "size_bytes": 13418,
+      "sha256": "8f3d7ee8e5a93613e47023a8cc640fa4ef41eaa780c616bcbe8bf3e68dc900ed"
+    },
+    {
+      "path": "audio/chuon-chuon.mp3",
+      "type": "audio",
+      "size_bytes": 16762,
+      "sha256": "b0270d69f1870433021e378a38eb8820fd6b4125b7b190b9e25a414108f022e8"
+    },
+    {
+      "path": "audio/chuon-chuon_hoi.mp3",
+      "type": "audio",
+      "size_bytes": 13836,
+      "sha256": "e84c0279f07afaeae6e94d8b3ed76ef1abaee7c2e8b9fa4ba41c2d434e6a22a1"
+    },
+    {
+      "path": "audio/con-buom.mp3",
+      "type": "audio",
+      "size_bytes": 8403,
+      "sha256": "db485cd392c96089bc11657fb2e221ed642964c8c118997bfb0bb63d0c26ab66"
+    },
+    {
+      "path": "audio/con-buom_hoi.mp3",
+      "type": "audio",
+      "size_bytes": 13627,
+      "sha256": "85471faad5479d3be02f571ef35f3828b869c0a41194fff7303b5a9dff14965f"
+    },
+    {
+      "path": "audio/con-doi.mp3",
+      "type": "audio",
+      "size_bytes": 8821,
+      "sha256": "608f1f7dbf5bfc44feae6217e8fcb03d71bb0b1109c65b4dbc475d9ee01c6822"
+    },
+    {
+      "path": "audio/con-doi_hoi.mp3",
+      "type": "audio",
+      "size_bytes": 12373,
+      "sha256": "7675e15c4be596bd7acecab79a77a32ba75268cdf644b7f92bc3594c1ed2a0be"
+    },
+    {
+      "path": "audio/con-ong.mp3",
+      "type": "audio",
+      "size_bytes": 11746,
+      "sha256": "520f91cacae37585e4e6cf1adcec3843ffd8e0ba4942c04a8ddc7106ce6b4f20"
+    },
+    {
+      "path": "audio/con-ong_hoi.mp3",
+      "type": "audio",
+      "size_bytes": 10493,
+      "sha256": "48fdbfd932a1ae3667e615746990fb53f5e4dcb9e5efa61ac5604df760c68c6e"
+    },
+    {
+      "path": "audio/con-qua.mp3",
+      "type": "audio",
+      "size_bytes": 13836,
+      "sha256": "2310e62810d1ccccce4514bf387f3adf43180bf053510900404472065ad9840e"
+    },
+    {
+      "path": "audio/con-qua_hoi.mp3",
+      "type": "audio",
+      "size_bytes": 12582,
+      "sha256": "0132c1e18a7a369babebb3d1fa63cf9c8449d9e5509e06e7966186837af6eba7"
+    },
+    {
+      "path": "audio/cu-meo.mp3",
+      "type": "audio",
+      "size_bytes": 14254,
+      "sha256": "ba6df435c7c96b928ce0c8ac6d506dfc4f45441ce346014d432d40cd9657a633"
+    },
+    {
+      "path": "audio/cu-meo_hoi.mp3",
+      "type": "audio",
+      "size_bytes": 13627,
+      "sha256": "da89e1da78da3ee97f0baa3aa0a0f9e663ef13448308920d0a062fce1e20645c"
+    },
+    {
+      "path": "audio/dai-bang.mp3",
+      "type": "audio",
+      "size_bytes": 11119,
+      "sha256": "e72ae2dd0331297e1d1f446450ce05c3cfdecb020e6f591d4ce069b1907e8e8b"
+    },
+    {
+      "path": "audio/dai-bang_hoi.mp3",
+      "type": "audio",
+      "size_bytes": 15299,
+      "sha256": "c4e1ae7e55cf9791b0dd80f544734e630027b0339b313c277febee793c8de6de"
+    },
+    {
+      "path": "images/bo-nong.webp",
+      "type": "image",
+      "size_bytes": 12828,
+      "sha256": "fac80d87ca2e57c4b63b32a79337fd1c430642850d38a914af3086155c1ca377"
+    },
+    {
+      "path": "images/chuon-chuon.webp",
+      "type": "image",
+      "size_bytes": 15008,
+      "sha256": "43e865349b3a0c26a26c3ad57f748c3a4b23ea2ed1dda303fc0f4134714157d4"
+    },
+    {
+      "path": "images/con-buom.webp",
+      "type": "image",
+      "size_bytes": 14578,
+      "sha256": "6c42cf1e8b4bb912c3875a3d36f6d72c4a93b0c4d4f5eb399c251375c73ba9f6"
+    },
+    {
+      "path": "images/con-doi.webp",
+      "type": "image",
+      "size_bytes": 10438,
+      "sha256": "3d2198770a82fb2b7e5d01eb3a793f43a1fcfda53570d594d39444e6bbe3d3b6"
+    },
+    {
+      "path": "images/con-ong.webp",
+      "type": "image",
+      "size_bytes": 12978,
+      "sha256": "102796c6f147429d40550defd69aba00a3e5838fe2d2adc68caafbdaebb91852"
+    },
+    {
+      "path": "images/con-qua.webp",
+      "type": "image",
+      "size_bytes": 8916,
+      "sha256": "8b23f777600fbaa186b3f8220169c066a83b7d448aa2e1da0d79fb94e3b2770e"
+    },
+    {
+      "path": "images/cu-meo.webp",
+      "type": "image",
+      "size_bytes": 12432,
+      "sha256": "675675e408954e10d4aed3674452c5095b5db394d074e7d5662cb34d1029d229"
+    },
+    {
+      "path": "images/dai-bang.webp",
+      "type": "image",
+      "size_bytes": 14400,
+      "sha256": "1e16241265e8a5c8cea83610fd6e590c9926cb71e514a75900f5b89a664e4f3d"
+    },
+    {
+      "path": "lesson.json",
+      "type": "lesson",
+      "size_bytes": 13308,
+      "sha256": "7f5971fcb3f486a42ad7fc9d77d08e4b8561ae4350ddc26e080934b30ce275ec"
+    }
+  ],
+  "qa": {
+    "reviewed_by_teacher": false,
+    "reviewed_by_native_speaker": false,
+    "notes": "Bản nháp, chưa duyệt chính thức. Giọng đọc tạm, sẽ thay bằng giọng Tâm Nguyễn."
+  },
+  "license": {
+    "images": "Hình trong Bộ sưu tập động vật do nhóm Bản Sáng gửi; ong, bướm, chuồn chuồn, dơi và ba cảnh do dự án vẽ",
+    "audio": "Giọng tổng hợp Supertonic 3 (Supertone Inc.), dùng tạm"
+  }
+}

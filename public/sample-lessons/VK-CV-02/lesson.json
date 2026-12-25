@@ -1,0 +1,693 @@
+{
+  "schema_version": "1.0",
+  "bundle_id": "VK-CV-02",
+  "subject_id": "vui-kham-pha",
+  "subject": "Vui khám phá",
+  "kind": "game",
+  "game": "rung",
+  "play": "Tìm trong rừng",
+  "guide": "Chạm vào thẻ để nghe tên",
+  "rounds": 6,
+  "title": "Trên rừng",
+  "order": 2.1,
+  "cover": "images/con-ho.webp",
+  "grade": "1-2",
+  "objectives": [
+    "Nhận ra và gọi tên 10 con vật sống trên rừng"
+  ],
+  "estimated_minutes": 5,
+  "vocabulary": [
+    {
+      "id": "con-ho",
+      "word": "con hổ",
+      "meaning": "con hổ",
+      "image": "images/con-ho.webp",
+      "audio": "audio/con-ho.mp3",
+      "bg": "#FFE3A8"
+    },
+    {
+      "id": "con-gau",
+      "word": "con gấu",
+      "meaning": "con gấu",
+      "image": "images/con-gau.webp",
+      "audio": "audio/con-gau.mp3",
+      "bg": "#F8D5DC"
+    },
+    {
+      "id": "con-khi",
+      "word": "con khỉ",
+      "meaning": "con khỉ",
+      "image": "images/con-khi.webp",
+      "audio": "audio/con-khi.mp3",
+      "bg": "#CDEBE2"
+    },
+    {
+      "id": "con-voi",
+      "word": "con voi",
+      "meaning": "con voi",
+      "image": "images/con-voi.webp",
+      "audio": "audio/con-voi.mp3",
+      "bg": "#CFE6F5"
+    },
+    {
+      "id": "con-huou",
+      "word": "con hươu",
+      "meaning": "con hươu",
+      "image": "images/con-huou.webp",
+      "audio": "audio/con-huou.mp3",
+      "bg": "#E3DAF1"
+    },
+    {
+      "id": "con-soc",
+      "word": "con sóc",
+      "meaning": "con sóc",
+      "image": "images/con-soc.webp",
+      "audio": "audio/con-soc.mp3",
+      "bg": "#E9EDC3"
+    },
+    {
+      "id": "gau-truc",
+      "word": "con gấu trúc",
+      "meaning": "con gấu trúc",
+      "image": "images/gau-truc.webp",
+      "audio": "audio/gau-truc.mp3",
+      "bg": "#D9EBC9"
+    },
+    {
+      "id": "gau-meo",
+      "word": "con gấu mèo",
+      "meaning": "con gấu mèo",
+      "image": "images/gau-meo.webp",
+      "audio": "audio/gau-meo.mp3",
+      "bg": "#FCDCC4"
+    },
+    {
+      "id": "con-cong",
+      "word": "con công",
+      "meaning": "con công",
+      "image": "images/con-cong.webp",
+      "audio": "audio/con-cong.mp3",
+      "bg": "#FFE3A8"
+    },
+    {
+      "id": "con-ran",
+      "word": "con rắn",
+      "meaning": "con rắn",
+      "image": "images/con-ran.webp",
+      "audio": "audio/con-ran.mp3",
+      "bg": "#F8D5DC"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q-con-ho",
+      "prompt": "Con hổ ở đâu nhỉ?",
+      "options": [
+        {
+          "id": "con-ho",
+          "text": "con hổ"
+        },
+        {
+          "id": "con-gau",
+          "text": "con gấu"
+        },
+        {
+          "id": "con-khi",
+          "text": "con khỉ"
+        },
+        {
+          "id": "con-voi",
+          "text": "con voi"
+        },
+        {
+          "id": "con-huou",
+          "text": "con hươu"
+        },
+        {
+          "id": "con-soc",
+          "text": "con sóc"
+        },
+        {
+          "id": "gau-truc",
+          "text": "con gấu trúc"
+        },
+        {
+          "id": "gau-meo",
+          "text": "con gấu mèo"
+        },
+        {
+          "id": "con-cong",
+          "text": "con công"
+        },
+        {
+          "id": "con-ran",
+          "text": "con rắn"
+        }
+      ],
+      "correct": "con-ho",
+      "explain_wrong": {
+        "con-gau": "Đây là con gấu. Con hổ ở đâu nhỉ?",
+        "con-khi": "Đây là con khỉ. Con hổ ở đâu nhỉ?",
+        "con-voi": "Đây là con voi. Con hổ ở đâu nhỉ?",
+        "con-huou": "Đây là con hươu. Con hổ ở đâu nhỉ?",
+        "con-soc": "Đây là con sóc. Con hổ ở đâu nhỉ?",
+        "gau-truc": "Đây là con gấu trúc. Con hổ ở đâu nhỉ?",
+        "gau-meo": "Đây là con gấu mèo. Con hổ ở đâu nhỉ?",
+        "con-cong": "Đây là con công. Con hổ ở đâu nhỉ?",
+        "con-ran": "Đây là con rắn. Con hổ ở đâu nhỉ?"
+      },
+      "audio": "audio/con-ho_hoi.mp3"
+    },
+    {
+      "id": "q-con-gau",
+      "prompt": "Con gấu ở đâu nhỉ?",
+      "options": [
+        {
+          "id": "con-ho",
+          "text": "con hổ"
+        },
+        {
+          "id": "con-gau",
+          "text": "con gấu"
+        },
+        {
+          "id": "con-khi",
+          "text": "con khỉ"
+        },
+        {
+          "id": "con-voi",
+          "text": "con voi"
+        },
+        {
+          "id": "con-huou",
+          "text": "con hươu"
+        },
+        {
+          "id": "con-soc",
+          "text": "con sóc"
+        },
+        {
+          "id": "gau-truc",
+          "text": "con gấu trúc"
+        },
+        {
+          "id": "gau-meo",
+          "text": "con gấu mèo"
+        },
+        {
+          "id": "con-cong",
+          "text": "con công"
+        },
+        {
+          "id": "con-ran",
+          "text": "con rắn"
+        }
+      ],
+      "correct": "con-gau",
+      "explain_wrong": {
+        "con-ho": "Đây là con hổ. Con gấu ở đâu nhỉ?",
+        "con-khi": "Đây là con khỉ. Con gấu ở đâu nhỉ?",
+        "con-voi": "Đây là con voi. Con gấu ở đâu nhỉ?",
+        "con-huou": "Đây là con hươu. Con gấu ở đâu nhỉ?",
+        "con-soc": "Đây là con sóc. Con gấu ở đâu nhỉ?",
+        "gau-truc": "Đây là con gấu trúc. Con gấu ở đâu nhỉ?",
+        "gau-meo": "Đây là con gấu mèo. Con gấu ở đâu nhỉ?",
+        "con-cong": "Đây là con công. Con gấu ở đâu nhỉ?",
+        "con-ran": "Đây là con rắn. Con gấu ở đâu nhỉ?"
+      },
+      "audio": "audio/con-gau_hoi.mp3"
+    },
+    {
+      "id": "q-con-khi",
+      "prompt": "Con khỉ ở đâu nhỉ?",
+      "options": [
+        {
+          "id": "con-ho",
+          "text": "con hổ"
+        },
+        {
+          "id": "con-gau",
+          "text": "con gấu"
+        },
+        {
+          "id": "con-khi",
+          "text": "con khỉ"
+        },
+        {
+          "id": "con-voi",
+          "text": "con voi"
+        },
+        {
+          "id": "con-huou",
+          "text": "con hươu"
+        },
+        {
+          "id": "con-soc",
+          "text": "con sóc"
+        },
+        {
+          "id": "gau-truc",
+          "text": "con gấu trúc"
+        },
+        {
+          "id": "gau-meo",
+          "text": "con gấu mèo"
+        },
+        {
+          "id": "con-cong",
+          "text": "con công"
+        },
+        {
+          "id": "con-ran",
+          "text": "con rắn"
+        }
+      ],
+      "correct": "con-khi",
+      "explain_wrong": {
+        "con-ho": "Đây là con hổ. Con khỉ ở đâu nhỉ?",
+        "con-gau": "Đây là con gấu. Con khỉ ở đâu nhỉ?",
+        "con-voi": "Đây là con voi. Con khỉ ở đâu nhỉ?",
+        "con-huou": "Đây là con hươu. Con khỉ ở đâu nhỉ?",
+        "con-soc": "Đây là con sóc. Con khỉ ở đâu nhỉ?",
+        "gau-truc": "Đây là con gấu trúc. Con khỉ ở đâu nhỉ?",
+        "gau-meo": "Đây là con gấu mèo. Con khỉ ở đâu nhỉ?",
+        "con-cong": "Đây là con công. Con khỉ ở đâu nhỉ?",
+        "con-ran": "Đây là con rắn. Con khỉ ở đâu nhỉ?"
+      },
+      "audio": "audio/con-khi_hoi.mp3"
+    },
+    {
+      "id": "q-con-voi",
+      "prompt": "Con voi ở đâu nhỉ?",
+      "options": [
+        {
+          "id": "con-ho",
+          "text": "con hổ"
+        },
+        {
+          "id": "con-gau",
+          "text": "con gấu"
+        },
+        {
+          "id": "con-khi",
+          "text": "con khỉ"
+        },
+        {
+          "id": "con-voi",
+          "text": "con voi"
+        },
+        {
+          "id": "con-huou",
+          "text": "con hươu"
+        },
+        {
+          "id": "con-soc",
+          "text": "con sóc"
+        },
+        {
+          "id": "gau-truc",
+          "text": "con gấu trúc"
+        },
+        {
+          "id": "gau-meo",
+          "text": "con gấu mèo"
+        },
+        {
+          "id": "con-cong",
+          "text": "con công"
+        },
+        {
+          "id": "con-ran",
+          "text": "con rắn"
+        }
+      ],
+      "correct": "con-voi",
+      "explain_wrong": {
+        "con-ho": "Đây là con hổ. Con voi ở đâu nhỉ?",
+        "con-gau": "Đây là con gấu. Con voi ở đâu nhỉ?",
+        "con-khi": "Đây là con khỉ. Con voi ở đâu nhỉ?",
+        "con-huou": "Đây là con hươu. Con voi ở đâu nhỉ?",
+        "con-soc": "Đây là con sóc. Con voi ở đâu nhỉ?",
+        "gau-truc": "Đây là con gấu trúc. Con voi ở đâu nhỉ?",
+        "gau-meo": "Đây là con gấu mèo. Con voi ở đâu nhỉ?",
+        "con-cong": "Đây là con công. Con voi ở đâu nhỉ?",
+        "con-ran": "Đây là con rắn. Con voi ở đâu nhỉ?"
+      },
+      "audio": "audio/con-voi_hoi.mp3"
+    },
+    {
+      "id": "q-con-huou",
+      "prompt": "Con hươu đâu nhỉ?",
+      "options": [
+        {
+          "id": "con-ho",
+          "text": "con hổ"
+        },
+        {
+          "id": "con-gau",
+          "text": "con gấu"
+        },
+        {
+          "id": "con-khi",
+          "text": "con khỉ"
+        },
+        {
+          "id": "con-voi",
+          "text": "con voi"
+        },
+        {
+          "id": "con-huou",
+          "text": "con hươu"
+        },
+        {
+          "id": "con-soc",
+          "text": "con sóc"
+        },
+        {
+          "id": "gau-truc",
+          "text": "con gấu trúc"
+        },
+        {
+          "id": "gau-meo",
+          "text": "con gấu mèo"
+        },
+        {
+          "id": "con-cong",
+          "text": "con công"
+        },
+        {
+          "id": "con-ran",
+          "text": "con rắn"
+        }
+      ],
+      "correct": "con-huou",
+      "explain_wrong": {
+        "con-ho": "Đây là con hổ. Con hươu đâu nhỉ?",
+        "con-gau": "Đây là con gấu. Con hươu đâu nhỉ?",
+        "con-khi": "Đây là con khỉ. Con hươu đâu nhỉ?",
+        "con-voi": "Đây là con voi. Con hươu đâu nhỉ?",
+        "con-soc": "Đây là con sóc. Con hươu đâu nhỉ?",
+        "gau-truc": "Đây là con gấu trúc. Con hươu đâu nhỉ?",
+        "gau-meo": "Đây là con gấu mèo. Con hươu đâu nhỉ?",
+        "con-cong": "Đây là con công. Con hươu đâu nhỉ?",
+        "con-ran": "Đây là con rắn. Con hươu đâu nhỉ?"
+      },
+      "audio": "audio/con-huou_hoi.mp3"
+    },
+    {
+      "id": "q-con-soc",
+      "prompt": "Con sóc ở đâu nhỉ?",
+      "options": [
+        {
+          "id": "con-ho",
+          "text": "con hổ"
+        },
+        {
+          "id": "con-gau",
+          "text": "con gấu"
+        },
+        {
+          "id": "con-khi",
+          "text": "con khỉ"
+        },
+        {
+          "id": "con-voi",
+          "text": "con voi"
+        },
+        {
+          "id": "con-huou",
+          "text": "con hươu"
+        },
+        {
+          "id": "con-soc",
+          "text": "con sóc"
+        },
+        {
+          "id": "gau-truc",
+          "text": "con gấu trúc"
+        },
+        {
+          "id": "gau-meo",
+          "text": "con gấu mèo"
+        },
+        {
+          "id": "con-cong",
+          "text": "con công"
+        },
+        {
+          "id": "con-ran",
+          "text": "con rắn"
+        }
+      ],
+      "correct": "con-soc",
+      "explain_wrong": {
+        "con-ho": "Đây là con hổ. Con sóc ở đâu nhỉ?",
+        "con-gau": "Đây là con gấu. Con sóc ở đâu nhỉ?",
+        "con-khi": "Đây là con khỉ. Con sóc ở đâu nhỉ?",
+        "con-voi": "Đây là con voi. Con sóc ở đâu nhỉ?",
+        "con-huou": "Đây là con hươu. Con sóc ở đâu nhỉ?",
+        "gau-truc": "Đây là con gấu trúc. Con sóc ở đâu nhỉ?",
+        "gau-meo": "Đây là con gấu mèo. Con sóc ở đâu nhỉ?",
+        "con-cong": "Đây là con công. Con sóc ở đâu nhỉ?",
+        "con-ran": "Đây là con rắn. Con sóc ở đâu nhỉ?"
+      },
+      "audio": "audio/con-soc_hoi.mp3"
+    },
+    {
+      "id": "q-gau-truc",
+      "prompt": "Con gấu trúc ở đâu nhỉ?",
+      "options": [
+        {
+          "id": "con-ho",
+          "text": "con hổ"
+        },
+        {
+          "id": "con-gau",
+          "text": "con gấu"
+        },
+        {
+          "id": "con-khi",
+          "text": "con khỉ"
+        },
+        {
+          "id": "con-voi",
+          "text": "con voi"
+        },
+        {
+          "id": "con-huou",
+          "text": "con hươu"
+        },
+        {
+          "id": "con-soc",
+          "text": "con sóc"
+        },
+        {
+          "id": "gau-truc",
+          "text": "con gấu trúc"
+        },
+        {
+          "id": "gau-meo",
+          "text": "con gấu mèo"
+        },
+        {
+          "id": "con-cong",
+          "text": "con công"
+        },
+        {
+          "id": "con-ran",
+          "text": "con rắn"
+        }
+      ],
+      "correct": "gau-truc",
+      "explain_wrong": {
+        "con-ho": "Đây là con hổ. Con gấu trúc ở đâu nhỉ?",
+        "con-gau": "Đây là con gấu. Con gấu trúc ở đâu nhỉ?",
+        "con-khi": "Đây là con khỉ. Con gấu trúc ở đâu nhỉ?",
+        "con-voi": "Đây là con voi. Con gấu trúc ở đâu nhỉ?",
+        "con-huou": "Đây là con hươu. Con gấu trúc ở đâu nhỉ?",
+        "con-soc": "Đây là con sóc. Con gấu trúc ở đâu nhỉ?",
+        "gau-meo": "Đây là con gấu mèo. Con gấu trúc ở đâu nhỉ?",
+        "con-cong": "Đây là con công. Con gấu trúc ở đâu nhỉ?",
+        "con-ran": "Đây là con rắn. Con gấu trúc ở đâu nhỉ?"
+      },
+      "audio": "audio/gau-truc_hoi.mp3"
+    },
+    {
+      "id": "q-gau-meo",
+      "prompt": "Con gấu mèo ở đâu nhỉ?",
+      "options": [
+        {
+          "id": "con-ho",
+          "text": "con hổ"
+        },
+        {
+          "id": "con-gau",
+          "text": "con gấu"
+        },
+        {
+          "id": "con-khi",
+          "text": "con khỉ"
+        },
+        {
+          "id": "con-voi",
+          "text": "con voi"
+        },
+        {
+          "id": "con-huou",
+          "text": "con hươu"
+        },
+        {
+          "id": "con-soc",
+          "text": "con sóc"
+        },
+        {
+          "id": "gau-truc",
+          "text": "con gấu trúc"
+        },
+        {
+          "id": "gau-meo",
+          "text": "con gấu mèo"
+        },
+        {
+          "id": "con-cong",
+          "text": "con công"
+        },
+        {
+          "id": "con-ran",
+          "text": "con rắn"
+        }
+      ],
+      "correct": "gau-meo",
+      "explain_wrong": {
+        "con-ho": "Đây là con hổ. Con gấu mèo ở đâu nhỉ?",
+        "con-gau": "Đây là con gấu. Con gấu mèo ở đâu nhỉ?",
+        "con-khi": "Đây là con khỉ. Con gấu mèo ở đâu nhỉ?",
+        "con-voi": "Đây là con voi. Con gấu mèo ở đâu nhỉ?",
+        "con-huou": "Đây là con hươu. Con gấu mèo ở đâu nhỉ?",
+        "con-soc": "Đây là con sóc. Con gấu mèo ở đâu nhỉ?",
+        "gau-truc": "Đây là con gấu trúc. Con gấu mèo ở đâu nhỉ?",
+        "con-cong": "Đây là con công. Con gấu mèo ở đâu nhỉ?",
+        "con-ran": "Đây là con rắn. Con gấu mèo ở đâu nhỉ?"
+      },
+      "audio": "audio/gau-meo_hoi.mp3"
+    },
+    {
+      "id": "q-con-cong",
+      "prompt": "Con công ở đâu nhỉ?",
+      "options": [
+        {
+          "id": "con-ho",
+          "text": "con hổ"
+        },
+        {
+          "id": "con-gau",
+          "text": "con gấu"
+        },
+        {
+          "id": "con-khi",
+          "text": "con khỉ"
+        },
+        {
+          "id": "con-voi",
+          "text": "con voi"
+        },
+        {
+          "id": "con-huou",
+          "text": "con hươu"
+        },
+        {
+          "id": "con-soc",
+          "text": "con sóc"
+        },
+        {
+          "id": "gau-truc",
+          "text": "con gấu trúc"
+        },
+        {
+          "id": "gau-meo",
+          "text": "con gấu mèo"
+        },
+        {
+          "id": "con-cong",
+          "text": "con công"
+        },
+        {
+          "id": "con-ran",
+          "text": "con rắn"
+        }
+      ],
+      "correct": "con-cong",
+      "explain_wrong": {
+        "con-ho": "Đây là con hổ. Con công ở đâu nhỉ?",
+        "con-gau": "Đây là con gấu. Con công ở đâu nhỉ?",
+        "con-khi": "Đây là con khỉ. Con công ở đâu nhỉ?",
+        "con-voi": "Đây là con voi. Con công ở đâu nhỉ?",
+        "con-huou": "Đây là con hươu. Con công ở đâu nhỉ?",
+        "con-soc": "Đây là con sóc. Con công ở đâu nhỉ?",
+        "gau-truc": "Đây là con gấu trúc. Con công ở đâu nhỉ?",
+        "gau-meo": "Đây là con gấu mèo. Con công ở đâu nhỉ?",
+        "con-ran": "Đây là con rắn. Con công ở đâu nhỉ?"
+      },
+      "audio": "audio/con-cong_hoi.mp3"
+    },
+    {
+      "id": "q-con-ran",
+      "prompt": "Con rắn ở đâu nhỉ?",
+      "options": [
+        {
+          "id": "con-ho",
+          "text": "con hổ"
+        },
+        {
+          "id": "con-gau",
+          "text": "con gấu"
+        },
+        {
+          "id": "con-khi",
+          "text": "con khỉ"
+        },
+        {
+          "id": "con-voi",
+          "text": "con voi"
+        },
+        {
+          "id": "con-huou",
+          "text": "con hươu"
+        },
+        {
+          "id": "con-soc",
+          "text": "con sóc"
+        },
+        {
+          "id": "gau-truc",
+          "text": "con gấu trúc"
+        },
+        {
+          "id": "gau-meo",
+          "text": "con gấu mèo"
+        },
+        {
+          "id": "con-cong",
+          "text": "con công"
+        },
+        {
+          "id": "con-ran",
+          "text": "con rắn"
+        }
+      ],
+      "correct": "con-ran",
+      "explain_wrong": {
+        "con-ho": "Đây là con hổ. Con rắn ở đâu nhỉ?",
+        "con-gau": "Đây là con gấu. Con rắn ở đâu nhỉ?",
+        "con-khi": "Đây là con khỉ. Con rắn ở đâu nhỉ?",
+        "con-voi": "Đây là con voi. Con rắn ở đâu nhỉ?",
+        "con-huou": "Đây là con hươu. Con rắn ở đâu nhỉ?",
+        "con-soc": "Đây là con sóc. Con rắn ở đâu nhỉ?",
+        "gau-truc": "Đây là con gấu trúc. Con rắn ở đâu nhỉ?",
+        "gau-meo": "Đây là con gấu mèo. Con rắn ở đâu nhỉ?",
+        "con-cong": "Đây là con công. Con rắn ở đâu nhỉ?"
+      },
+      "audio": "audio/con-ran_hoi.mp3"
+    }
+  ]
+}
