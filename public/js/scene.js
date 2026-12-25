@@ -1,3 +1,4 @@
+import { paint } from './util.js';
 // Ba cảnh tìm con vật: trên rừng, trên trời, dưới nước. Vẽ theo đúng khung màn hình đang có, nên điện thoại hay máy tính đều vừa.
 const R = (s) => { let a = s * 7919 + 13; return () => (a = (a * 16807) % 2147483647) / 2147483647; };
 const at = (x, y, s, b, flip) => `<g transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) scale(${flip ? -s : s} ${s})">${b}</g>`;
@@ -65,6 +66,7 @@ export function canh(box, k, con, top = 0) {
   const ys = CHO[k].map((c) => c.y), y0 = Math.min(...ys), y1 = Math.max(...ys), from = Math.max(y0 * H, top + size * 1.02);
   box.innerHTML = `<svg class="cn" width="${W}" height="${H}" aria-hidden="true">${DEFS}${nen(k, W, H, s)}</svg>` + CHO[k].map((c, i) => {
     const a = con[i], x = (W > 600 && c.r ? c.r : c.x) * W, y = from + ((c.y - y0) / (y1 - y0)) * (y1 * H - from), to = k === 'troi' ? 0.8 : c.side ? 0.72 : 0.86;
-    return `${a ? `<button class="thing an${c.c ? '' : ' free'}" data-id="${a.id}" aria-label="${a.word}" style="left:${x - size / 2}px;top:${y - size * (c.c ? 0.92 : 1)}px;width:${size}px;height:${size}px;--d:${-(i * 1.3).toFixed(1)}s"><i>${a.pic}</i></button>` : ''}${c.c ? `<svg class="che" aria-hidden="true" style="left:${x}px;top:${y}px">${at(c.side ? size * 0.42 : 0, size * (k === 'troi' ? 0.24 : 0.16), size / 118 * to, c.c, c.f)}</svg>` : ''}`;
+    return `${a ? `<button class="thing an${c.c ? '' : ' free'}" data-id="${a.id}" aria-label="${a.word}" data-css="left:${x - size / 2}px;top:${y - size * (c.c ? 0.92 : 1)}px;width:${size}px;height:${size}px;--d:${-(i * 1.3).toFixed(1)}s"><i>${a.pic}</i></button>` : ''}${c.c ? `<svg class="che" aria-hidden="true" data-css="left:${x}px;top:${y}px">${at(c.side ? size * 0.42 : 0, size * (k === 'troi' ? 0.24 : 0.16), size / 118 * to, c.c, c.f)}</svg>` : ''}`;
   }).join('');
+  paint(box);
 }

@@ -29,3 +29,7 @@ test('ba bài con vật: đủ hình, đủ tiếng, không trùng tên', async 
     for (const q of L.questions) { assert.ok(existsSync(new URL(q.audio, d))); assert.ok(q.prompt.toLowerCase().startsWith(L.vocabulary.find((v) => v.id === q.correct).word)); }
   }
 });
+test('không viết style thẳng trong HTML: web thật có CSP sẽ chặn', async () => {
+  const { readdir, readFile } = await import('node:fs/promises'), d = new URL('../public/js/', import.meta.url);
+  for (const f of (await readdir(d)).filter((x) => x.endsWith('.js'))) assert.ok(!/<[^>\n]*\sstyle="/.test(await readFile(new URL(f, d), 'utf8')), f);
+});

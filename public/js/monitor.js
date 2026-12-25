@@ -1,5 +1,5 @@
 // Hai tab theo dõi của giáo viên: Tổng quan và Học sinh.
-import { $, $$, esc, toast, ask, download, fmtDate, fmtDuration } from './util.js';
+import { $, $$, esc, paint, toast, ask, download, fmtDate, fmtDuration } from './util.js';
 import * as db from './db.js';
 import { roster, inClass, currentClass, setClass, renameClass, nameOf, animalOf, find, patch, removeStudent, tidy } from './roster.js';
 import { ANIMALS, DUNG, MUC } from './animals.js';
@@ -11,7 +11,7 @@ import * as lan from './lan.js';
 const STAR = '<svg class="sao s" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.800l3.100 6.500 7.100.9-5.200 4.900 1.300 7L12 17.700 5.700 21.100l1.300-7L1.800 9.200l7.100-.9z"/></svg>';
 const HELP = { low: 'Cần giúp', stuck: 'Đang dở bài' };
 const p = (v) => (v === null ? 'chưa có' : v + '%');
-const face = (id, size = '') => { const a = animalOf(id); return `<span class="face ${size}" style="background:${a ? a.bg : '#EFEBE1'}">${a ? a.svg : '?'}</span>`; };
+const face = (id, size = '') => { const a = animalOf(id); return `<span class="face ${size}" data-css="background:${a ? a.bg : '#EFEBE1'}">${a ? a.svg : '?'}</span>`; };
 const lessonName = (x) => esc(x.group ? `${x.title}: ${x.group}` : x.title);
 const gain = (r) => (r.stars || r.points ? ` <em class="gain">${[r.stars && `+${r.stars} sao`, r.points && `+${r.points} điểm`].filter(Boolean).join(', ')}</em>` : '');
 let guest = false;                       // đang xem nhóm "Học thử"
@@ -71,13 +71,14 @@ export function sheet(d, s) {
 /* ---------- Học sinh ---------- */
 const rowOf = (x) => `<button class="srow" data-s="${x.id}">${face(x.id)}<span class="t"><b>${esc(nameOf(x.id))}</b><small>${x.answers ? `${STAR} ${x.stars} sao, đúng ngay ${p(x.rate)}` : 'chưa học bài nào'}</small></span>${x.help ? `<em>${HELP[x.help]}</em>` : ''}</button>`;
 /** Thẻ của từng em: con vật, tên em ở dưới, rồi tới kết quả. */
-const cardOf = (x) => { const a = animalOf(x.id); return `<button class="kidcard tc" data-s="${x.id}"><span class="o" style="background:${a.bg}">${a.svg}${x.help ? `<em>${HELP[x.help]}</em>` : ''}</span><b>${esc(guest ? a.name : nameOf(x.id))}</b><small>${guest ? 'Học thử' : esc(a.name)}</small><small>${x.answers ? `${STAR} ${x.stars}, đúng ngay ${p(x.rate)}` : 'chưa học'}</small></button>`; };
+const cardOf = (x) => { const a = animalOf(x.id); return `<button class="kidcard tc" data-s="${x.id}"><span class="o" data-css="background:${a.bg}">${a.svg}${x.help ? `<em>${HELP[x.help]}</em>` : ''}</span><b>${esc(guest ? a.name : nameOf(x.id))}</b><small>${guest ? 'Học thử' : esc(a.name)}</small><small>${x.answers ? `${STAR} ${x.stars}, đúng ngay ${p(x.rate)}` : 'chưa học'}</small></button>`; };
 /** Cô chọn con vật khác cho em, chỉ hiện con mà bạn cùng lớp chưa dùng, chia theo 4 mục. */
 function pickAnimal(s) {
   const d = $('#dialog'), used = new Set(inClass(s.class).map((x) => x.avatar)), free = DUNG.filter((i) => !used.has(i));
   return new Promise((done) => {
     let got = -1;
-    d.innerHTML = `<div class="pick"><h2>Đổi con vật cho ${esc(s.name)}</h2><p>${free.length ? 'Các con chưa có bạn nào trong lớp dùng.' : 'Lớp đã dùng hết bộ hình.'}</p><div class="kho">${MUC.map((m, k) => { const l = free.filter((i) => ANIMALS[i].muc === k); return l.length ? `<h3>${m}</h3><div class="con">${l.map((i) => `<button data-k="${i}" style="background:${ANIMALS[i].bg}" aria-label="${esc(ANIMALS[i].name)}">${ANIMALS[i].svg}</button>`).join('')}</div>` : ''; }).join('')}</div><div class="row end"><button class="btn ghost" id="dlg-no">Giữ nguyên</button></div></div>`;
+    d.innerHTML = `<div class="pick"><h2>Đổi con vật cho ${esc(s.name)}</h2><p>${free.length ? 'Các con chưa có bạn nào trong lớp dùng.' : 'Lớp đã dùng hết bộ hình.'}</p><div class="kho">${MUC.map((m, k) => { const l = free.filter((i) => ANIMALS[i].muc === k); return l.length ? `<h3>${m}</h3><div class="con">${l.map((i) => `<button data-k="${i}" data-css="background:${ANIMALS[i].bg}" aria-label="${esc(ANIMALS[i].name)}">${ANIMALS[i].svg}</button>`).join('')}</div>` : ''; }).join('')}</div><div class="row end"><button class="btn ghost" id="dlg-no">Giữ nguyên</button></div></div>`;
+    paint(d);
     $$('.con button', d).forEach((b) => { b.onclick = () => { got = +b.dataset.k; d.close(); }; });
     $('#dlg-no', d).onclick = () => d.close();
     d.onclose = () => done(got);
@@ -85,7 +86,7 @@ function pickAnimal(s) {
   });
 }
 let open = '';
-const bindRows = (el, alive) => $$('.srow,.tc', el).forEach((b) => { b.onclick = () => { open = b.dataset.s; paneStudents(el, alive); scrollTo(0, 0); }; });
+const bindRows = (el, alive) => { paint(el); $$('.srow,.tc', el).forEach((b) => { b.onclick = () => { open = b.dataset.s; paneStudents(el, alive); scrollTo(0, 0); }; }); };
 export async function paneStudents(el, alive, fresh) {
   if (fresh) open = '';
   const d = await load();
@@ -102,10 +103,11 @@ async function one(el, alive, d) {
   const id = open, x = studentStats(id, d.sessions, d.attempts, d.lessons), inList = find(id), again = () => paneStudents(el, alive);
   el.innerHTML = `<div class="row tools"><button class="btn ghost" id="bk">Về danh sách</button></div>
     <div class="card who1">${face(id, 'big')}<div><h2>${esc(nameOf(id))}</h2><p>${STAR} ${x.stars} sao, ${x.points}/5 điểm. Học ${x.days} ngày${x.last ? `, gần nhất ${fmtDate(x.last)}` : ''}.</p>${x.help ? `<p class="warn"><b>${HELP[x.help]}</b></p>` : ''}</div></div>
-    ${x.answers ? `<div class="grid2"><div class="card"><h2>Đúng ngay lần đầu</h2>${x.subjects.map((q) => `<div class="meter"><span>${esc(q.name)}</span><i><u style="width:${q.rate}%" class="${q.rate < 50 ? 'lo' : ''}"></u></i><b>${q.rate}%</b><small>${q.n} câu</small></div>`).join('')}</div>
+    ${x.answers ? `<div class="grid2"><div class="card"><h2>Đúng ngay lần đầu</h2>${x.subjects.map((q) => `<div class="meter"><span>${esc(q.name)}</span><i><u data-css="width:${q.rate}%" class="${q.rate < 50 ? 'lo' : ''}"></u></i><b>${q.rate}%</b><small>${q.n} câu</small></div>`).join('')}</div>
       <div class="card"><h2>Hay nhầm</h2>${x.mixups.length ? `<p class="tags">${x.mixups.map((m) => `<span>${esc(m.right)} và ${esc(m.wrong)} <small>${m.n} lần</small></span>`).join('')}</p>` : '<p>Chưa có câu nào chọn sai.</p>'}</div></div>` : ''}
     ${x.recent.length ? `<div class="card"><h2>Sổ sao và điểm</h2><p class="hint">Tự ghi mỗi khi em học. Học lại bài cũ thì chỉ cộng phần cao hơn lần trước.</p><ul class="recent">${x.recent.slice(0, 15).map((r) => `<li><b>${lessonName(r)}</b>${gain(r)}<span>${fmtDate(r.ts)}, ${fmtDuration(r.ms)}${r.n ? `, đúng ngay ${r.ok}/${r.n} câu` : ', mới nghe bài'}${r.completed ? '' : ', chưa xong'}</span></li>`).join('')}</ul></div>` : '<div class="card"><p>Em chưa học bài nào trên máy này.</p></div>'}
     <div class="row after">${inList ? `<button class="btn small ghost" id="rn">Sửa tên</button><button class="btn small ghost" id="av">Đổi con vật</button>` : ''}<button class="btn small danger" id="rm">Xóa em và kết quả</button></div>`;
+  paint(el);
   $('#bk').onclick = () => { open = ''; again(); };
   if (inList) {
     $('#rn').onclick = async () => { const n = tidy(await ask({ title: 'Sửa tên gọi', body: `Đang là ${inList.name}.`, ok: 'Lưu', input: { label: 'Tên gọi mới' } })); if (n) { await patch(id, { name: n }); again(); } };

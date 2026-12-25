@@ -1,6 +1,8 @@
 // Hàm dùng chung. Không phụ thuộc thư viện ngoài.
 export const $ = (sel, root = document) => root.querySelector(sel);
 export const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];
+/** Web thật chặn thuộc tính style viết thẳng trong HTML (CSP), nên ghi vào data-css rồi đặt bằng lệnh. */
+export const paint = (root) => { for (const e of root.querySelectorAll('[data-css]')) { e.style.cssText = e.dataset.css; e.removeAttribute('data-css'); } };
 
 const ESC = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
 /** Mọi chữ lấy từ gói bài học hoặc file nhập vào phải qua hàm này trước khi đưa vào HTML. */
