@@ -1,0 +1,11 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { callNames, className, readTable, readText, group } from '../public/js/listfile.js';
+test('chuẩn tên lớp', () => { for (const v of ['1a', 'Lớp 1A', 'LỚP: 1a', '1 A']) assert.equal(className(v), 'Lớp 1A'); assert.equal(className('Lá Non'), 'Lá Non'); });
+test('rút tên gọi, bỏ họ, bỏ Thị Văn, trùng thì thêm chữ đầu của họ', () => assert.deepEqual(callNames(['Nguyễn Bảo An', 'LÒ THỊ MAI', 'Vàng Thị Mai', 'Giàng A Páo', 'Lê An', 'Hoàng Văn Nam', 'Trần Nguyễn Minh Châu'], true), ['Bảo An', 'Mai', 'Mai V', 'A Páo', 'An', 'Nam', 'Minh Châu']));
+test('tên đã ngắn thì giữ nguyên', () => assert.deepEqual(callNames(['Bảo An', 'Chi', 'chi']), ['Bảo An', 'Chi', 'Chi 2']));
+test('bảng có cột họ và tên, lớp; bỏ ngày sinh, địa chỉ', () => assert.deepEqual(group(readTable([['PHÒNG GD'], ['DANH SÁCH HỌC SINH'], ['STT', 'Họ và tên', 'Ngày sinh', 'Lớp'], ['1', 'Lò Thị Mai', '1/2/2020', '1B'], ['2', 'Vi Văn Tú', '', '1A'], ['3', 'Lý Hoa', '', '1a'], ['', 'Tổng số: 3']])), [{ cls: 'Lớp 1A', names: ['Tú', 'Hoa'] }, { cls: 'Lớp 1B', names: ['Mai'] }]));
+test('cột họ đệm và cột tên tách riêng, lớp ghi ở tiêu đề', () => assert.deepEqual(group(readTable([['DANH SÁCH LỚP 1A'], ['TT', 'Họ đệm', 'Tên'], ['1', 'Nguyễn Thu', 'Hà'], ['2', 'Lê', 'Bình']])), [{ cls: 'Lớp 1A', names: ['Thu Hà', 'Bình'] }]));
+test('lớp lấy từ tên trang tính', () => assert.equal(readTable([['Họ tên'], ['Lê Thị Na']], '2C')[0].cls, 'Lớp 2C'));
+test('dán chữ có đánh số', () => assert.deepEqual(group(readText('1. Nguyễn Bảo An\n2) Chi\n3 Dũng')), [{ cls: '', names: ['Bảo An', 'Chi', 'Dũng'] }]));
+test('CSV có lớp, không tiêu đề', () => assert.deepEqual(group(readText('Lò Thị Mai;1A\nVi Tú;1A\nChi;1B')).map((g) => [g.cls, g.names.length]), [['Lớp 1A', 2], ['Lớp 1B', 1]]));

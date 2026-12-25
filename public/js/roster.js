@@ -1,6 +1,7 @@
 // Danh sách lớp: tên gọi và nhân vật của từng em. Lưu trong máy (meta "roster"), tách khỏi kết quả học.
 import * as db from './db.js';
 import { ANIMALS } from './animals.js';
+import { sha256js } from './util.js';
 
 let R = { classes: [], students: [], cur: '' };
 export const roster = () => R;
@@ -9,6 +10,8 @@ const save = () => db.setMeta('roster', R);
 
 const ABC = '0123456789ABCDEFGHJKMNPQRSTVWXYZ';
 const code = (n = 8) => [...crypto.getRandomValues(new Uint8Array(n))].map((x) => ABC[x % 32]).join('');
+/** Mã và con vật tính từ lớp và tên: đưa cùng một danh sách vào nhiều máy thì mỗi em vẫn đúng một mã, một con vật. Con vật có thể trùng nhau. */
+const stamp = (key) => { const h = sha256js(new TextEncoder().encode('ban-sang|' + key.toLowerCase())), n = (i) => parseInt(h.slice(i * 2, i * 2 + 2), 16); return { code: Array.from({ length: 8 }, (_, i) => ABC[n(i) % 32]).join(''), animal: n(9) % ANIMALS.length }; };
 /** Tên gọi: bỏ khoảng trắng thừa, tối đa 24 kí tự. */
 export const tidy = (v) => String(v ?? '').normalize('NFC').replace(/\s+/g, ' ').trim().slice(0, 24);
 
@@ -17,7 +20,7 @@ export function clean(d) {
   const classes = d.classes.filter((c) => c && /^[0-9A-Z]{8}$/.test(c.id) && tidy(c.name)).map((c) => ({ id: c.id, name: tidy(c.name) }));
   const ids = new Set(classes.map((c) => c.id));
   const students = d.students.filter((s) => s && /^HS-[0-9A-Z]{8}$/.test(s.id) && ids.has(s.class) && tidy(s.name))
-    .map((s) => ({ id: s.id, name: tidy(s.name), class: s.class, avatar: Number.isInteger(s.avatar) && ANIMALS[s.avatar] ? s.avatar : null, ts: +s.ts || 0 }));
+    .map((s) => ({ id: s.id, name: tidy(s.name), class: s.class, avatar: Number.isInteger(s.avatar) && ANIMALS[s.avatar] ? s.avatar : stamp(s.id).animal, ts: +s.ts || 0 }));
   return { classes, students, cur: ids.has(d.cur) ? d.cur : classes[0]?.id || '' };
 }
 
@@ -26,10 +29,10 @@ const vi = new Intl.Collator('vi');
 export const inClass = (cid) => R.students.filter((s) => s.class === cid).sort((a, b) => vi.compare(a.name, b.name));
 export const currentClass = () => R.classes.find((c) => c.id === R.cur) || R.classes[0];
 
-/** Con vật của một mã. Em chưa chọn nhân vật thì trả về null. */
+/** Con vật của một mã. */
 export function animalOf(id) {
   const s = find(id);
-  if (s) return s.avatar === null ? null : ANIMALS[s.avatar];
+  if (s) return ANIMALS[s.avatar];
   return /^HS-\d{2}$/.test(id) ? ANIMALS[(parseInt(id.slice(3), 10) - 1) % 12] : ANIMALS[0];
 }
 export function nameOf(id) {
@@ -42,7 +45,7 @@ export async function addClass(name) {
   if (!n) return null;
   const old = R.classes.find((c) => c.name.toLowerCase() === n.toLowerCase());
   if (old) { R.cur = old.id; await save(); return old; }
-  const c = { id: code(), name: n };
+  const own = stamp('lop|' + n).code, c = { id: R.classes.some((x) => x.id === own) ? code() : own, name: n };
   R.classes.push(c); R.cur = c.id; await save();
   return c;
 }
@@ -52,12 +55,16 @@ export async function renameClass(id, name) { const c = R.classes.find((x) => x.
 /** Thêm một hay nhiều em. Trùng tên trong lớp thì báo lại để cô thêm chữ phân biệt. Trả về { added, dup } */
 export async function addStudents(names, cid) {
   const have = new Set(inClass(cid).map((s) => s.name.toLowerCase())), added = [], dup = [];
+  // Con vật chia đều trong lớp: lớp trên 12 em mới phải trùng.
+  const used = ANIMALS.map((_, i) => inClass(cid).filter((s) => s.avatar === i).length);
+  const spread = (from) => { const least = Math.min(...used); let i = from; while (used[i] > least) i = (i + 1) % used.length; used[i]++; return i; };
   for (const raw of names) {
     const name = tidy(raw);
     if (!name) continue;
     if (have.has(name.toLowerCase())) { dup.push(name); continue; }
     have.add(name.toLowerCase());
-    added.push({ id: 'HS-' + code(), name, class: cid, avatar: null, ts: Date.now() });
+    const k = stamp(`${cid}|${name}`), own = 'HS-' + k.code;
+    added.push({ id: find(own) ? 'HS-' + code() : own, name, class: cid, avatar: spread(k.animal), ts: Date.now() });
   }
   R.students.push(...added); await save();
   return { added, dup };

@@ -26,12 +26,12 @@ async function load() {
   const ids = guest ? others : c ? inClass(c.id).map((s) => s.id) : [];
   return { sessions, attempts, others, c, ids, lessons: state.lessons.map((l) => l.lesson), title: guest ? 'Học thử' : c?.name || '' };
 }
-const picker = (d) => `<div class="row between tools"><label class="field inline">Lớp<select id="cls">${roster().classes.map((x) => `<option value="${x.id}" ${!guest && x === d.c ? 'selected' : ''}>${esc(x.name)}</option>`).join('')}${d.others.length ? `<option value="" ${guest ? 'selected' : ''}>Học thử, không có tên</option>` : ''}</select></label><a class="btn primary" id="add" href="#/them-ten">Thêm học sinh</a></div>`;
+const picker = (d) => `<div class="row between tools"><label class="field inline">Lớp<select id="cls">${roster().classes.map((x) => `<option value="${x.id}" ${!guest && x === d.c ? 'selected' : ''}>${esc(x.name)}</option>`).join('')}${d.others.length ? `<option value="" ${guest ? 'selected' : ''}>Học thử, không có tên</option>` : ''}</select></label><a class="btn primary" id="add" href="#/them-ten">Đưa danh sách lớp</a></div>`;
 function bindPicker(again) {
   $('#cls').onchange = async (e) => { guest = !e.target.value; if (!guest) await setClass(e.target.value); again(); };
   $('#add').onclick = () => { state.fromTeacher = true; };
 }
-const blank = `<div class="card center"><h2>Chưa có học sinh nào</h2><p>Thêm lớp và tên gọi các em. Các em chọn tên rồi học, kết quả sẽ hiện ở đây.</p><div class="row center"><a class="btn primary big" id="add" href="#/them-ten">Thêm học sinh</a></div></div>`;
+const blank = `<div class="card center"><h2>Chưa có học sinh nào</h2><p>Đưa danh sách lớp nhà trường gửi vào đây. Mỗi em tự có một con vật, chọn tên là học được, kết quả sẽ hiện ở đây.</p><div class="row center"><a class="btn primary big" id="add" href="#/them-ten">Đưa danh sách lớp</a></div></div>`;
 const startEmpty = (el) => { el.innerHTML = blank; $('#add').onclick = () => { state.fromTeacher = true; }; };
 
 /* ---------- Tổng quan ---------- */
@@ -91,11 +91,11 @@ async function one(el, alive, d) {
     ${x.answers ? `<div class="grid2"><div class="card"><h2>Đúng ngay lần đầu</h2>${x.subjects.map((q) => `<div class="meter"><span>${esc(q.name)}</span><i><u style="width:${q.rate}%" class="${q.rate < 50 ? 'lo' : ''}"></u></i><b>${q.rate}%</b><small>${q.n} câu</small></div>`).join('')}</div>
       <div class="card"><h2>Hay nhầm</h2>${x.mixups.length ? `<p class="tags">${x.mixups.map((m) => `<span>${esc(m.right)} và ${esc(m.wrong)} <small>${m.n} lần</small></span>`).join('')}</p>` : '<p>Chưa có câu nào chọn sai.</p>'}</div></div>` : ''}
     ${x.recent.length ? `<div class="card"><h2>Sổ sao và điểm</h2><p class="hint">Tự ghi mỗi khi em học. Học lại bài cũ thì chỉ cộng phần cao hơn lần trước.</p><ul class="recent">${x.recent.slice(0, 15).map((r) => `<li><b>${lessonName(r)}</b>${gain(r)}<span>${fmtDate(r.ts)}, ${fmtDuration(r.ms)}${r.n ? `, đúng ngay ${r.ok}/${r.n} câu` : ', mới nghe bài'}${r.completed ? '' : ', chưa xong'}</span></li>`).join('')}</ul></div>` : '<div class="card"><p>Em chưa học bài nào trên máy này.</p></div>'}
-    <div class="row after">${inList ? `<button class="btn small ghost" id="rn">Sửa tên</button><button class="btn small ghost" id="av">Cho em chọn lại nhân vật</button>` : ''}<button class="btn small danger" id="rm">Xóa em và kết quả</button></div>`;
+    <div class="row after">${inList ? `<button class="btn small ghost" id="rn">Sửa tên</button><button class="btn small ghost" id="av">Đổi con vật khác</button>` : ''}<button class="btn small danger" id="rm">Xóa em và kết quả</button></div>`;
   $('#bk').onclick = () => { open = ''; again(); };
   if (inList) {
     $('#rn').onclick = async () => { const n = tidy(await ask({ title: 'Sửa tên gọi', body: `Đang là ${inList.name}.`, ok: 'Lưu', input: { label: 'Tên gọi mới' } })); if (n) { await patch(id, { name: n }); again(); } };
-    $('#av').onclick = async () => { await patch(id, { avatar: null }); toast('Lần tới vào học, em sẽ chọn lại nhân vật.'); again(); };
+    $('#av').onclick = async () => { await patch(id, { avatar: (inList.avatar + 1) % ANIMALS.length }); again(); };
   }
   $('#rm').onclick = async () => {
     if (!(await ask({ title: `Xóa ${nameOf(id)}?`, body: 'Tên, lượt học và câu trả lời của em sẽ bị xóa khỏi máy này, không khôi phục được.', ok: 'Xóa', danger: true, mustType: 'XOA' }))) return;

@@ -4,7 +4,7 @@ import * as db from './db.js';
 import { validateBundle, cmpVersion } from './bundle.js';
 import { stop as stopAudio, forget } from './audio.js';
 import { guest, choose, subject, learn, quiz, leaveStudent, inSession } from './student.js';
-import { door, names, pickAnimal, addNames } from './door.js';
+import { door, names, addNames } from './door.js';
 import { loadRoster, animalOf, nameOf } from './roster.js';
 import { teacher, lockTeacher } from './teacher.js';
 import { about } from './about.js';
@@ -12,7 +12,7 @@ import { clearFireworks } from './fireworks.js';
 
 export const SAMPLES = 'sample-lessons/';
 /** lessons: mọi bài trong máy; lesson/manifest: bài học sinh đang mở. */
-export const state = { student: null, pending: null, fromTeacher: false, subject: null, lessons: [], lesson: null, manifest: null, offlineReady: false, shellReady: false, loading: false, syncing: false };
+export const state = { student: null, fromTeacher: false, subject: null, lessons: [], lesson: null, manifest: null, offlineReady: false, shellReady: false, loading: false, syncing: false };
 
 /* ---------- Thanh trạng thái ---------- */
 export function paintBar() {
@@ -124,7 +124,7 @@ async function keepSeeding() {
 }
 
 /* ---------- Định tuyến ---------- */
-const routes = { '': door, 'hoc-sinh': names, 'nhan-vat': pickAnimal, 'them-ten': addNames, thu: guest, 'chon-bai': choose, mon: subject, hoc: learn, 'bai-tap': quiz, 'giao-vien': teacher, 'gioi-thieu': about };
+const routes = { '': door, 'hoc-sinh': names, 'them-ten': addNames, thu: guest, 'chon-bai': choose, mon: subject, hoc: learn, 'bai-tap': quiz, 'giao-vien': teacher, 'gioi-thieu': about };
 let rendering = 0;
 export async function render() {
   const my = ++rendering;
