@@ -30,6 +30,7 @@ export function paintBar() {
   $('#home').hidden = !a;
   if (!a || !state.lesson) dots([]);
   w.hidden = !a;
+  const n = $('#name'); n.hidden = !a || !!state.lesson; n.textContent = !a ? '' : /^HS-\d{2}$/.test(state.student) ? a.name : nameOf(state.student);     // tên em đang học, hiện ở trang chọn môn, chọn bài
   if (a && w.dataset.who !== state.student) { w.dataset.who = state.student; w.innerHTML = a.svg; w.style.background = a.bg; w.setAttribute('aria-label', `${nameOf(state.student)}. Đổi bạn khác`); }
 }
 /** Các chấm tiến độ trên thanh đầu trang. */

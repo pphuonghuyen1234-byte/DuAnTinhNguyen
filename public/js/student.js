@@ -102,7 +102,7 @@ export async function guest(main, alive, quiet) {
   if (group >= groups) group = 0;
   if (!alive()) return;
   main.innerHTML = `<section class="home">${topline(roster().students.length ? '#/hoc-sinh' : '#/')}
-    <h1>Chọn thẻ hình của em</h1>
+    <h1>Em chọn con vật của em</h1><p class="lead">Lần sau em vẫn chọn đúng con này nhé!</p>
         ${groups > 1 ? `<div class="tabs center" role="group" aria-label="Nhóm thẻ">${GROUPS.slice(0, groups).map((g, i) => `<button class="tab g${i}" aria-pressed="${i === group}" data-g="${i}">Nhóm ${g}</button>`).join('')}</div>` : ''}
     <div class="animals g${group}">${ANIMALS.map((a, i) => `<button class="animal" data-code="${codeOf(group * 12 + i)}"><span class="pic">${a.svg}</span><b>${esc(a.name)}</b><small>${+codeOf(group * 12 + i).slice(3)}</small></button>`).join('')}</div>
     ${state.lessons.length ? '' : state.loading ? '<p class="note">Đang tải bài học…</p>' : '<p class="note bad">Máy chưa có bài học. Nhờ thầy cô mở Cổng giáo viên để nạp bài.</p>'}
@@ -132,10 +132,7 @@ export async function front(main, alive, quiet) {
     el.onclick = () => {
       if (!inSubject(s).length) return toast(state.loading ? 'Bài đang tải, em chờ một chút nhé.' : 'Máy chưa có bài môn này. Nhờ thầy cô nạp bài.', state.loading ? '' : 'bad');
       state.subject = s.id;
-      if (roster().students.length) return go('#/hoc-sinh');               // lớp có danh sách: em chọn tên để ghi kết quả
-      state.student = codeOf(Math.floor(Math.random() * ANIMALS.length));   // chưa có danh sách: vào học luôn với một con vật bất kỳ
-      keepAwake();
-      go('#/mon');
+      go(roster().students.length ? '#/hoc-sinh' : '#/thu');   // có danh sách: em chọn tên; chưa có: em chọn con vật của mình. Không ai vào học mà không biết là em nào
     };
   });
 }
