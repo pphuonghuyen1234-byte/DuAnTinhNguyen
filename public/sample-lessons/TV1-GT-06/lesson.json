@@ -8,22 +8,22 @@
   "group": "ph, qu, v, x, y",
   "lesson_ref": "Tiếng Việt 1, tập một, Bài 26–30",
   "order": 0.21,
-  "cover": "images/quale.svg",
+  "cover": "images/quakhe.svg",
   "grade": "1",
   "objectives": [
-    "Ghép hai tiếng thành từ: quả lê, y tá, vỏ sò, quả dừa"
+    "Ghép hai tiếng thành từ: quả khế, y tá, vở vẽ, quả dừa"
   ],
   "estimated_minutes": 15,
   "vocabulary": [
     {
       "id": "w1",
-      "word": "quả lê",
+      "word": "quả khế",
       "parts": [
         "quả",
-        "lê"
+        "khế"
       ],
-      "meaning": "Quả lê.",
-      "image": "images/quale.svg",
+      "meaning": "Quả khế chín vàng.",
+      "image": "images/quakhe.svg",
       "audio": "audio/w1.mp3",
       "audio_slow": "audio/w1_cham.mp3"
     },
@@ -41,13 +41,13 @@
     },
     {
       "id": "w3",
-      "word": "vỏ sò",
+      "word": "vở vẽ",
       "parts": [
-        "vỏ",
-        "sò"
+        "vở",
+        "vẽ"
       ],
-      "meaning": "Vỏ của con sò.",
-      "image": "images/voso.svg",
+      "meaning": "Quyển vở vẽ.",
+      "image": "images/vove.svg",
       "audio": "audio/w3.mp3",
       "audio_slow": "audio/w3_cham.mp3"
     },
@@ -69,8 +69,8 @@
       "id": "q1",
       "type": "single_choice",
       "prompt": "Em chọn tiếng còn thiếu.",
-      "label": "quả lê",
-      "image": "images/quale.svg",
+      "label": "quả khế",
+      "image": "images/quakhe.svg",
       "frame": [
         "quả",
         "?"
@@ -80,7 +80,7 @@
       "options": [
         {
           "id": "a",
-          "text": "lê"
+          "text": "khế"
         },
         {
           "id": "b",
@@ -92,11 +92,11 @@
         }
       ],
       "correct": "a",
-      "explain_right": "Quả lê.",
+      "explain_right": "Quả khế.",
       "audio_right": "audio/q1_dung.mp3",
       "explain_wrong": {
-        "b": "Đây là lá. Em tìm lê nhé!",
-        "c": "Đây là xe. Em tìm lê nhé!"
+        "b": "Đây là lá. Em tìm khế nhé!",
+        "c": "Đây là xe. Em tìm khế nhé!"
       },
       "explain_audio": {
         "b": "audio/q1_b.mp3",
@@ -147,40 +147,40 @@
       "id": "q3",
       "type": "single_choice",
       "prompt": "Em chọn tiếng còn thiếu.",
-      "label": "vỏ sò",
-      "image": "images/voso.svg",
+      "label": "vở vẽ",
+      "image": "images/vove.svg",
       "frame": [
-        "?",
-        "sò"
+        "vở",
+        "?"
       ],
       "join": "",
       "audio": "audio/q3.mp3",
       "options": [
         {
           "id": "a",
-          "text": "vở"
+          "text": "vẽ"
         },
         {
           "id": "b",
-          "text": "vỏ"
+          "text": "vé"
         },
         {
           "id": "c",
-          "text": "phở"
+          "text": "xe"
         }
       ],
-      "correct": "b",
-      "explain_right": "Vỏ sò.",
+      "correct": "a",
+      "explain_right": "Vở vẽ.",
       "audio_right": "audio/q3_dung.mp3",
       "explain_wrong": {
-        "a": "Đây là vở. Em tìm vỏ nhé!",
-        "c": "Đây là phở. Em tìm vỏ nhé!"
+        "b": "Đây là vé. Em tìm vẽ nhé!",
+        "c": "Đây là xe. Em tìm vẽ nhé!"
       },
       "explain_audio": {
-        "a": "audio/q3_a.mp3",
+        "b": "audio/q3_b.mp3",
         "c": "audio/q3_c.mp3"
       },
-      "teacher_tip": "Cho đọc nối vỏ, vở."
+      "teacher_tip": "Cho đọc nối vẽ, vé."
     },
     {
       "id": "q4",
@@ -251,8 +251,8 @@
       "explain_right": "Quả dừa.",
       "audio_right": "audio/q5_dung.mp3",
       "explain_wrong": {
-        "a": "Chưa đúng. Em nghe lại nhé. Quả dừa.",
-        "c": "Chưa đúng. Em nghe lại nhé. Quả dừa."
+        "a": "Đây là xe. Em tìm quả nhé!",
+        "c": "Đây là vé. Em tìm quả nhé!"
       },
       "explain_audio": {
         "a": "audio/q5_a.mp3",

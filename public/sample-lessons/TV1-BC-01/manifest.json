@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "bundle_id": "TV1-BC-01",
-  "bundle_version": "2.1.0",
+  "bundle_version": "2.2.0",
   "created_at": "2026-12-22",
   "title": "Bảng chữ cái",
   "subject": "Tiếng Việt",
@@ -204,14 +204,14 @@
     {
       "path": "audio/o.mp3",
       "type": "audio",
-      "size_bytes": 12582,
-      "sha256": "fb5d1ca9cba2db21cd8c09e84c2c075d28bd7dc87876d854b229d272e90992cc"
+      "size_bytes": 11328,
+      "sha256": "4813073924530e4d251f437cf66fd8eab7576f33ed8a1ca6b77f6d9b8c1552b2"
     },
     {
       "path": "audio/o_cham.mp3",
       "type": "audio",
-      "size_bytes": 15926,
-      "sha256": "c2716b82c827bb95796cf3f35c092e8903c44573691efa61a8bbdd9ec7416dae"
+      "size_bytes": 14254,
+      "sha256": "a91150ba3d4ba7e8e45fe421fe903e84560d3b4ace3bfea41f10000b6cd348ba"
     },
     {
       "path": "audio/oo.mp3",
@@ -582,8 +582,8 @@
     {
       "path": "images/o.svg",
       "type": "image",
-      "size_bytes": 2917,
-      "sha256": "6bbc07807984598bd7d6382184fdb9617cd20a0708a8e329979993b9963e2996"
+      "size_bytes": 915,
+      "sha256": "6194de25233fc42bbfe0e1eab27b41e355f2822130bf5f0c4741fd2ef2cbc7f7"
     },
     {
       "path": "images/oo.svg",
@@ -661,13 +661,13 @@
       "path": "lesson.json",
       "type": "lesson",
       "size_bytes": 11205,
-      "sha256": "a35cd18594066f235f682f6863e1a726c7f5df054546543608cfdbf275131f29"
+      "sha256": "a2b64fcd6fba25f51dc2c6dd29796108e6cef0c00959b590e80d59cb121862f3"
     },
     {
       "path": "pdf/TV1-BC-01_A4.pdf",
       "type": "pdf",
-      "size_bytes": 197456,
-      "sha256": "99afbd91788a5206d6d5321cf53d26c3ab27b1654bb527f19b63b0b46e3806e0"
+      "size_bytes": 199011,
+      "sha256": "21dbecee2aea4bb04807542e8ee41b9af3fad51cd7dfc2fd18daeb1035deb06e"
     }
   ],
   "qa": {

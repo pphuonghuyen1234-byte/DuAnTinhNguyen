@@ -73,9 +73,9 @@
     {
       "id": "c7",
       "letter": "ch",
-      "word": "chó",
-      "meaning": "Từ “chó” có ch.",
-      "image": "images/cho.svg",
+      "word": "chỉ",
+      "meaning": "Từ “chỉ” có ch.",
+      "image": "images/chi.svg",
       "audio": "audio/c7.mp3",
       "audio_slow": "audio/c7_cham.mp3"
     },
@@ -196,8 +196,8 @@
       "id": "q4",
       "type": "single_choice",
       "prompt": "Chữ nào đứng đầu?",
-      "label": "chó",
-      "image": "images/cho.svg",
+      "label": "chỉ",
+      "image": "images/chi.svg",
       "audio": "audio/q4.mp3",
       "options": [
         {
@@ -214,11 +214,11 @@
         }
       ],
       "correct": "a",
-      "explain_right": "Chó.",
+      "explain_right": "Chỉ.",
       "audio_right": "audio/q4_dung.mp3",
       "explain_wrong": {
-        "b": "Chưa đúng. Em nghe lại nhé. Chó.",
-        "c": "Chưa đúng. Em nghe lại nhé. Chó."
+        "b": "Chưa đúng. Em nghe lại nhé. Chỉ.",
+        "c": "Chưa đúng. Em nghe lại nhé. Chỉ."
       },
       "explain_audio": {
         "b": "audio/q4_b.mp3",

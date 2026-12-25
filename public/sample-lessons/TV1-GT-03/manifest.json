@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "bundle_id": "TV1-GT-03",
-  "bundle_version": "2.1.0",
+  "bundle_version": "2.2.0",
   "created_at": "2026-12-22",
   "title": "Nhóm 3: Ghép từ",
   "subject": "Tiếng Việt",
@@ -13,7 +13,7 @@
       "path": "audio/q1.mp3",
       "type": "audio",
       "size_bytes": 23240,
-      "sha256": "e6506cd559a7cdcbdf0c9aee79ecec0b202958968b99d5a11e5c3ed0874f998c"
+      "sha256": "5dfd31c3fc8227cd53a9ec68dd2f444736a83549074d88652212167065fcc09d"
     },
     {
       "path": "audio/q1_a.mp3",
@@ -31,7 +31,7 @@
       "path": "audio/q1_dung.mp3",
       "type": "audio",
       "size_bytes": 8821,
-      "sha256": "94bc0049d2b4941931c223ab20e8080206edc638651453b0133eb13f32d75785"
+      "sha256": "fbdcceea8e0fdc1e31c762df85793f5d472b35b9e42e4d275f9f0df78bad60bc"
     },
     {
       "path": "audio/q2.mp3",
@@ -91,7 +91,7 @@
       "path": "audio/q4_b.mp3",
       "type": "audio",
       "size_bytes": 21568,
-      "sha256": "bc738722a40ab3126c7efa9097c0463a9d977f753ba800626665dc5bbc42a519"
+      "sha256": "cfb5e270b8176c594c730fb8ebbf930709f1d8d2edbd7e3236df0e69ab689441"
     },
     {
       "path": "audio/q4_c.mp3",
@@ -114,14 +114,14 @@
     {
       "path": "audio/q5_a.mp3",
       "type": "audio",
-      "size_bytes": 27211,
-      "sha256": "b9ad206e062b890c3a83b9604ef9a237fc704a9f5efe4662970684790898e1ea"
+      "size_bytes": 20524,
+      "sha256": "0025dbe8f88d2c804f666a1384ffb1863aa158ce94c467d6c55470eb2f375d5c"
     },
     {
       "path": "audio/q5_c.mp3",
       "type": "audio",
-      "size_bytes": 27211,
-      "sha256": "b9ad206e062b890c3a83b9604ef9a237fc704a9f5efe4662970684790898e1ea"
+      "size_bytes": 20941,
+      "sha256": "02d8f8d4f8ecdf3bc8e2d1246b87103915d94cc2326c9d87c12df5faabe4780b"
     },
     {
       "path": "audio/q5_dung.mp3",
@@ -133,13 +133,13 @@
       "path": "audio/w1.mp3",
       "type": "audio",
       "size_bytes": 8821,
-      "sha256": "94bc0049d2b4941931c223ab20e8080206edc638651453b0133eb13f32d75785"
+      "sha256": "fbdcceea8e0fdc1e31c762df85793f5d472b35b9e42e4d275f9f0df78bad60bc"
     },
     {
       "path": "audio/w1_cham.mp3",
       "type": "audio",
-      "size_bytes": 10910,
-      "sha256": "3f2b924b778a1cc54601e4138d9d868c727ec5cf6cf0744fb9cec6569394876a"
+      "size_bytes": 10701,
+      "sha256": "e7d548ed6daeeeb1b7266863c95080909a616c335903a52ab9caf5b1a20a0b0d"
     },
     {
       "path": "audio/w2.mp3",
@@ -178,10 +178,10 @@
       "sha256": "c97658860b5dfa7d3e24c61f936c3327c72fd3ae7e4e5894f0ac8df14d9291ab"
     },
     {
-      "path": "images/cahe.svg",
+      "path": "images/chuhe.svg",
       "type": "image",
-      "size_bytes": 717,
-      "sha256": "84e2ecd0b0aa9bfdc383d27aba81e3ee0ecf02c1d40d445964aaba2031ca7c3d"
+      "size_bytes": 8625,
+      "sha256": "3b39d05a87ed2098f66c893616ede3415cf66b3878b996222fb56f4759b72b63"
     },
     {
       "path": "images/chukhi.svg",
@@ -204,14 +204,14 @@
     {
       "path": "lesson.json",
       "type": "lesson",
-      "size_bytes": 6066,
-      "sha256": "b5bc3709eab2ff1b5e6262f2d79e960fdf49ef891daf33022c53a400c3c9b6c8"
+      "size_bytes": 6052,
+      "sha256": "088d434926794808151e051523e85399babba148c1cdc651e6a7a17b3de2071e"
     },
     {
       "path": "pdf/TV1-GT-03_A4.pdf",
       "type": "pdf",
-      "size_bytes": 80705,
-      "sha256": "3020311da5a96a3d8c8a904d0eeb7a6de22b37c00ec1b5d915164599f93c1b7c"
+      "size_bytes": 97023,
+      "sha256": "c65f398a6b2666e03264742d284f02dfb7a92e08887b7faa1da2141fa2b886b1"
     }
   ],
   "qa": {

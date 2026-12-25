@@ -8,22 +8,22 @@
   "group": "i, k, h, l, u, ư, ch, kh",
   "lesson_ref": "Tiếng Việt 1, tập một, Bài 11–15",
   "order": 0.12,
-  "cover": "images/cahe.svg",
+  "cover": "images/chuhe.svg",
   "grade": "1",
   "objectives": [
-    "Ghép hai tiếng thành từ: cá hề, lá đỏ, đi bộ, chú khỉ"
+    "Ghép hai tiếng thành từ: chú hề, lá đỏ, đi bộ, chú khỉ"
   ],
   "estimated_minutes": 15,
   "vocabulary": [
     {
       "id": "w1",
-      "word": "cá hề",
+      "word": "chú hề",
       "parts": [
-        "cá",
+        "chú",
         "hề"
       ],
-      "meaning": "Con cá hề.",
-      "image": "images/cahe.svg",
+      "meaning": "Một chú hề.",
+      "image": "images/chuhe.svg",
       "audio": "audio/w1.mp3",
       "audio_slow": "audio/w1_cham.mp3"
     },
@@ -69,10 +69,10 @@
       "id": "q1",
       "type": "single_choice",
       "prompt": "Em chọn tiếng còn thiếu.",
-      "label": "cá hề",
-      "image": "images/cahe.svg",
+      "label": "chú hề",
+      "image": "images/chuhe.svg",
       "frame": [
-        "cá",
+        "chú",
         "?"
       ],
       "join": "",
@@ -92,7 +92,7 @@
         }
       ],
       "correct": "b",
-      "explain_right": "Cá hề.",
+      "explain_right": "Chú hề.",
       "audio_right": "audio/q1_dung.mp3",
       "explain_wrong": {
         "a": "Đây là hổ. Em tìm hề nhé!",
@@ -201,7 +201,7 @@
         },
         {
           "id": "b",
-          "text": "chó"
+          "text": "lá"
         },
         {
           "id": "c",
@@ -212,7 +212,7 @@
       "explain_right": "Chú khỉ.",
       "audio_right": "audio/q4_dung.mp3",
       "explain_wrong": {
-        "b": "Đây là chó. Em tìm khỉ nhé!",
+        "b": "Đây là lá. Em tìm khỉ nhé!",
         "c": "Đây là hổ. Em tìm khỉ nhé!"
       },
       "explain_audio": {
@@ -251,8 +251,8 @@
       "explain_right": "Chú khỉ.",
       "audio_right": "audio/q5_dung.mp3",
       "explain_wrong": {
-        "a": "Chưa đúng. Em nghe lại nhé. Chú khỉ.",
-        "c": "Chưa đúng. Em nghe lại nhé. Chú khỉ."
+        "a": "Đây là cá. Em tìm chú nhé!",
+        "c": "Đây là lá. Em tìm chú nhé!"
       },
       "explain_audio": {
         "a": "audio/q5_a.mp3",

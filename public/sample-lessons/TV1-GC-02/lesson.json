@@ -11,7 +11,7 @@
   "cover": "images/co_.svg",
   "grade": "1",
   "objectives": [
-    "Ghép chữ và dấu thành tiếng: bò, cỏ, bọ, đỗ, dê"
+    "Ghép chữ và dấu thành tiếng: bò, cỏ, bố, đỗ, dế"
   ],
   "estimated_minutes": 15,
   "vocabulary": [
@@ -47,15 +47,15 @@
     },
     {
       "id": "t3",
-      "word": "bọ",
+      "word": "bố",
       "parts": [
         "b",
-        "o",
-        "nặng"
+        "ô",
+        "sắc"
       ],
       "join": "+",
-      "meaning": "Con bọ.",
-      "image": "images/bo_.svg",
+      "meaning": "Đây là bố.",
+      "image": "images/bo3.svg",
       "audio_tron": "audio/t3_tron.mp3",
       "audio": "audio/t3.mp3",
       "audio_slow": "audio/t3_cham.mp3"
@@ -77,14 +77,15 @@
     },
     {
       "id": "t5",
-      "word": "dê",
+      "word": "dế",
       "parts": [
         "d",
-        "ê"
+        "ê",
+        "sắc"
       ],
       "join": "+",
-      "meaning": "Con dê.",
-      "image": "images/de.svg",
+      "meaning": "Con dế.",
+      "image": "images/de2.svg",
       "audio_tron": "audio/t5_tron.mp3",
       "audio": "audio/t5.mp3",
       "audio_slow": "audio/t5_cham.mp3"
@@ -95,11 +96,11 @@
       "id": "q1",
       "type": "single_choice",
       "prompt": "Em chọn dấu còn thiếu.",
-      "label": "bọ",
-      "image": "images/bo_.svg",
+      "label": "bố",
+      "image": "images/bo3.svg",
       "frame": [
         "b",
-        "o",
+        "ô",
         "?"
       ],
       "join": "+",
@@ -107,25 +108,25 @@
       "options": [
         {
           "id": "a",
-          "text": "hỏi",
-          "tone": "hoi"
+          "text": "huyền",
+          "tone": "huyen"
         },
         {
           "id": "b",
-          "text": "nặng",
-          "tone": "nang"
+          "text": "sắc",
+          "tone": "sac"
         }
       ],
       "correct": "b",
-      "explain_right": "Bọ.",
+      "explain_right": "Bố.",
       "audio_right": "audio/q1_dung.mp3",
       "explain_wrong": {
-        "a": "Ghép vậy thành bỏ. Em tìm bọ nhé!"
+        "a": "Ghép vậy thành bồ. Em tìm bố nhé!"
       },
       "explain_audio": {
         "a": "audio/q1_a.mp3"
       },
-      "teacher_tip": "Dấu nặng nằm dưới chữ."
+      "teacher_tip": "Đưa tay đi lên theo dấu sắc."
     },
     {
       "id": "q2",
@@ -203,11 +204,12 @@
       "id": "q4",
       "type": "single_choice",
       "prompt": "Em chọn chữ còn thiếu.",
-      "label": "dê",
-      "image": "images/de.svg",
+      "label": "dế",
+      "image": "images/de2.svg",
       "frame": [
         "?",
-        "ê"
+        "ê",
+        "sắc"
       ],
       "join": "+",
       "audio": "audio/q4.mp3",
@@ -222,10 +224,10 @@
         }
       ],
       "correct": "b",
-      "explain_right": "Dê.",
+      "explain_right": "Dế.",
       "audio_right": "audio/q4_dung.mp3",
       "explain_wrong": {
-        "a": "Ghép vậy thành đê. Em tìm dê nhé!"
+        "a": "Ghép vậy thành đế. Em tìm dế nhé!"
       },
       "explain_audio": {
         "a": "audio/q4_a.mp3"

@@ -11,7 +11,7 @@
   "cover": "images/ho.svg",
   "grade": "1",
   "objectives": [
-    "Ghép chữ và dấu thành tiếng: lá, hổ, chó, khỉ, lọ"
+    "Ghép chữ và dấu thành tiếng: lá, hổ, chỉ, khỉ, lọ"
   ],
   "estimated_minutes": 15,
   "vocabulary": [
@@ -47,15 +47,15 @@
     },
     {
       "id": "t3",
-      "word": "chó",
+      "word": "chỉ",
       "parts": [
         "ch",
-        "o",
-        "sắc"
+        "i",
+        "hỏi"
       ],
       "join": "+",
-      "meaning": "Con chó.",
-      "image": "images/cho.svg",
+      "meaning": "Cuộn chỉ.",
+      "image": "images/chi.svg",
       "audio_tron": "audio/t3_tron.mp3",
       "audio": "audio/t3.mp3",
       "audio_slow": "audio/t3_cham.mp3"
@@ -166,12 +166,12 @@
       "id": "q3",
       "type": "single_choice",
       "prompt": "Em chọn chữ còn thiếu.",
-      "label": "chó",
-      "image": "images/cho.svg",
+      "label": "chỉ",
+      "image": "images/chi.svg",
       "frame": [
         "?",
-        "o",
-        "sắc"
+        "i",
+        "hỏi"
       ],
       "join": "+",
       "audio": "audio/q3.mp3",
@@ -186,15 +186,15 @@
         }
       ],
       "correct": "a",
-      "explain_right": "Chó.",
+      "explain_right": "Chỉ.",
       "audio_right": "audio/q3_dung.mp3",
       "explain_wrong": {
-        "b": "Ghép vậy thành khó. Em tìm chó nhé!"
+        "b": "Ghép vậy thành khỉ. Em tìm chỉ nhé!"
       },
       "explain_audio": {
         "b": "audio/q3_b.mp3"
       },
-      "teacher_tip": "Cho đọc nối chó, khó."
+      "teacher_tip": "Cho đọc nối chỉ, khỉ."
     },
     {
       "id": "q4",

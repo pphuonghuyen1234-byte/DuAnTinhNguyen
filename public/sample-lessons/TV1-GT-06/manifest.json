@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "bundle_id": "TV1-GT-06",
-  "bundle_version": "2.1.0",
+  "bundle_version": "2.2.0",
   "created_at": "2026-12-22",
   "title": "Nhóm 6: Ghép từ",
   "subject": "Tiếng Việt",
@@ -12,26 +12,26 @@
     {
       "path": "audio/q1.mp3",
       "type": "audio",
-      "size_bytes": 23031,
-      "sha256": "0511e2a7175d767c9ee0f2f31313129996212db474a0b35a68cc12f643b50282"
+      "size_bytes": 23449,
+      "sha256": "b5507e56bff1be8911ba6ba04698a03b17731f49ec4c16be9e12df76c4ee5b81"
     },
     {
       "path": "audio/q1_b.mp3",
       "type": "audio",
-      "size_bytes": 21359,
-      "sha256": "1e2df2551aaa3d4c85815d2be3f46ef89af706d8ea60ed1a7db4df5d7835e858"
+      "size_bytes": 21150,
+      "sha256": "eb216c8d53f87a0a9e7c11643a2b73451972ef49a2d46857ee02c4e1ebec4edb"
     },
     {
       "path": "audio/q1_c.mp3",
       "type": "audio",
-      "size_bytes": 21568,
-      "sha256": "d6523060450c493f7c0482bcb8246f1283079b4c48178559c9721ef88c6f9d93"
+      "size_bytes": 21359,
+      "sha256": "a8e31f94eac2b9ffbc587dbca04f7dfc27a63430e54e4ffc57c035dd625a9155"
     },
     {
       "path": "audio/q1_dung.mp3",
       "type": "audio",
-      "size_bytes": 8612,
-      "sha256": "f191e63d889a252c4f1cd50e8a834a7086992bfabe8aae38a261adf203aa8818"
+      "size_bytes": 9030,
+      "sha256": "695fd8cc2547e1ded41b2850a66f2718f908d28959451a03e0b6ffb9dee9e04c"
     },
     {
       "path": "audio/q2.mp3",
@@ -60,8 +60,8 @@
     {
       "path": "audio/q3.mp3",
       "type": "audio",
-      "size_bytes": 24076,
-      "sha256": "44c6ebd9e11da9ba6b8dfdbd6428d7b57666622ad3ad88238b7abb00ec37b7ba"
+      "size_bytes": 23240,
+      "sha256": "d79afa0edd195f7d497667facfbd3311217b36ce7afd995fc32b1017c16809cd"
     },
     {
       "path": "audio/q3_a.mp3",
@@ -70,16 +70,22 @@
       "sha256": "1318d750504df9fd85641c1eae82e9927607c0261231bf313ea2edd0bbe045b3"
     },
     {
+      "path": "audio/q3_b.mp3",
+      "type": "audio",
+      "size_bytes": 20524,
+      "sha256": "e4446929213cdaf093a230b78d4a6aa5be2e127df09024a56714f95d16fab828"
+    },
+    {
       "path": "audio/q3_c.mp3",
       "type": "audio",
-      "size_bytes": 20315,
-      "sha256": "d36687f3fca3f3c7f103ab9cd5172a6417ee8d2c6c66aae80f0b6c298c6660fe"
+      "size_bytes": 20941,
+      "sha256": "b9f194256c53d3322ed1f2806dc58d3c23586b03612f23ab67f6c15b39473b1f"
     },
     {
       "path": "audio/q3_dung.mp3",
       "type": "audio",
-      "size_bytes": 9657,
-      "sha256": "094123a3ed9d12de050f16ffbb8708144ddff88a6f044ea2224825193144a8ce"
+      "size_bytes": 8821,
+      "sha256": "958149408327cdb61363d790b369038fbdad597c1c79829cacd3a34aee22e291"
     },
     {
       "path": "audio/q4.mp3",
@@ -114,14 +120,14 @@
     {
       "path": "audio/q5_a.mp3",
       "type": "audio",
-      "size_bytes": 27420,
-      "sha256": "6cfa9a6a78c9fa013a8352b828455190f8b7cbd4795441f1d683db2e4ea124be"
+      "size_bytes": 20941,
+      "sha256": "cdf51194df8c445f5135ee78b29381cbbe350b751b4bfe9b2e31d54ebff6cc3b"
     },
     {
       "path": "audio/q5_c.mp3",
       "type": "audio",
-      "size_bytes": 27420,
-      "sha256": "6cfa9a6a78c9fa013a8352b828455190f8b7cbd4795441f1d683db2e4ea124be"
+      "size_bytes": 20733,
+      "sha256": "be4cd3a39e0848fe16ba3b266e06d2946c66bac839382e407f8aa7fbbff0420e"
     },
     {
       "path": "audio/q5_dung.mp3",
@@ -132,14 +138,14 @@
     {
       "path": "audio/w1.mp3",
       "type": "audio",
-      "size_bytes": 8612,
-      "sha256": "f191e63d889a252c4f1cd50e8a834a7086992bfabe8aae38a261adf203aa8818"
+      "size_bytes": 9030,
+      "sha256": "695fd8cc2547e1ded41b2850a66f2718f908d28959451a03e0b6ffb9dee9e04c"
     },
     {
       "path": "audio/w1_cham.mp3",
       "type": "audio",
-      "size_bytes": 10493,
-      "sha256": "7493895e01579bc87fceec86b3c0f591bee73b3875ad2c2ca6faeb7fb9519ac1"
+      "size_bytes": 10910,
+      "sha256": "8706a36ed5f55692b321b1ba4ad6389896d719c1873d924343b4690e028754a9"
     },
     {
       "path": "audio/w2.mp3",
@@ -156,14 +162,14 @@
     {
       "path": "audio/w3.mp3",
       "type": "audio",
-      "size_bytes": 9657,
-      "sha256": "094123a3ed9d12de050f16ffbb8708144ddff88a6f044ea2224825193144a8ce"
+      "size_bytes": 8821,
+      "sha256": "958149408327cdb61363d790b369038fbdad597c1c79829cacd3a34aee22e291"
     },
     {
       "path": "audio/w3_cham.mp3",
       "type": "audio",
-      "size_bytes": 11955,
-      "sha256": "c34e71f637df1a6a9cdf55e19a40fee03b06bdd092f1ec5681f56d3428b2347b"
+      "size_bytes": 10910,
+      "sha256": "1d3fdcd85491cb99c260f20354b5f91238d15a3ec8201478e1a9ccde37d47f1c"
     },
     {
       "path": "audio/w4.mp3",
@@ -184,16 +190,16 @@
       "sha256": "3fda8640499c43b81eceea4cd659db6ed37f3559dd4c029d6cdae86c5287b704"
     },
     {
-      "path": "images/quale.svg",
+      "path": "images/quakhe.svg",
       "type": "image",
-      "size_bytes": 1663,
-      "sha256": "69e3c19addd4dadf2d9aebf2ba550d4a73169579f76ff96c9a56b10508226089"
+      "size_bytes": 895,
+      "sha256": "8442176aab70aff8447a69b9d8d4e6db191e43af5212f19a7fadb45dc6e4e19d"
     },
     {
-      "path": "images/voso.svg",
+      "path": "images/vove.svg",
       "type": "image",
-      "size_bytes": 617,
-      "sha256": "44791272cf887021c7dd25fd4a2af020dd9da8efe67ba634c13efa7d0c55b976"
+      "size_bytes": 962,
+      "sha256": "e43dc2bcbba27d599ff36c0b806349a75dc3efc4a3b89ebe3dec41ecd71710e0"
     },
     {
       "path": "images/yta.svg",
@@ -204,14 +210,14 @@
     {
       "path": "lesson.json",
       "type": "lesson",
-      "size_bytes": 6020,
-      "sha256": "f2044991ca3b397ba245d8cee972dfdd54481b33820ed7fe95df1190e14d59fd"
+      "size_bytes": 6024,
+      "sha256": "01666b0a5fdf099879838fbf53ff1151bf9ab417f470e9bf3867266bd48c85fa"
     },
     {
       "path": "pdf/TV1-GT-06_A4.pdf",
       "type": "pdf",
-      "size_bytes": 72997,
-      "sha256": "00e63b79db0dcb864309e09e89a160a4ad71be59bcde35433e76f96ce42dfbb6"
+      "size_bytes": 76838,
+      "sha256": "d21ced1c8f3ae1f4b452a767423759d1b36840a6906a034adf0b5949470aa42e"
     }
   ],
   "qa": {
