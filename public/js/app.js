@@ -168,6 +168,8 @@ export function keepAwake() { clearTimeout(idle); if (state.student) idle = setT
 
 /* ---------- Service worker ---------- */
 async function setupSW() {
+  // Bản gói một file HTML: mọi thứ đã nằm sẵn trong file.
+  if (globalThis.ONE_FILE) { state.shellReady = true; state.offlineReady = !!state.lessonsReady; return paintBar(); }
   if (!('serviceWorker' in navigator)) return;
   const reg = await navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' });
   const offer = (w) => {
