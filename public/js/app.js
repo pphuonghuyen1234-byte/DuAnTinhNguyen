@@ -4,8 +4,8 @@ import * as db from './db.js';
 import { validateBundle, cmpVersion } from './bundle.js';
 import { stop as stopAudio, forget } from './audio.js';
 import { front, guest, choose, subject, learn, quiz, leaveStudent, inSession } from './student.js';
-import { names, addNames } from './door.js';
-import { loadRoster, roster, animalOf, nameOf } from './roster.js';
+import { addNames } from './door.js';
+import { loadRoster, animalOf, nameOf } from './roster.js';
 import { teacher, lockTeacher } from './teacher.js';
 import { about } from './about.js';
 import { clearFireworks } from './fireworks.js';
@@ -39,7 +39,7 @@ export function dots(list, label = '') {
   el.innerHTML = list.map((c) => `<i class="${c}"></i>`).join('');
   if (label) el.setAttribute('aria-label', label); else el.removeAttribute('aria-label');
 }
-$('#home').onclick = () => { stopAudio(); go(state.lesson ? '#/mon' : state.subject ? '#/chon-bai' : roster().students.length ? '#/hoc-sinh' : '#/'); };
+$('#home').onclick = () => { stopAudio(); go(state.lesson ? '#/mon' : state.subject ? '#/chon-bai' : '#/'); };
 export const setSyncing = (v) => { state.syncing = v; paintBar(); };
 
 $('#who').onclick = async () => {
@@ -126,7 +126,7 @@ async function keepSeeding() {
 }
 
 /* ---------- Định tuyến ---------- */
-const routes = { '': front, 'hoc-sinh': names, 'them-ten': addNames, thu: guest, 'chon-bai': choose, mon: subject, hoc: learn, 'bai-tap': quiz, 'giao-vien': teacher, 'gioi-thieu': about };
+const routes = { '': front, 'hoc-sinh': front, 'them-ten': addNames, thu: guest, 'chon-bai': choose, mon: subject, hoc: learn, 'bai-tap': quiz, 'giao-vien': teacher, 'gioi-thieu': about };
 let rendering = 0;
 export async function render() {
   const my = ++rendering;
@@ -135,7 +135,7 @@ export async function render() {
   const name = location.hash.replace(/^#\/?/, '').split('/')[0];
   if (name !== 'giao-vien' && name !== 'them-ten') lockTeacher();
   if (name === 'hoc-sinh' || name === '') state.fromTeacher = false;
-  if (/^(chon-bai|mon|hoc|bai-tap)$/.test(name) && !state.student) return void location.replace(roster().students.length ? '#/hoc-sinh' : '#/');
+  if (/^(chon-bai|mon|hoc|bai-tap)$/.test(name) && !state.student) return void location.replace('#/');
   if ((name === 'mon' && !state.subject) || (/^(hoc|bai-tap)$/.test(name) && !inSession())) return void location.replace('#/chon-bai');
   if (!/^(chon-bai|mon|hoc|bai-tap)$/.test(name) && state.student) await leaveStudent(false);
   const main = $('#main');

@@ -5,7 +5,7 @@ import * as audio from './audio.js';
 import { ANIMALS } from './animals.js';
 import { animalOf, roster } from './roster.js';
 import { state, go, paintBar, keepAwake, dots } from './app.js';
-import { topline } from './door.js';
+import { topline, hello, names } from './door.js';
 import { quietPush } from './lan.js';
 import { allSubjects, subjectOf } from './subjects.js';
 import { reckon, NEED, RUN } from './rewards.js';
@@ -63,7 +63,7 @@ export async function leaveStudent(goHome = true) {
   ses = null; state.student = null; state.lesson = null; state.subject = null;
   clearFireworks(); $('#stars').hidden = true;
   quietPush();
-  if (goHome) go(roster().students.length ? '#/hoc-sinh' : '#/'); else paintBar();
+  if (goHome) go('#/'); else paintBar();
 }
 
 /** Bấm nhầm bài thì quay lại chọn, phần đã học vẫn được lưu. */
@@ -95,17 +95,18 @@ const praise = () => audio.playApp('audio/khen1.mp3');
 
 /* ---------- 1. Học thử bằng thẻ hình, không cần tên ---------- */
 let group = 0;
-export async function guest(main, alive, quiet) {
+export async function guest(main, alive, quiet, atHome = !roster().students.length) {
   if (quiet && !$('.note', main)) return;   // trang thẻ không phụ thuộc bài học, khỏi vẽ lại
   if (state.student) await leaveStudent(false);
   const cards = (await db.meta('cards')) || 12, groups = cards / 12;
   if (group >= groups) group = 0;
   if (!alive()) return;
-  main.innerHTML = `<section class="home">${topline(roster().students.length ? '#/hoc-sinh' : '#/')}
-    <h1>Em chọn con vật của em</h1><p class="lead">Lần sau em vẫn chọn đúng con này nhé!</p>
+  main.innerHTML = `<section class="home">${atHome ? hello('Em là bạn nào?') : topline('#/')}
+    <h1>Em chọn thẻ của mình</h1><p class="lead">Lần sau em vẫn chọn đúng thẻ này nhé!</p>
         ${groups > 1 ? `<div class="tabs center" role="group" aria-label="Nhóm thẻ">${GROUPS.slice(0, groups).map((g, i) => `<button class="tab g${i}" aria-pressed="${i === group}" data-g="${i}">Nhóm ${g}</button>`).join('')}</div>` : ''}
     <div class="animals g${group}">${ANIMALS.map((a, i) => `<button class="animal" data-code="${codeOf(group * 12 + i)}"><span class="pic">${a.svg}</span><b>${esc(a.name)}</b><small>${+codeOf(group * 12 + i).slice(3)}</small></button>`).join('')}</div>
     ${state.lessons.length ? '' : state.loading ? '<p class="note">Đang tải bài học…</p>' : '<p class="note bad">Máy chưa có bài học. Nhờ thầy cô mở Cổng giáo viên để nạp bài.</p>'}
+    ${atHome ? '<nav class="foot"><a href="#/gioi-thieu">Về Bản Sáng</a></nav>' : ''}
   </section>`;
   $$('.animal', main).forEach((b, i) => {
     $('.pic', b).style.background = ANIMALS[i].bg;
@@ -113,29 +114,14 @@ export async function guest(main, alive, quiet) {
       if (!state.lessons.length) return toast(state.loading ? 'Bài đang tải, em chờ một chút nhé.' : 'Máy chưa có bài học. Nhờ thầy cô nạp bài.', state.loading ? '' : 'bad');
       state.student = b.dataset.code;
       keepAwake();
-      go(state.subject ? '#/mon' : '#/chon-bai');
+      go('#/chon-bai');
     };
   });
-  $$('.tab', main).forEach((b) => { b.onclick = () => { group = +b.dataset.g; guest(main, alive); }; });
+  $$('.tab', main).forEach((b) => { b.onclick = () => { group = +b.dataset.g; guest(main, alive, false, atHome); }; });
 }
 
-/* ---------- Trang đầu: vào web là thấy bài học ---------- */
-export async function front(main, alive, quiet) {
-  if (!quiet) state.subject = null;
-  const list = allSubjects.filter((s) => s.id !== 'khac' || inSubject(s).length);
-  main.innerHTML = `<section class="choose front1"><header class="hello"><div><h1>Chào em!</h1><p>Hôm nay em học gì nào?</p></div><img src="assets/illustrations/trang-dau/hai-em.webp" alt="" width="506" height="421" draggable="false"></header>
-    <div class="tiles k${Math.min(list.length, 5)}">${list.map((s) => `<button class="tile" data-subject="${s.id}">${s.icon}<b>${esc(s.name)}</b></button>`).join('')}</div>
-    <nav class="foot"><a href="#/gioi-thieu">Về Bản Sáng</a></nav></section>`;
-  $$('.tile', main).forEach((el) => {
-    const s = list.find((x) => x.id === el.dataset.subject);
-    el.style.background = s.bg;
-    el.onclick = () => {
-      if (!inSubject(s).length) return toast(state.loading ? 'Bài đang tải, em chờ một chút nhé.' : 'Máy chưa có bài môn này. Nhờ thầy cô nạp bài.', state.loading ? '' : 'bad');
-      state.subject = s.id;
-      go(roster().students.length ? '#/hoc-sinh' : '#/thu');   // có danh sách: em chọn tên; chưa có: em chọn con vật của mình. Không ai vào học mà không biết là em nào
-    };
-  });
-}
+/* ---------- Trang đầu: lời chào và thẻ tên, bấm tên mình rồi mới vào học ---------- */
+export const front = (main, alive, quiet) => (roster().students.length ? names(main, alive) : guest(main, alive, quiet, true));
 
 /* ---------- 2. Chọn môn, chọn bài ---------- */
 const star = '<i class="star" aria-label="Đã học">★</i>';

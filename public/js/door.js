@@ -11,16 +11,19 @@ import { reckon } from './rewards.js';
 const BACK = '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>';
 export const topline = (to, extra = '') => `<div class="topline"><a class="bic" href="${to}" aria-label="Quay lại">${BACK}</a>${extra}</div>`;
 
+/** Lời chào có hình hai em, đứng đầu trang. */
+export const hello = (ask) => `<header class="hello"><div><p class="hi">Chào em!</p><p>${ask}</p></div><img src="assets/illustrations/trang-dau/hai-em.webp" alt="" width="506" height="421" draggable="false"></header>`;
+
 /* ---------- Em tên gì? ---------- */
 export async function names(main, alive = () => true) {
   const c = currentClass(), list = c ? inClass(c.id) : [], many = roster().classes.length > 1;
   const ses = await db.all('sessions'), att = await db.all('attempts'), stars = (id) => { const n = reckon(id, ses, att).stars; return n ? `<small><svg class="sao s" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.800l3.100 6.500 7.100.9-5.200 4.900 1.300 7L12 17.700 5.700 21.100l1.300-7L1.800 9.200l7.100-.9z"/></svg> ${n}</small>` : ''; };
   if (!alive()) return;
-  main.innerHTML = `<section class="names">${topline('#/', c && !many ? `<span class="chip2">${esc(c.name)}</span>` : '')}
+  main.innerHTML = `<section class="names">${hello('Em bấm vào tên mình nhé!')}
     ${many ? `<div class="tabs center" role="group" aria-label="Lớp">${roster().classes.map((x) => `<button class="tab" data-c="${x.id}" aria-pressed="${x === c}">${esc(x.name)}</button>`).join('')}</div>` : ''}
-    <h1>Em tên gì?</h1>
+    <h1>Em tên gì?${c && !many ? ` <span class="chip2">${esc(c.name)}</span>` : ''}</h1>
     ${list.length ? `<div class="kids">${list.map((s) => { const a = animalOf(s.id); return `<button class="kidcard" data-id="${s.id}"><span class="face">${a.svg}</span><b>${esc(s.name)}</b>${stars(s.id)}</button>`; }).join('')}</div>` : '<p class="note center">Lớp chưa có tên bạn nào. Nhờ cô thầy nhập tên giúp em nhé.</p>'}
-    <div class="stack"><a class="btn big ${list.length ? 'ghost' : 'primary'}" href="#/them-ten">Không thấy tên em</a><a class="btn big ghost" href="#/thu">Học thử, không cần tên</a></div></section>`;
+    <div class="stack"><a class="btn big ${list.length ? 'ghost' : 'primary'}" href="#/them-ten">Không thấy tên em</a><a class="btn big ghost" href="#/thu">Học thử, không cần tên</a></div><nav class="foot"><a href="#/gioi-thieu">Về Bản Sáng</a></nav></section>`;
   $$('.kidcard', main).forEach((b) => {
     const a = animalOf(b.dataset.id);
     $('.face', b).style.background = a.bg;
@@ -33,13 +36,13 @@ function enter(id) {
   if (!state.lessons.length) return toast(state.loading ? 'Bài đang tải, em chờ một chút nhé.' : 'Máy chưa có bài học. Nhờ thầy cô nạp bài.', state.loading ? '' : 'bad');
   state.student = id;
   keepAwake();
-  go(state.subject ? '#/mon' : '#/chon-bai');       // đã chọn môn ở trang đầu thì vào thẳng môn đó
+  go('#/chon-bai');
 }
 
 /* ---------- Danh sách lớp: đưa file, dán, hoặc nhập từng em ---------- */
 export async function addNames(main, alive) {
   if (!(await needTeacher(main, alive, () => addNames(main, alive)))) return;
-  const c = currentClass(), back = state.fromTeacher ? '#/giao-vien' : '#/hoc-sinh';
+  const c = currentClass(), back = state.fromTeacher ? '#/giao-vien' : '#/';
   const agree = (t) => `<label class="agree"><input type="checkbox" id="yes"><span>${t}</span></label><p class="err" id="ferr" role="alert"></p>`;
   const err = (t) => { $('#ferr').textContent = t; $('#ferr').scrollIntoView({ block: 'center' }); };
   const single = () => {

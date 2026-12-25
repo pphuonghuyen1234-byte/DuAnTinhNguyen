@@ -1,6 +1,6 @@
 // Service worker: cache vỏ ứng dụng (bài học nằm trong IndexedDB), ưu tiên cache để chạy không cần mạng.
 /* BUILD:START (npm run build tự ghi lại phần này) */
-const REV = '835beb86b134';
+const REV = 'a028082c9f35';
 const FILES = [
  "./",
  "assets/illustrations/dai-dien/cao-nho.webp",
