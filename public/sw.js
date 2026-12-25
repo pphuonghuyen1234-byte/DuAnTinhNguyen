@@ -1,6 +1,6 @@
 // Service worker: cache vỏ ứng dụng (bài học nằm trong IndexedDB), ưu tiên cache để chạy không cần mạng.
 /* BUILD:START (npm run build tự ghi lại phần này) */
-const REV = '96e1b4c7d9b8';
+const REV = '0f1045190b7c';
 const FILES = [
  "./",
  "audio/khen1.mp3",
@@ -20,21 +20,28 @@ const FILES = [
  "icons/icon-192.png",
  "icons/icon-512.png",
  "icons/icon-maskable-512.png",
+ "img/giao-vien.svg",
+ "img/hoc-sinh.svg",
  "js/about.js",
  "js/animals.js",
  "js/app.js",
  "js/audio.js",
  "js/bundle.js",
  "js/db.js",
+ "js/door.js",
  "js/fireworks.js",
+ "js/insight.js",
  "js/lan.js",
+ "js/monitor.js",
  "js/report.js",
  "js/rewards.js",
+ "js/roster.js",
  "js/student.js",
  "js/subjects.js",
  "js/teacher.js",
  "js/util.js",
  "js/vendor/jszip.min.js",
+ "js/xlsx.js",
  "manifest.json",
  "sample-lessons/index.json"
 ];

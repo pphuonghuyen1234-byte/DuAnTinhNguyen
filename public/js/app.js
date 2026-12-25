@@ -3,14 +3,16 @@ import { $, ask, toast, esc } from './util.js';
 import * as db from './db.js';
 import { validateBundle, cmpVersion } from './bundle.js';
 import { stop as stopAudio, forget } from './audio.js';
-import { home, choose, subject, learn, quiz, leaveStudent, inSession, animalOf } from './student.js';
+import { guest, choose, subject, learn, quiz, leaveStudent, inSession } from './student.js';
+import { door, names, pickAnimal, addNames } from './door.js';
+import { loadRoster, animalOf, nameOf } from './roster.js';
 import { teacher, lockTeacher } from './teacher.js';
 import { about } from './about.js';
 import { clearFireworks } from './fireworks.js';
 
 export const SAMPLES = 'sample-lessons/';
 /** lessons: mọi bài trong máy; lesson/manifest: bài học sinh đang mở. */
-export const state = { student: null, subject: null, lessons: [], lesson: null, manifest: null, offlineReady: false, shellReady: false, loading: false, syncing: false };
+export const state = { student: null, pending: null, fromTeacher: false, subject: null, lessons: [], lesson: null, manifest: null, offlineReady: false, shellReady: false, loading: false, syncing: false };
 
 /* ---------- Thanh trạng thái ---------- */
 export function paintBar() {
@@ -27,7 +29,7 @@ export function paintBar() {
   $('#home').hidden = !a;
   if (!a || !state.lesson) dots([]);
   w.hidden = !a;
-  if (a && w.dataset.who !== state.student) { w.dataset.who = state.student; w.innerHTML = a.svg; w.style.background = a.bg; w.setAttribute('aria-label', `${a.name}. Đổi thẻ`); }
+  if (a && w.dataset.who !== state.student) { w.dataset.who = state.student; w.innerHTML = a.svg; w.style.background = a.bg; w.setAttribute('aria-label', `${nameOf(state.student)}. Đổi bạn khác`); }
 }
 /** Các chấm tiến độ trên thanh đầu trang. */
 export function dots(list, label = '') {
@@ -35,7 +37,7 @@ export function dots(list, label = '') {
   el.innerHTML = list.map((c) => `<i class="${c}"></i>`).join('');
   if (label) el.setAttribute('aria-label', label); else el.removeAttribute('aria-label');
 }
-$('#home').onclick = () => { stopAudio(); go(state.lesson ? '#/mon' : state.subject ? '#/chon-bai' : '#/'); };
+$('#home').onclick = () => { stopAudio(); go(state.lesson ? '#/mon' : state.subject ? '#/chon-bai' : '#/hoc-sinh'); };
 export const setSyncing = (v) => { state.syncing = v; paintBar(); };
 
 $('#who').onclick = async () => {
@@ -95,6 +97,9 @@ async function seed(force) {
       try {
         const data = await fetchSample(x.id);
         if (state.lesson?.bundle_id === x.id) { left++; continue; }   // em đang học bài này: để lần sau thay, không đổi giữa chừng
+        // Trong lúc tải, giáo viên có thể đã nạp bài cùng mã qua USB hoặc LAN: giữ bài của giáo viên.
+        const now = await db.get('lessons', x.id);
+        if (now && (now.source !== 'Bài mẫu' || cmpVersion(now.bundle_version, x.version) >= 0)) continue;
         await db.saveLesson(data, 'Bài mẫu');
         forget(x.id);
         if (!seeded.includes(x.id)) { seeded.push(x.id); await db.setMeta('seeded', seeded); }
@@ -119,23 +124,24 @@ async function keepSeeding() {
 }
 
 /* ---------- Định tuyến ---------- */
-const routes = { '': home, 'chon-bai': choose, mon: subject, hoc: learn, 'bai-tap': quiz, 'giao-vien': teacher, 'gioi-thieu': about };
+const routes = { '': door, 'hoc-sinh': names, 'nhan-vat': pickAnimal, 'them-ten': addNames, thu: guest, 'chon-bai': choose, mon: subject, hoc: learn, 'bai-tap': quiz, 'giao-vien': teacher, 'gioi-thieu': about };
 let rendering = 0;
 export async function render() {
   const my = ++rendering;
   stopAudio();
   clearFireworks();
   const name = location.hash.replace(/^#\/?/, '').split('/')[0];
-  if (name !== 'giao-vien') lockTeacher();
-  if (/^(chon-bai|mon|hoc|bai-tap)$/.test(name) && !state.student) return void location.replace('#/');
+  if (name !== 'giao-vien' && name !== 'them-ten') lockTeacher();
+  if (name === 'hoc-sinh' || name === '') state.fromTeacher = false;
+  if (/^(chon-bai|mon|hoc|bai-tap)$/.test(name) && !state.student) return void location.replace('#/hoc-sinh');
   if ((name === 'mon' && !state.subject) || (/^(hoc|bai-tap)$/.test(name) && !inSession())) return void location.replace('#/chon-bai');
-  if ((name === 'giao-vien' || name === 'gioi-thieu') && state.student) await leaveStudent(false);
+  if (!/^(chon-bai|mon|hoc|bai-tap)$/.test(name) && state.student) await leaveStudent(false);
   const main = $('#main');
   try {
-    await (routes[name] || home)(main, () => my === rendering);
+    await (routes[name] || door)(main, () => my === rendering);
   } catch (e) {
     console.error(e);
-    main.innerHTML = `<div class="card pad"><h1>Chưa mở được trang này</h1><p>${esc(e.message)}</p><a class="btn primary" href="#/">Về trang chọn thẻ</a></div>`;
+    main.innerHTML = `<div class="card pad"><h1>Chưa mở được trang này</h1><p>${esc(e.message)}</p><a class="btn primary" href="#/">Về trang đầu</a></div>`;
   }
   paintBar();
   scrollTo(0, 0);
@@ -145,8 +151,8 @@ let refreshing;
 function refresh() {
   clearTimeout(refreshing);
   refreshing = setTimeout(async () => {
-    const name = location.hash.replace(/^#\/?/, '').split('/')[0], fn = { '': home, 'chon-bai': choose, mon: subject }[name];
-    if (!fn || (name && !state.student) || (name === 'mon' && !state.subject)) return;
+    const name = location.hash.replace(/^#\/?/, '').split('/')[0], fn = { thu: guest, 'chon-bai': choose, mon: subject }[name];
+    if (!fn || (name !== 'thu' && !state.student) || (name === 'mon' && !state.subject)) return;
     const my = rendering, y = scrollY;
     await fn($('#main'), () => my === rendering, true);
     if (my === rendering) scrollTo(0, y);
@@ -157,7 +163,7 @@ addEventListener('hashchange', render);
 
 /* ---------- Máy dùng chung: 10 phút không chạm thì trả về trang chọn thẻ ---------- */
 let idle;
-export function keepAwake() { clearTimeout(idle); if (state.student) idle = setTimeout(async () => { await leaveStudent(); toast('Đã trả về trang chọn thẻ vì lâu không dùng.'); }, 600000); }
+export function keepAwake() { clearTimeout(idle); if (state.student) idle = setTimeout(async () => { await leaveStudent(); toast('Đã trả về trang chọn tên vì lâu không dùng.'); }, 600000); }
 ['pointerdown', 'keydown'].forEach((e) => addEventListener(e, keepAwake, { passive: true }));
 
 /* ---------- Service worker ---------- */
@@ -187,7 +193,7 @@ if (/\/teacher\/?$/.test(location.pathname)) history.replaceState(null, '', loca
 (async () => {
   // Hiện màn hình trước, tải bài sau: mạng yếu vẫn vào được ngay.
   state.loading = true;
-  try { await loadLessons(); } catch (e) { toast('Máy không cho lưu dữ liệu. Hãy tắt chế độ ẩn danh.', 'bad'); }
+  try { await loadRoster(); await loadLessons(); } catch (e) { toast('Máy không cho lưu dữ liệu. Hãy tắt chế độ ẩn danh.', 'bad'); }
   await render();
   setupSW().catch((e) => console.warn('Service worker:', e.message));
   navigator.storage?.persist?.().catch(() => {});  // xin trình duyệt đừng tự xóa bài khi đầy bộ nhớ

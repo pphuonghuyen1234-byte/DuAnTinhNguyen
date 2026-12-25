@@ -125,4 +125,4 @@ Thay giọng máy bằng giọng thu thật: ghi đè các tệp `.mp3` cùng t�
 
 ## Dữ liệu trẻ em
 
-App chỉ lưu mã `HS-XX`, câu trả lời, thời gian học. Xóa một mã sẽ xóa trên máy đó, để lại dấu "đã xóa" gồm mã và thời điểm để dữ liệu cũ không quay lại, và lan sang Hub cùng các máy khác ở lần đồng bộ sau. File JSON đã xuất trước đó phải tự xóa bằng tay.
+App lưu tên gọi ở lớp (do giáo viên nhập khi phụ huynh đã đồng ý), nhân vật, mã ngẫu nhiên của từng em, câu trả lời, thời gian học. Sao và điểm được tính lại từ kết quả, không lưu riêng. Tên chỉ nằm trong máy và trong file sao lưu, không gửi qua Local Hub. Học thử thì dùng mã `HS-01`, không có tên. Xóa một mã sẽ xóa trên máy đó, để lại dấu "đã xóa" gồm mã và thời điểm để dữ liệu cũ không quay lại, và lan sang Hub cùng các máy khác ở lần đồng bộ sau. File JSON đã xuất trước đó phải tự xóa bằng tay.

@@ -24,7 +24,7 @@ let writing = Promise.resolve();
 /** Ghi ra tệp tạm rồi đổi tên, tránh hỏng dữ liệu khi mất điện giữa chừng. */
 const persist = () => (writing = writing.catch(() => {}).then(async () => { await writeFile(RESULTS + '.tmp', JSON.stringify(db)); await rename(RESULTS + '.tmp', RESULTS); }));
 
-const code = (v) => /^HS-(?!00)\d{2}$/.test(v), s = (v) => typeof v === 'string' && v.length > 0 && v.length <= 80, n = (v) => Number.isFinite(v) && v >= 0;
+const code = (v) => /^HS-(?!00$)(\d{2}|[0-9A-Z]{8})$/.test(v), s = (v) => typeof v === 'string' && v.length > 0 && v.length <= 80, n = (v) => Number.isFinite(v) && v >= 0;
 const okKey = (v) => s(v) && v !== '__proto__';
 const okSession = (r) => r && okKey(r.id) && code(r.student) && s(r.bundle_id) && n(r.ts) && n(r.duration_ms) && typeof r.completed === 'boolean' && !r.demo;
 const okAttempt = (r) => r && okKey(r.id) && s(r.session) && code(r.student) && s(r.bundle_id) && s(r.question) && s(r.choice) && typeof r.correct === 'boolean' && n(r.try) && n(r.ts) && !r.demo;

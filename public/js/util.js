@@ -6,7 +6,8 @@ const ESC = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;
 /** Mọi chữ lấy từ gói bài học hoặc file nhập vào phải qua hàm này trước khi đưa vào HTML. */
 export const esc = (v) => String(v ?? '').replace(/[&<>"']/g, (c) => ESC[c]);
 
-export const isStudentCode = (v) => typeof v === 'string' && /^HS-\d{2}$/.test(v) && v !== 'HS-00';
+/** HS-01…HS-99: thẻ học thử. HS-XXXXXXXX: mã ngẫu nhiên của em có tên trong lớp, nên hai máy khác nhau không trùng mã. */
+export const isStudentCode = (v) => typeof v === 'string' && /^HS-(?!00$)(\d{2}|[0-9A-Z]{8})$/.test(v);
 
 /** crypto.randomUUID chỉ có trên HTTPS; Local Hub chạy HTTP nên tự tạo mã. */
 export function uid() {

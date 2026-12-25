@@ -95,7 +95,7 @@ export async function validateBundle(entries) {
 }
 
 let zipLib;
-function loadZip() {
+export function loadZip() {
   if (globalThis.JSZip) return Promise.resolve(globalThis.JSZip);
   zipLib ??= new Promise((res, rej) => {
     const s = document.createElement('script');
