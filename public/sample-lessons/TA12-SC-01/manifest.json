@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "bundle_id": "TA12-SC-01",
-  "bundle_version": "1.4.0",
+  "bundle_version": "1.5.0",
   "created_at": "2026-12-22",
   "title": "School things",
   "subject": "Tiếng Anh",
@@ -238,46 +238,46 @@
       "sha256": "ca33cd19ecb1ff37ae4857f63bb5342d0f50a3f832829a0a105bba9a43b90145"
     },
     {
-      "path": "images/bag.svg",
+      "path": "images/bag.webp",
       "type": "image",
-      "size_bytes": 548,
-      "sha256": "0f92d6f968290b4951eae9242d3da53af9da8dfad59d496fd67af9b8230e3c1e"
+      "size_bytes": 5428,
+      "sha256": "c70e8fb6d223b9cbef39fc0fe0ac58dc880f741b6a654cbdf2916cfed39579ed"
     },
     {
-      "path": "images/board.svg",
+      "path": "images/board.webp",
       "type": "image",
-      "size_bytes": 617,
-      "sha256": "055eaef4b4dba12a5427ad538d4d47ca4b61ebaf4eca9ddd4eee4302068d5ca3"
+      "size_bytes": 5466,
+      "sha256": "7602fde5cf76759016d3ab9cc4139ebdcbb3aae5725bc56711c0d0b67f3d9ac6"
     },
     {
-      "path": "images/book.svg",
+      "path": "images/book.webp",
       "type": "image",
-      "size_bytes": 578,
-      "sha256": "65af5c8a589fc2fb9ddfd918b7216463a708745c8de4d2378585336eda0e404a"
+      "size_bytes": 9302,
+      "sha256": "577d778769604c3311b67fd543faa396aa164eb9872e0ee4dbc080e648d8cdb1"
     },
     {
-      "path": "images/pencil.svg",
+      "path": "images/pencil.webp",
       "type": "image",
-      "size_bytes": 529,
-      "sha256": "3b429bd97cfd26654145cc66ccbf6f0fcf0044e645769bb49d7a54ac319b3606"
+      "size_bytes": 7276,
+      "sha256": "7a0024e3af4b0ce7f4f73959414e93d39189157431597170a25881cfed118bb9"
     },
     {
-      "path": "images/ruler.svg",
+      "path": "images/ruler.webp",
       "type": "image",
-      "size_bytes": 433,
-      "sha256": "40ec4d9cf8a62907be5fc392709411cda38e83eb88e58da023a08192315f0c14"
+      "size_bytes": 11204,
+      "sha256": "5d3b3324cc5093ae2f0048f97a7103da014c00b7fbc31d5d7179810ade0ada85"
     },
     {
-      "path": "images/scissors.svg",
+      "path": "images/scissors.webp",
       "type": "image",
-      "size_bytes": 487,
-      "sha256": "36c36f835628a72ed1d12ecf1744dd62b74ea36936bb43dd6834eee33a37143d"
+      "size_bytes": 9730,
+      "sha256": "4331664d2a52ea4b20d310b32c7f3ac1efeaf4b9d4bcc562fd814a5bed2365e8"
     },
     {
       "path": "lesson.json",
       "type": "lesson",
-      "size_bytes": 8062,
-      "sha256": "32f570a0dbe2674fcc2f5ae77eb1803073c3c99ea4360c4bbe8bf3465404fb1f"
+      "size_bytes": 8083,
+      "sha256": "b44cc3c1515b9fd5aa2922f72b1cbb1bed965a81e7abc34436a21f984a552a1f"
     },
     {
       "path": "pdf/TA12-SC-01_A4.pdf",
@@ -292,7 +292,7 @@
     "notes": "Bản nháp, chưa duyệt chính thức. Giọng đọc là giọng máy, cần thu âm lại."
   },
   "license": {
-    "images": "Hình vẽ của dự án Bản Sáng",
+    "images": "Hình minh họa của nhóm Bản Sáng, tạo bằng công cụ AI",
     "audio": "Giọng tổng hợp Supertonic 3 (Supertone Inc.), giọng nữ số 1"
   }
 }

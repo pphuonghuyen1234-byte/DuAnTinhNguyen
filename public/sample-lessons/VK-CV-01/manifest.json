@@ -1,0 +1,244 @@
+{
+  "schema_version": "1.0",
+  "bundle_id": "VK-CV-01",
+  "bundle_version": "1.0.0",
+  "created_at": "2026-12-25",
+  "title": "Con vật",
+  "subject": "Vui khám phá",
+  "grade": "1-2",
+  "language": "vi",
+  "estimated_minutes": 5,
+  "files": [
+    {
+      "path": "audio/con-bo.mp3",
+      "type": "audio",
+      "size_bytes": 11537,
+      "sha256": "3f57cd6918a33f7d7989dd5610ac418394d9444ad9e907f288ebdac1d6105e93"
+    },
+    {
+      "path": "audio/con-bo_hoi.mp3",
+      "type": "audio",
+      "size_bytes": 11537,
+      "sha256": "a9d2b143cf67d5cfecfdc13641d6acd293fea4327d1ec70898c2e1e170acac94"
+    },
+    {
+      "path": "audio/con-cho.mp3",
+      "type": "audio",
+      "size_bytes": 8612,
+      "sha256": "9411d1c167c693b9d0d3dbf193a75c60472346bad7fe8d407e01c5af663da514"
+    },
+    {
+      "path": "audio/con-cho_hoi.mp3",
+      "type": "audio",
+      "size_bytes": 11746,
+      "sha256": "1cdf8fd2e81f6c46ed1b22daa7bbc283bd964b2e863457696bad2389053f737b"
+    },
+    {
+      "path": "audio/con-de.mp3",
+      "type": "audio",
+      "size_bytes": 13209,
+      "sha256": "13f2b5fd642ff5bb03824ca4349cb86c3b372fdaf414ac47089c8a982a07aead"
+    },
+    {
+      "path": "audio/con-de_hoi.mp3",
+      "type": "audio",
+      "size_bytes": 10701,
+      "sha256": "4fc7c889042682348bd94593c67d01f22b2e629a32cfa5cafc56e77d436092c1"
+    },
+    {
+      "path": "audio/con-ga.mp3",
+      "type": "audio",
+      "size_bytes": 8403,
+      "sha256": "2ec2431ad2845be341701357626d315e1a1d3024fbe9725480879aa764f8a262"
+    },
+    {
+      "path": "audio/con-ga_hoi.mp3",
+      "type": "audio",
+      "size_bytes": 10701,
+      "sha256": "6a1faa8fbe20eef1696a9d471d9f7d9924814348fb5f2eee477077d2f40709c1"
+    },
+    {
+      "path": "audio/con-khi.mp3",
+      "type": "audio",
+      "size_bytes": 15926,
+      "sha256": "fca43ba3545d2b0fc3faad2fb794aed8499f40d9ea6afb5aa49060db3fa16348"
+    },
+    {
+      "path": "audio/con-khi_hoi.mp3",
+      "type": "audio",
+      "size_bytes": 11119,
+      "sha256": "29adaea07d2bc5e7dfbf72bdfcde9699af0b76ee51a9d235a05a6180697d17dd"
+    },
+    {
+      "path": "audio/con-lown.mp3",
+      "type": "audio",
+      "size_bytes": 8403,
+      "sha256": "e3d4705efa4352e9b8484bd194002d505a75efbd7066d8b0be6c092f9b17b16d"
+    },
+    {
+      "path": "audio/con-lown_hoi.mp3",
+      "type": "audio",
+      "size_bytes": 14045,
+      "sha256": "2bb90ce41ad1b978be6ca94120003e83249ebff924bd4e0e08726301b8e32c68"
+    },
+    {
+      "path": "audio/con-meo.mp3",
+      "type": "audio",
+      "size_bytes": 11955,
+      "sha256": "189b0fb33ff9eda14c5f4472b2dd3fcfeddc75e07431abedd5aa01cd18241542"
+    },
+    {
+      "path": "audio/con-meo_hoi.mp3",
+      "type": "audio",
+      "size_bytes": 11119,
+      "sha256": "8a8a3c42f9df24d7705878e6556966d4227362ed0ec7e3a24b7ee56eefd846a7"
+    },
+    {
+      "path": "audio/con-nguwa.mp3",
+      "type": "audio",
+      "size_bytes": 12373,
+      "sha256": "470a1383aabf6b0d1d1e668fd147f93d2371eff6a6e5de260019f7a13a5b3f48"
+    },
+    {
+      "path": "audio/con-nguwa_hoi.mp3",
+      "type": "audio",
+      "size_bytes": 13209,
+      "sha256": "3a45882d0bb5b0941bbff11b620c9cb2ff3083c358d48245338ef1e9bbde53fd"
+    },
+    {
+      "path": "audio/con-tho.mp3",
+      "type": "audio",
+      "size_bytes": 9866,
+      "sha256": "9dfa414427147baea389596cad052563ccdd75ff1e2b38096dffd3e22369d3a2"
+    },
+    {
+      "path": "audio/con-tho_hoi.mp3",
+      "type": "audio",
+      "size_bytes": 11537,
+      "sha256": "0d692bc1960f695db79763a81450ba531305cae2717c858cf5500544dfe4dc43"
+    },
+    {
+      "path": "audio/con-trau.mp3",
+      "type": "audio",
+      "size_bytes": 10701,
+      "sha256": "23b440f21c77e9c5189b4edae8fbcfda4ba613237323668b12a8b299009ada30"
+    },
+    {
+      "path": "audio/con-trau_hoi.mp3",
+      "type": "audio",
+      "size_bytes": 11746,
+      "sha256": "dbb65e82b65c405a7e67399976153033c2e1fc9c349d34046b0823612c2d371f"
+    },
+    {
+      "path": "audio/con-vit.mp3",
+      "type": "audio",
+      "size_bytes": 8821,
+      "sha256": "fc2216dd78a1eda6efa7a78ee9e049808f3b4a5b5d08e51e9933398f3c1ee800"
+    },
+    {
+      "path": "audio/con-vit_hoi.mp3",
+      "type": "audio",
+      "size_bytes": 12164,
+      "sha256": "f0a8308347ece433486397823d5a15af9070295ed92f8907522f5c23c2893568"
+    },
+    {
+      "path": "audio/con-voi.mp3",
+      "type": "audio",
+      "size_bytes": 10701,
+      "sha256": "7422de6d0cc2ae8af8b3cfe1b8103dcc3ebe06494275aaae06c91e8011df4c15"
+    },
+    {
+      "path": "audio/con-voi_hoi.mp3",
+      "type": "audio",
+      "size_bytes": 11537,
+      "sha256": "968518dac523cac60a06f0c969ad8d10c1c11d417da371e4feddb0c81b888964"
+    },
+    {
+      "path": "images/con-bo.webp",
+      "type": "image",
+      "size_bytes": 18588,
+      "sha256": "1beb9c930bf197319fdd4cd48f5be7ee62c0b1827314cb50dd840e2236132801"
+    },
+    {
+      "path": "images/con-cho.webp",
+      "type": "image",
+      "size_bytes": 23570,
+      "sha256": "221ebcfd3c706523dcc39e518ccc733b2fcd983f4c8948a851b6cae10d389fbb"
+    },
+    {
+      "path": "images/con-de.webp",
+      "type": "image",
+      "size_bytes": 23512,
+      "sha256": "3c7ebebf08ac260179cf141a1cfa2552c5d695d113fbda44deb226d2eb95dc4e"
+    },
+    {
+      "path": "images/con-ga.webp",
+      "type": "image",
+      "size_bytes": 21270,
+      "sha256": "e927d2614608650a58b009a5dfb2a48230ceed1ed8323a9fc38c2a5c2706281d"
+    },
+    {
+      "path": "images/con-khi.webp",
+      "type": "image",
+      "size_bytes": 19284,
+      "sha256": "7fcec681864bd9124562112044b05a33e42676306cf9e4da86779ffeab445ca7"
+    },
+    {
+      "path": "images/con-lown.webp",
+      "type": "image",
+      "size_bytes": 20284,
+      "sha256": "34f61e7faf78b6d435e30dbe7c7a2cd4137b5b08cd001803f03532c5f2fc6f10"
+    },
+    {
+      "path": "images/con-meo.webp",
+      "type": "image",
+      "size_bytes": 15820,
+      "sha256": "ffabd41433318ea53af85889550679d11c97a6b258feaf76b05c137415216519"
+    },
+    {
+      "path": "images/con-nguwa.webp",
+      "type": "image",
+      "size_bytes": 22300,
+      "sha256": "daee229d387570d5a79d438cd52d1eb275f03520b1278aab1f2d6053e79e7858"
+    },
+    {
+      "path": "images/con-tho.webp",
+      "type": "image",
+      "size_bytes": 17536,
+      "sha256": "e11cbb77f503f1403e6c0c3c1f9aef69f3ce1e541f719dae6646938d82a8570f"
+    },
+    {
+      "path": "images/con-trau.webp",
+      "type": "image",
+      "size_bytes": 22320,
+      "sha256": "43154cf03146425dc5f5b7f6c34ad87b1ca0529eedc09d795a692a5865506bb7"
+    },
+    {
+      "path": "images/con-vit.webp",
+      "type": "image",
+      "size_bytes": 17952,
+      "sha256": "fc3d3f51b1c5fb0179f7d76afccfd88100e4f3378d84f31c3917eff29fd350bb"
+    },
+    {
+      "path": "images/con-voi.webp",
+      "type": "image",
+      "size_bytes": 16272,
+      "sha256": "24a622b367ac19b24ef9b2fb6f029de4d5fafac55843e6615e06490974c0f466"
+    },
+    {
+      "path": "lesson.json",
+      "type": "lesson",
+      "size_bytes": 25605,
+      "sha256": "ca0d057202be3b0325a73c078f4c883979a63dbc2ed420b866ba4082b3d99501"
+    }
+  ],
+  "qa": {
+    "reviewed_by_teacher": false,
+    "reviewed_by_native_speaker": false,
+    "notes": "Bản nháp, chưa duyệt chính thức. Giọng đọc tạm, sẽ thay bằng giọng Tâm Nguyễn."
+  },
+  "license": {
+    "images": "Hình minh họa của nhóm Bản Sáng, tạo bằng công cụ AI",
+    "audio": "Giọng tổng hợp Supertonic 3 (Supertone Inc.), dùng tạm"
+  }
+}

@@ -8,7 +8,7 @@
   "group": "r, s, t, tr, th, ia, ua, ưa",
   "lesson_ref": "Tiếng Việt 1, tập một, Bài 21–25",
   "order": 0.17,
-  "cover": "images/ro.svg",
+  "cover": "images/ro.webp",
   "grade": "1",
   "objectives": [
     "Ghép chữ và dấu thành tiếng: thỏ, rổ, cua, dưa, thìa"
@@ -25,7 +25,7 @@
       ],
       "join": "+",
       "meaning": "Con thỏ.",
-      "image": "images/tho.svg",
+      "image": "images/tho.webp",
       "audio_tron": "audio/t1_tron.mp3",
       "audio": "audio/t1.mp3",
       "audio_slow": "audio/t1_cham.mp3"
@@ -40,7 +40,7 @@
       ],
       "join": "+",
       "meaning": "Cái rổ.",
-      "image": "images/ro.svg",
+      "image": "images/ro.webp",
       "audio_tron": "audio/t2_tron.mp3",
       "audio": "audio/t2.mp3",
       "audio_slow": "audio/t2_cham.mp3"
@@ -54,7 +54,7 @@
       ],
       "join": "+",
       "meaning": "Con cua.",
-      "image": "images/cua.svg",
+      "image": "images/cua.webp",
       "audio_tron": "audio/t3_tron.mp3",
       "audio": "audio/t3.mp3",
       "audio_slow": "audio/t3_cham.mp3"
@@ -68,7 +68,7 @@
       ],
       "join": "+",
       "meaning": "Quả dưa.",
-      "image": "images/dua.svg",
+      "image": "images/dua.webp",
       "audio_tron": "audio/t4_tron.mp3",
       "audio": "audio/t4.mp3",
       "audio_slow": "audio/t4_cham.mp3"
@@ -83,7 +83,7 @@
       ],
       "join": "+",
       "meaning": "Cái thìa, có nơi gọi là muỗng.",
-      "image": "images/thia.svg",
+      "image": "images/thia.webp",
       "audio_tron": "audio/t5_tron.mp3",
       "audio": "audio/t5.mp3",
       "audio_slow": "audio/t5_cham.mp3"
@@ -95,7 +95,7 @@
       "type": "single_choice",
       "prompt": "Em chọn chữ còn thiếu.",
       "label": "thỏ",
-      "image": "images/tho.svg",
+      "image": "images/tho.webp",
       "frame": [
         "?",
         "o",
@@ -129,7 +129,7 @@
       "type": "single_choice",
       "prompt": "Em chọn chữ còn thiếu.",
       "label": "rổ",
-      "image": "images/ro.svg",
+      "image": "images/ro.webp",
       "frame": [
         "?",
         "ô",
@@ -163,7 +163,7 @@
       "type": "single_choice",
       "prompt": "Em chọn chữ còn thiếu.",
       "label": "cua",
-      "image": "images/cua.svg",
+      "image": "images/cua.webp",
       "frame": [
         "c",
         "?"
@@ -196,7 +196,7 @@
       "type": "single_choice",
       "prompt": "Em chọn chữ còn thiếu.",
       "label": "thìa",
-      "image": "images/thia.svg",
+      "image": "images/thia.webp",
       "frame": [
         "th",
         "?",
@@ -230,7 +230,7 @@
       "type": "single_choice",
       "prompt": "Em chọn chữ còn thiếu.",
       "label": "dưa",
-      "image": "images/dua.svg",
+      "image": "images/dua.webp",
       "frame": [
         "?",
         "ưa"

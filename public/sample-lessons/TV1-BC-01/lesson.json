@@ -19,7 +19,7 @@
       "letter": "a",
       "word": "áo",
       "meaning": "Từ “áo” có chữ a.",
-      "image": "images/a.svg",
+      "image": "images/a.webp",
       "audio": "audio/a.mp3",
       "audio_slow": "audio/a_cham.mp3"
     },
@@ -28,7 +28,7 @@
       "letter": "ă",
       "word": "rắn",
       "meaning": "Từ “rắn” có chữ ă.",
-      "image": "images/aw.svg",
+      "image": "images/aw.webp",
       "audio": "audio/aw.mp3",
       "audio_slow": "audio/aw_cham.mp3"
     },
@@ -37,7 +37,7 @@
       "letter": "â",
       "word": "ấm",
       "meaning": "Từ “ấm” có chữ â.",
-      "image": "images/aa.svg",
+      "image": "images/aa.webp",
       "audio": "audio/aa.mp3",
       "audio_slow": "audio/aa_cham.mp3"
     },
@@ -46,7 +46,7 @@
       "letter": "b",
       "word": "bò",
       "meaning": "Từ “bò” có chữ b.",
-      "image": "images/b.svg",
+      "image": "images/b.webp",
       "audio": "audio/b.mp3",
       "audio_slow": "audio/b_cham.mp3"
     },
@@ -55,7 +55,7 @@
       "letter": "c",
       "word": "cá",
       "meaning": "Từ “cá” có chữ c.",
-      "image": "images/c.svg",
+      "image": "images/c.webp",
       "audio": "audio/c.mp3",
       "audio_slow": "audio/c_cham.mp3"
     },
@@ -64,7 +64,7 @@
       "letter": "d",
       "word": "dừa",
       "meaning": "Từ “dừa” có chữ d.",
-      "image": "images/d.svg",
+      "image": "images/d.webp",
       "audio": "audio/d.mp3",
       "audio_slow": "audio/d_cham.mp3"
     },
@@ -73,7 +73,7 @@
       "letter": "đ",
       "word": "đèn",
       "meaning": "Từ “đèn” có chữ đ.",
-      "image": "images/dd.svg",
+      "image": "images/dd.webp",
       "audio": "audio/dd.mp3",
       "audio_slow": "audio/dd_cham.mp3"
     },
@@ -82,7 +82,7 @@
       "letter": "e",
       "word": "em bé",
       "meaning": "Từ “em bé” có chữ e.",
-      "image": "images/e.svg",
+      "image": "images/e.webp",
       "audio": "audio/e.mp3",
       "audio_slow": "audio/e_cham.mp3"
     },
@@ -91,7 +91,7 @@
       "letter": "ê",
       "word": "ghế",
       "meaning": "Từ “ghế” có chữ ê.",
-      "image": "images/ee.svg",
+      "image": "images/ee.webp",
       "audio": "audio/ee.mp3",
       "audio_slow": "audio/ee_cham.mp3"
     },
@@ -100,7 +100,7 @@
       "letter": "g",
       "word": "gà",
       "meaning": "Từ “gà” có chữ g.",
-      "image": "images/g.svg",
+      "image": "images/g.webp",
       "audio": "audio/g.mp3",
       "audio_slow": "audio/g_cham.mp3"
     },
@@ -109,7 +109,7 @@
       "letter": "h",
       "word": "hoa",
       "meaning": "Từ “hoa” có chữ h.",
-      "image": "images/h.svg",
+      "image": "images/h.webp",
       "audio": "audio/h.mp3",
       "audio_slow": "audio/h_cham.mp3"
     },
@@ -118,7 +118,7 @@
       "letter": "i",
       "word": "chim",
       "meaning": "Từ “chim” có chữ i.",
-      "image": "images/i.svg",
+      "image": "images/i.webp",
       "audio": "audio/i.mp3",
       "audio_slow": "audio/i_cham.mp3"
     },
@@ -127,7 +127,7 @@
       "letter": "k",
       "word": "kéo",
       "meaning": "Từ “kéo” có chữ k.",
-      "image": "images/k.svg",
+      "image": "images/k.webp",
       "audio": "audio/k.mp3",
       "audio_slow": "audio/k_cham.mp3"
     },
@@ -136,7 +136,7 @@
       "letter": "l",
       "word": "lá",
       "meaning": "Từ “lá” có chữ l.",
-      "image": "images/l.svg",
+      "image": "images/l.webp",
       "audio": "audio/l.mp3",
       "audio_slow": "audio/l_cham.mp3"
     },
@@ -145,7 +145,7 @@
       "letter": "m",
       "word": "mèo",
       "meaning": "Từ “mèo” có chữ m.",
-      "image": "images/m.svg",
+      "image": "images/m.webp",
       "audio": "audio/m.mp3",
       "audio_slow": "audio/m_cham.mp3"
     },
@@ -154,7 +154,7 @@
       "letter": "n",
       "word": "nơ",
       "meaning": "Từ “nơ” có chữ n.",
-      "image": "images/n.svg",
+      "image": "images/n.webp",
       "audio": "audio/n.mp3",
       "audio_slow": "audio/n_cham.mp3"
     },
@@ -163,7 +163,7 @@
       "letter": "o",
       "word": "cỏ",
       "meaning": "Từ “cỏ” có chữ o.",
-      "image": "images/o.svg",
+      "image": "images/o.webp",
       "audio": "audio/o.mp3",
       "audio_slow": "audio/o_cham.mp3"
     },
@@ -172,7 +172,7 @@
       "letter": "ô",
       "word": "ô",
       "meaning": "Từ “ô” có chữ ô.",
-      "image": "images/oo.svg",
+      "image": "images/oo.webp",
       "audio": "audio/oo.mp3",
       "audio_slow": "audio/oo_cham.mp3"
     },
@@ -181,7 +181,7 @@
       "letter": "ơ",
       "word": "cờ",
       "meaning": "Từ “cờ” có chữ ơ.",
-      "image": "images/ow.svg",
+      "image": "images/ow.webp",
       "audio": "audio/ow.mp3",
       "audio_slow": "audio/ow_cham.mp3"
     },
@@ -190,7 +190,7 @@
       "letter": "p",
       "word": "pin",
       "meaning": "Từ “pin” có chữ p.",
-      "image": "images/p.svg",
+      "image": "images/p.webp",
       "audio": "audio/p.mp3",
       "audio_slow": "audio/p_cham.mp3"
     },
@@ -199,7 +199,7 @@
       "letter": "q",
       "word": "quả cam",
       "meaning": "Từ “quả cam” có chữ q.",
-      "image": "images/q.svg",
+      "image": "images/q.webp",
       "audio": "audio/q.mp3",
       "audio_slow": "audio/q_cham.mp3"
     },
@@ -208,7 +208,7 @@
       "letter": "r",
       "word": "rau",
       "meaning": "Từ “rau” có chữ r.",
-      "image": "images/r.svg",
+      "image": "images/r.webp",
       "audio": "audio/r.mp3",
       "audio_slow": "audio/r_cham.mp3"
     },
@@ -217,7 +217,7 @@
       "letter": "s",
       "word": "sóc",
       "meaning": "Từ “sóc” có chữ s.",
-      "image": "images/s.svg",
+      "image": "images/s.webp",
       "audio": "audio/s.mp3",
       "audio_slow": "audio/s_cham.mp3"
     },
@@ -226,7 +226,7 @@
       "letter": "t",
       "word": "táo",
       "meaning": "Từ “táo” có chữ t.",
-      "image": "images/t.svg",
+      "image": "images/t.webp",
       "audio": "audio/t.mp3",
       "audio_slow": "audio/t_cham.mp3"
     },
@@ -235,7 +235,7 @@
       "letter": "u",
       "word": "mũ",
       "meaning": "Từ “mũ” có chữ u.",
-      "image": "images/u.svg",
+      "image": "images/u.webp",
       "audio": "audio/u.mp3",
       "audio_slow": "audio/u_cham.mp3"
     },
@@ -244,7 +244,7 @@
       "letter": "ư",
       "word": "sư tử",
       "meaning": "Từ “sư tử” có chữ ư.",
-      "image": "images/uw.svg",
+      "image": "images/uw.webp",
       "audio": "audio/uw.mp3",
       "audio_slow": "audio/uw_cham.mp3"
     },
@@ -253,7 +253,7 @@
       "letter": "v",
       "word": "voi",
       "meaning": "Từ “voi” có chữ v.",
-      "image": "images/v.svg",
+      "image": "images/v.webp",
       "audio": "audio/v.mp3",
       "audio_slow": "audio/v_cham.mp3"
     },
@@ -262,7 +262,7 @@
       "letter": "x",
       "word": "xe",
       "meaning": "Từ “xe” có chữ x.",
-      "image": "images/x.svg",
+      "image": "images/x.webp",
       "audio": "audio/x.mp3",
       "audio_slow": "audio/x_cham.mp3"
     },
@@ -271,7 +271,7 @@
       "letter": "y",
       "word": "y tá",
       "meaning": "Từ “y tá” có chữ y.",
-      "image": "images/y.svg",
+      "image": "images/y.webp",
       "audio": "audio/y.mp3",
       "audio_slow": "audio/y_cham.mp3"
     }

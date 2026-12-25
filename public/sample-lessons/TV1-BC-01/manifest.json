@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "bundle_id": "TV1-BC-01",
-  "bundle_version": "2.2.0",
+  "bundle_version": "2.3.0",
   "created_at": "2026-12-22",
   "title": "Bảng chữ cái",
   "subject": "Tiếng Việt",
@@ -478,16 +478,16 @@
       "sha256": "d2f44be5fa060972af16a1b9a980c7157fe808f9582f8827b95c0b2993f2033a"
     },
     {
-      "path": "images/a.svg",
+      "path": "images/a.webp",
       "type": "image",
-      "size_bytes": 2095,
-      "sha256": "b9f596fe212f1266db2a0f42c75850dba371dfbeee0f918f41c5b86977fd02b3"
+      "size_bytes": 6378,
+      "sha256": "8841f5e4be4bb7ff3632cf1bf42e533dba6bc2566a87e78bd75020268750bbc6"
     },
     {
-      "path": "images/aa.svg",
+      "path": "images/aa.webp",
       "type": "image",
-      "size_bytes": 2168,
-      "sha256": "7e6f56209ed99714d8be7fb66c0af5f496d4384dc6ebc86ebdd46cc92c3fcea3"
+      "size_bytes": 8290,
+      "sha256": "3a37fb72fde40b993aa2c49b1d6d3f48322ab5e0574adc5f97aac5e0b571c1fc"
     },
     {
       "path": "images/abc.svg",
@@ -496,172 +496,172 @@
       "sha256": "8e94985c85c1191ff37c59ca1918cd5e0a4bf4f7cb300a25e57939fc0a6e50c9"
     },
     {
-      "path": "images/aw.svg",
+      "path": "images/aw.webp",
       "type": "image",
-      "size_bytes": 3259,
-      "sha256": "b0c09428b575ebcdebe9ec64a7745549dd2321ff3e26d88bec71ab265d63e067"
+      "size_bytes": 10580,
+      "sha256": "0d6a0031192c648319fdb528d1c1c4ab74a34ce72565ea02e33e1fbba4bc8acd"
     },
     {
-      "path": "images/b.svg",
+      "path": "images/b.webp",
       "type": "image",
-      "size_bytes": 4555,
-      "sha256": "6a5ba2b6e32d0e26f4caa04ac30f3dea9e3038879436b13cbbc8f1803e8d9acb"
+      "size_bytes": 12742,
+      "sha256": "b729dc9e332f3163e3d1f2681fba789d2123507e86a37718ad483fd07850a77c"
     },
     {
-      "path": "images/c.svg",
+      "path": "images/c.webp",
       "type": "image",
-      "size_bytes": 2447,
-      "sha256": "7464d404a0d06d336836e1b757e6dc595ecabba6dee7f6b2159ec3d057753311"
+      "size_bytes": 10946,
+      "sha256": "f2d32437f0a8c6e38a818cf60e91c910495ec91fbc79325f6efc5733bccc8bc0"
     },
     {
-      "path": "images/d.svg",
+      "path": "images/d.webp",
       "type": "image",
-      "size_bytes": 3815,
-      "sha256": "c26d037cdfdef6a7a8b0a6358890095a2dfd682635e46871d336ec8e9de88e99"
+      "size_bytes": 12082,
+      "sha256": "0a8f121decf640ab0c4aa581508f47285eead6a9eae4f5b857ebd7177238a673"
     },
     {
-      "path": "images/dd.svg",
+      "path": "images/dd.webp",
       "type": "image",
-      "size_bytes": 3477,
-      "sha256": "56b9d15bc70ff9e549b02da69c6769a81b3c2b89c53c1de2079bc0327d6b04b1"
+      "size_bytes": 6558,
+      "sha256": "3cf30b45f9ebebbe5988a08272c2e87db1fd5e377807c9b386ed52206621abe1"
     },
     {
-      "path": "images/e.svg",
+      "path": "images/e.webp",
       "type": "image",
-      "size_bytes": 5304,
-      "sha256": "f7b14581348f560eed07705e38d43c945c63044885766a68e80d1fdeafe80b69"
+      "size_bytes": 8600,
+      "sha256": "13900f2a349ce0e02106b66854b808184fa3dd318dc64df313d19b6f77469cb7"
     },
     {
-      "path": "images/ee.svg",
+      "path": "images/ee.webp",
       "type": "image",
-      "size_bytes": 1918,
-      "sha256": "042376212148386141336041fc56f853c1c2bc37ca1623f4592697337fac432c"
+      "size_bytes": 8260,
+      "sha256": "e011b435bdd9f78b8106b7f17ae2c1061b6ba3aa5d414efae3ff378c203d946a"
     },
     {
-      "path": "images/g.svg",
+      "path": "images/g.webp",
       "type": "image",
-      "size_bytes": 2783,
-      "sha256": "4adfc5db6c91b904b5c485aeffc038949e4aeb88f56b05218484dde34daa7120"
+      "size_bytes": 12996,
+      "sha256": "b2ad6d160ca49a06c4fedeca9771114e4c20dfc5c154a41ca98525121b5fe113"
     },
     {
-      "path": "images/h.svg",
+      "path": "images/h.webp",
       "type": "image",
-      "size_bytes": 2877,
-      "sha256": "c3ec92f85fc75a99c4e23bde07b04e0bdb5e4a11fb85bca1351467e831e13b64"
+      "size_bytes": 10338,
+      "sha256": "f5b57529cbdeb0efd7ea4798a6007358e4d972eb1c131079fd34743f2a8acdf3"
     },
     {
-      "path": "images/i.svg",
+      "path": "images/i.webp",
       "type": "image",
-      "size_bytes": 1750,
-      "sha256": "fb2b2010380e3d4038386f64507b338173b78bbf1b7142c9376ab1a80720bcc1"
+      "size_bytes": 11976,
+      "sha256": "54d5fa2a9b8b243087d282753a7de5baf4901b854ff86213a65a3b4aa12db0a1"
     },
     {
-      "path": "images/k.svg",
+      "path": "images/k.webp",
       "type": "image",
-      "size_bytes": 2105,
-      "sha256": "e161d721c8147dc62c8e21c0f13ded7b3cf4a8f5abe19404f9c5ed4a62b56f33"
+      "size_bytes": 9730,
+      "sha256": "4331664d2a52ea4b20d310b32c7f3ac1efeaf4b9d4bcc562fd814a5bed2365e8"
     },
     {
-      "path": "images/l.svg",
+      "path": "images/l.webp",
       "type": "image",
-      "size_bytes": 2390,
-      "sha256": "8d2d91826b2fa6b4aa54677242c13d14357698896fc5cf6a969c3baddc30d0b7"
+      "size_bytes": 7884,
+      "sha256": "60b66e66d37073ef47ff3ce9af159fdaeedb9e3cbe3bb552a25605720f6e91ea"
     },
     {
-      "path": "images/m.svg",
+      "path": "images/m.webp",
       "type": "image",
-      "size_bytes": 2406,
-      "sha256": "d162a3a1bb6d88bf4518eb9fce657c9d8417c5c4dd9c042e60cdb8a8874b4588"
+      "size_bytes": 10516,
+      "sha256": "56550d0014a46281748c4d32a3cf52e60edad0de05319cd09fc04de8e1406df3"
     },
     {
-      "path": "images/n.svg",
+      "path": "images/n.webp",
       "type": "image",
-      "size_bytes": 3241,
-      "sha256": "8d2134fd37c3b87fccb66d849882ad1da0a915e22b18e4a084fe4f48f1fb423d"
+      "size_bytes": 10844,
+      "sha256": "dd7d5cc1aca6494fb20c79188504d928542e5504e64b18d413d0dab5d06cf0ff"
     },
     {
-      "path": "images/o.svg",
+      "path": "images/o.webp",
       "type": "image",
-      "size_bytes": 915,
-      "sha256": "6194de25233fc42bbfe0e1eab27b41e355f2822130bf5f0c4741fd2ef2cbc7f7"
+      "size_bytes": 11822,
+      "sha256": "c0e5de3383d5f544fea1ec8c84c7d16647604e0c01c2c6e216766c4c4428b72b"
     },
     {
-      "path": "images/oo.svg",
+      "path": "images/oo.webp",
       "type": "image",
-      "size_bytes": 1618,
-      "sha256": "7ca8f1f4240ac504f220991ae5965b53d68f3c3ea00211ac2371ce9d564415a3"
+      "size_bytes": 7124,
+      "sha256": "b999619315f2cc1e3f39788ce422008fbdb51ec8d55533736ac3f4f053de2753"
     },
     {
-      "path": "images/ow.svg",
+      "path": "images/ow.webp",
       "type": "image",
-      "size_bytes": 265,
-      "sha256": "75b84d30f4b3e4484417afa2e05872f23ec6e89ba7bb583da2cf329e83d49c59"
+      "size_bytes": 3688,
+      "sha256": "3bcdbded236162cc04b6108b47512ce85934ae58b1a29eeff38a4346f7e5c574"
     },
     {
-      "path": "images/p.svg",
+      "path": "images/p.webp",
       "type": "image",
-      "size_bytes": 2152,
-      "sha256": "3a65a64adc33a2f73fadef5f9fae57b4aa2e8a6be1be4ca5f4d66b32e0bf5829"
+      "size_bytes": 5488,
+      "sha256": "7c727457d5ae915439a1281192b187c429651ff5a8d0ae91e78807b356379e46"
     },
     {
-      "path": "images/q.svg",
+      "path": "images/q.webp",
       "type": "image",
-      "size_bytes": 1864,
-      "sha256": "65c7d80f7aaefcd924ec0483ec856523133c93b8d875fa99008050c397787b43"
+      "size_bytes": 7960,
+      "sha256": "4d48b6cf4f235b8f442e9ae5554ce86ea737d9ded87f10cfedce11921b24c809"
     },
     {
-      "path": "images/r.svg",
+      "path": "images/r.webp",
       "type": "image",
-      "size_bytes": 3606,
-      "sha256": "3dcca30994527472e09f47e8f35ec161096b917982805fa6549749088cfe23a8"
+      "size_bytes": 9702,
+      "sha256": "4852b73c0f76c2c8fb229897e8264d183419229cbbd158a69b5f6299f2a8822e"
     },
     {
-      "path": "images/s.svg",
+      "path": "images/s.webp",
       "type": "image",
-      "size_bytes": 4917,
-      "sha256": "c5d6f9b32c2e098639a4912c2778410710ab5cc24c1b0c60e28c7c4f75af2bb5"
+      "size_bytes": 11366,
+      "sha256": "0675af395e162c154803224f30fc487a1ce921cfa972d4ace2b001b157e5d744"
     },
     {
-      "path": "images/t.svg",
+      "path": "images/t.webp",
       "type": "image",
-      "size_bytes": 1739,
-      "sha256": "86052417bd69cd1571cec112017776b17d23ff68bdb5e7f11ff3dbdf63cc14df"
+      "size_bytes": 6156,
+      "sha256": "630df5289d04b867ea5bf84d128b889e1b32abe1c185294d8f107a2dfc5107d0"
     },
     {
-      "path": "images/u.svg",
+      "path": "images/u.webp",
       "type": "image",
-      "size_bytes": 1703,
-      "sha256": "0ce3d636e35f54b6aa2473b2abc33ef91e2d8e9e93298f6f17fa4198066d5b48"
+      "size_bytes": 7032,
+      "sha256": "cedce1d1b8a8f4e4913503d2c1eb0483bbc75e0b445b404b41835338503e75f7"
     },
     {
-      "path": "images/uw.svg",
+      "path": "images/uw.webp",
       "type": "image",
-      "size_bytes": 3357,
-      "sha256": "cdb9459e6d50e01e2462fa0fa0b4ccceca9ee93aff43df7a8e9d6a1d5a7b987e"
+      "size_bytes": 13396,
+      "sha256": "d433046e46523b0d6a6a90f61e96c11693b7e14ab261a66007678bc897962cce"
     },
     {
-      "path": "images/v.svg",
+      "path": "images/v.webp",
       "type": "image",
-      "size_bytes": 3191,
-      "sha256": "967edee08467096dcd7ccddb15d322a9e85bd0a3c780258c981e69a4c00ba575"
+      "size_bytes": 10574,
+      "sha256": "6e819530d441507bb123e6083b51b4f3cd1813c3c237ecf1ae27e8f09f5c3585"
     },
     {
-      "path": "images/x.svg",
+      "path": "images/x.webp",
       "type": "image",
-      "size_bytes": 5457,
-      "sha256": "a318c77b99a72d126b20d4171e07928774f7e5cf0bbbeddff4156145212195b8"
+      "size_bytes": 11444,
+      "sha256": "cb514ecc12e8a2f3d4c35439ba77518fef9605ba2ee6b0ed280fdbf797e95493"
     },
     {
-      "path": "images/y.svg",
+      "path": "images/y.webp",
       "type": "image",
-      "size_bytes": 6633,
-      "sha256": "40ae19736e479fd3c452ee28e61abc1cabdff53c870a7953c5e4b7411ab35466"
+      "size_bytes": 14236,
+      "sha256": "5064bdf14eea1ce2589ce7cadcd3b44d03082b62baca6c683cb02eb753cfaf2d"
     },
     {
       "path": "lesson.json",
       "type": "lesson",
-      "size_bytes": 11205,
-      "sha256": "a2b64fcd6fba25f51dc2c6dd29796108e6cef0c00959b590e80d59cb121862f3"
+      "size_bytes": 11234,
+      "sha256": "18f7d06736246bc018e70c32989d36c1d386f7653fe05829ddb97ea9978a05dd"
     },
     {
       "path": "pdf/TV1-BC-01_A4.pdf",
@@ -676,7 +676,7 @@
     "notes": "Bản nháp, chưa có giáo viên duyệt. Đọc âm và đánh vần theo Sách giáo viên Tiếng Việt 1, tập một (Kết nối tri thức). Giọng Tâm Nguyễn (ElevenLabs)."
   },
   "license": {
-    "images": "Noto Emoji (Google, Apache 2.0) và hình vẽ của dự án Bản Sáng",
+    "images": "Hình minh họa của nhóm Bản Sáng, tạo bằng công cụ AI",
     "audio": "Giọng Tâm Nguyễn, tạo bằng ElevenLabs (elevenlabs.io), dùng phi thương mại"
   }
 }

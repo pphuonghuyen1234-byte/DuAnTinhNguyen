@@ -8,7 +8,7 @@
   "group": "m, n, g, gi, gh, nh, ng, ngh",
   "lesson_ref": "Tiếng Việt 1, tập một, Bài 16–20",
   "order": 0.13,
-  "cover": "images/n.svg",
+  "cover": "images/n.webp",
   "grade": "1",
   "objectives": [
     "Nhận ra các chữ m, n, g, gi, gh, nh, ng, ngh",
@@ -21,7 +21,7 @@
       "letter": "m",
       "word": "mèo",
       "meaning": "Từ “mèo” có m.",
-      "image": "images/m.svg",
+      "image": "images/m.webp",
       "audio": "audio/c1.mp3",
       "audio_slow": "audio/c1_cham.mp3"
     },
@@ -30,7 +30,7 @@
       "letter": "n",
       "word": "nơ",
       "meaning": "Từ “nơ” có n.",
-      "image": "images/n.svg",
+      "image": "images/n.webp",
       "audio": "audio/c2.mp3",
       "audio_slow": "audio/c2_cham.mp3"
     },
@@ -39,7 +39,7 @@
       "letter": "g",
       "word": "gà",
       "meaning": "Từ “gà” có g.",
-      "image": "images/ga.svg",
+      "image": "images/ga.webp",
       "audio": "audio/c3.mp3",
       "audio_slow": "audio/c3_cham.mp3"
     },
@@ -48,7 +48,7 @@
       "letter": "gi",
       "word": "giỏ",
       "meaning": "Từ “giỏ” có gi.",
-      "image": "images/gio.svg",
+      "image": "images/gio.webp",
       "audio": "audio/c4.mp3",
       "audio_slow": "audio/c4_cham.mp3"
     },
@@ -57,7 +57,7 @@
       "letter": "gh",
       "word": "ghế",
       "meaning": "Từ “ghế” có gh.",
-      "image": "images/ghe.svg",
+      "image": "images/ghe.webp",
       "audio": "audio/c5.mp3",
       "audio_slow": "audio/c5_cham.mp3"
     },
@@ -66,7 +66,7 @@
       "letter": "nh",
       "word": "nhà",
       "meaning": "Từ “nhà” có nh.",
-      "image": "images/nha.svg",
+      "image": "images/nha.webp",
       "audio": "audio/c6.mp3",
       "audio_slow": "audio/c6_cham.mp3"
     },
@@ -75,7 +75,7 @@
       "letter": "ng",
       "word": "ngựa",
       "meaning": "Từ “ngựa” có ng.",
-      "image": "images/ngua.svg",
+      "image": "images/ngua.webp",
       "audio": "audio/c7.mp3",
       "audio_slow": "audio/c7_cham.mp3"
     },
@@ -84,7 +84,7 @@
       "letter": "ngh",
       "word": "nghé",
       "meaning": "Từ “nghé” có ngh.",
-      "image": "images/nghe.svg",
+      "image": "images/nghe.webp",
       "audio": "audio/c8.mp3",
       "audio_slow": "audio/c8_cham.mp3"
     }
@@ -95,7 +95,7 @@
       "type": "single_choice",
       "prompt": "Chữ nào đứng đầu?",
       "label": "mèo",
-      "image": "images/m.svg",
+      "image": "images/m.webp",
       "audio": "audio/q1.mp3",
       "options": [
         {
@@ -129,7 +129,7 @@
       "type": "single_choice",
       "prompt": "Chữ nào đứng đầu?",
       "label": "nhà",
-      "image": "images/nha.svg",
+      "image": "images/nha.webp",
       "audio": "audio/q2.mp3",
       "options": [
         {
@@ -163,7 +163,7 @@
       "type": "single_choice",
       "prompt": "Chữ nào đứng đầu?",
       "label": "gà",
-      "image": "images/ga.svg",
+      "image": "images/ga.webp",
       "audio": "audio/q3.mp3",
       "options": [
         {
@@ -197,7 +197,7 @@
       "type": "single_choice",
       "prompt": "Chữ nào đứng đầu?",
       "label": "ngựa",
-      "image": "images/ngua.svg",
+      "image": "images/ngua.webp",
       "audio": "audio/q4.mp3",
       "options": [
         {
@@ -231,7 +231,7 @@
       "type": "single_choice",
       "prompt": "Chữ nào đứng đầu?",
       "label": "nơ",
-      "image": "images/n.svg",
+      "image": "images/n.webp",
       "audio": "audio/q5.mp3",
       "options": [
         {

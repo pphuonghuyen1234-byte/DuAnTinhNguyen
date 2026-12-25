@@ -5,7 +5,7 @@
   "subject": "Tiếng Việt",
   "title": "Đi chợ phiên",
   "order": 2,
-  "cover": "images/cam.svg",
+  "cover": "images/cam.webp",
   "grade": "1-2",
   "objectives": [
     "Nghe và gọi tên 5 thứ ở chợ",
@@ -19,7 +19,7 @@
       "meaning": "Rổ rau có ở chợ.",
       "example": "Mẹ bán rổ rau.",
       "img": "rau",
-      "image": "images/rau.svg",
+      "image": "images/rau.webp",
       "audio": "audio/rau.mp3",
       "audio_slow": "audio/rau_cham.mp3",
       "audio_example": "audio/rau_cau.mp3",
@@ -32,7 +32,7 @@
       "meaning": "Con gà có ở chợ.",
       "example": "Mai thấy con gà.",
       "img": "ga",
-      "image": "images/ga.svg",
+      "image": "images/ga.webp",
       "audio": "audio/ga.mp3",
       "audio_slow": "audio/ga_cham.mp3",
       "audio_example": "audio/ga_cau.mp3",
@@ -45,7 +45,7 @@
       "meaning": "Quả cam có ở chợ.",
       "example": "Mẹ mua quả cam.",
       "img": "cam",
-      "image": "images/cam.svg",
+      "image": "images/cam.webp",
       "audio": "audio/cam.mp3",
       "audio_slow": "audio/cam_cham.mp3",
       "audio_example": "audio/cam_cau.mp3",
@@ -58,7 +58,7 @@
       "meaning": "Quả trứng có ở chợ.",
       "example": "Mẹ mua hai quả trứng.",
       "img": "trung",
-      "image": "images/trung.svg",
+      "image": "images/trung.webp",
       "audio": "audio/trung.mp3",
       "audio_slow": "audio/trung_cham.mp3",
       "audio_example": "audio/trung_cau.mp3",
@@ -71,7 +71,7 @@
       "meaning": "Bắp ngô có ở chợ.",
       "example": "Mẹ mua hai bắp ngô.",
       "img": "ngo",
-      "image": "images/ngo.svg",
+      "image": "images/ngo.webp",
       "audio": "audio/ngo.mp3",
       "audio_slow": "audio/ngo_cham.mp3",
       "audio_example": "audio/ngo_cau.mp3",
@@ -89,22 +89,22 @@
         {
           "id": "a",
           "text": "rổ rau",
-          "image": "images/rau.svg"
+          "image": "images/rau.webp"
         },
         {
           "id": "b",
           "text": "con gà",
-          "image": "images/ga.svg"
+          "image": "images/ga.webp"
         },
         {
           "id": "c",
           "text": "quả cam",
-          "image": "images/cam.svg"
+          "image": "images/cam.webp"
         },
         {
           "id": "d",
           "text": "quả trứng",
-          "image": "images/trung.svg"
+          "image": "images/trung.webp"
         }
       ],
       "correct": "b",
@@ -131,22 +131,22 @@
         {
           "id": "a",
           "text": "quả trứng",
-          "image": "images/trung.svg"
+          "image": "images/trung.webp"
         },
         {
           "id": "b",
           "text": "bắp ngô",
-          "image": "images/ngo.svg"
+          "image": "images/ngo.webp"
         },
         {
           "id": "c",
           "text": "quả cam",
-          "image": "images/cam.svg"
+          "image": "images/cam.webp"
         },
         {
           "id": "d",
           "text": "rổ rau",
-          "image": "images/rau.svg"
+          "image": "images/rau.webp"
         }
       ],
       "correct": "a",
@@ -173,22 +173,22 @@
         {
           "id": "a",
           "text": "quả cam",
-          "image": "images/cam.svg"
+          "image": "images/cam.webp"
         },
         {
           "id": "b",
           "text": "con gà",
-          "image": "images/ga.svg"
+          "image": "images/ga.webp"
         },
         {
           "id": "c",
           "text": "bắp ngô",
-          "image": "images/ngo.svg"
+          "image": "images/ngo.webp"
         },
         {
           "id": "d",
           "text": "rổ rau",
-          "image": "images/rau.svg"
+          "image": "images/rau.webp"
         }
       ],
       "correct": "c",
@@ -215,22 +215,22 @@
         {
           "id": "a",
           "text": "quả cam",
-          "image": "images/cam.svg"
+          "image": "images/cam.webp"
         },
         {
           "id": "b",
           "text": "quả trứng",
-          "image": "images/trung.svg"
+          "image": "images/trung.webp"
         },
         {
           "id": "c",
           "text": "con gà",
-          "image": "images/ga.svg"
+          "image": "images/ga.webp"
         },
         {
           "id": "d",
           "text": "bắp ngô",
-          "image": "images/ngo.svg"
+          "image": "images/ngo.webp"
         }
       ],
       "correct": "a",
@@ -257,22 +257,22 @@
         {
           "id": "a",
           "text": "con gà",
-          "image": "images/ga.svg"
+          "image": "images/ga.webp"
         },
         {
           "id": "b",
           "text": "rổ rau",
-          "image": "images/rau.svg"
+          "image": "images/rau.webp"
         },
         {
           "id": "c",
           "text": "bắp ngô",
-          "image": "images/ngo.svg"
+          "image": "images/ngo.webp"
         },
         {
           "id": "d",
           "text": "quả cam",
-          "image": "images/cam.svg"
+          "image": "images/cam.webp"
         }
       ],
       "correct": "b",

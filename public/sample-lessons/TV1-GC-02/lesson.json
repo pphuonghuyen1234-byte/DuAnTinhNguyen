@@ -8,7 +8,7 @@
   "group": "o, ô, d, đ, ơ",
   "lesson_ref": "Tiếng Việt 1, tập một, Bài 6–10",
   "order": 0.08,
-  "cover": "images/co_.svg",
+  "cover": "images/co_.webp",
   "grade": "1",
   "objectives": [
     "Ghép chữ và dấu thành tiếng: bò, cỏ, bố, đỗ, dế"
@@ -25,7 +25,7 @@
       ],
       "join": "+",
       "meaning": "Con bò.",
-      "image": "images/bo2.svg",
+      "image": "images/bo2.webp",
       "audio_tron": "audio/t1_tron.mp3",
       "audio": "audio/t1.mp3",
       "audio_slow": "audio/t1_cham.mp3"
@@ -40,7 +40,7 @@
       ],
       "join": "+",
       "meaning": "Bụi cỏ.",
-      "image": "images/co_.svg",
+      "image": "images/co_.webp",
       "audio_tron": "audio/t2_tron.mp3",
       "audio": "audio/t2.mp3",
       "audio_slow": "audio/t2_cham.mp3"
@@ -55,7 +55,7 @@
       ],
       "join": "+",
       "meaning": "Đây là bố.",
-      "image": "images/bo3.svg",
+      "image": "images/bo3.webp",
       "audio_tron": "audio/t3_tron.mp3",
       "audio": "audio/t3.mp3",
       "audio_slow": "audio/t3_cham.mp3"
@@ -70,7 +70,7 @@
       ],
       "join": "+",
       "meaning": "Hạt đỗ, có nơi gọi là đậu.",
-      "image": "images/dod.svg",
+      "image": "images/dod.webp",
       "audio_tron": "audio/t4_tron.mp3",
       "audio": "audio/t4.mp3",
       "audio_slow": "audio/t4_cham.mp3"
@@ -85,7 +85,7 @@
       ],
       "join": "+",
       "meaning": "Con dế.",
-      "image": "images/de2.svg",
+      "image": "images/de2.webp",
       "audio_tron": "audio/t5_tron.mp3",
       "audio": "audio/t5.mp3",
       "audio_slow": "audio/t5_cham.mp3"
@@ -97,7 +97,7 @@
       "type": "single_choice",
       "prompt": "Em chọn dấu còn thiếu.",
       "label": "bố",
-      "image": "images/bo3.svg",
+      "image": "images/bo3.webp",
       "frame": [
         "b",
         "ô",
@@ -133,7 +133,7 @@
       "type": "single_choice",
       "prompt": "Em chọn dấu còn thiếu.",
       "label": "cỏ",
-      "image": "images/co_.svg",
+      "image": "images/co_.webp",
       "frame": [
         "c",
         "o",
@@ -169,7 +169,7 @@
       "type": "single_choice",
       "prompt": "Em chọn dấu còn thiếu.",
       "label": "đỗ",
-      "image": "images/dod.svg",
+      "image": "images/dod.webp",
       "frame": [
         "đ",
         "ô",
@@ -205,7 +205,7 @@
       "type": "single_choice",
       "prompt": "Em chọn chữ còn thiếu.",
       "label": "dế",
-      "image": "images/de2.svg",
+      "image": "images/de2.webp",
       "frame": [
         "?",
         "ê",
@@ -239,7 +239,7 @@
       "type": "single_choice",
       "prompt": "Em chọn dấu còn thiếu.",
       "label": "bò",
-      "image": "images/bo2.svg",
+      "image": "images/bo2.webp",
       "frame": [
         "b",
         "o",

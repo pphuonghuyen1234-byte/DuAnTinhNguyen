@@ -8,7 +8,7 @@
   "group": "i, k, h, l, u, ư, ch, kh",
   "lesson_ref": "Tiếng Việt 1, tập một, Bài 11–15",
   "order": 0.1,
-  "cover": "images/k.svg",
+  "cover": "images/k.webp",
   "grade": "1",
   "objectives": [
     "Nhận ra các chữ i, k, h, l, u, ư, ch, kh",
@@ -21,7 +21,7 @@
       "letter": "i",
       "word": "chim",
       "meaning": "Từ “chim” có i.",
-      "image": "images/i.svg",
+      "image": "images/i.webp",
       "audio": "audio/c1.mp3",
       "audio_slow": "audio/c1_cham.mp3"
     },
@@ -30,7 +30,7 @@
       "letter": "k",
       "word": "kéo",
       "meaning": "Từ “kéo” có k.",
-      "image": "images/k.svg",
+      "image": "images/k.webp",
       "audio": "audio/c2.mp3",
       "audio_slow": "audio/c2_cham.mp3"
     },
@@ -39,7 +39,7 @@
       "letter": "h",
       "word": "hoa",
       "meaning": "Từ “hoa” có h.",
-      "image": "images/h.svg",
+      "image": "images/h.webp",
       "audio": "audio/c3.mp3",
       "audio_slow": "audio/c3_cham.mp3"
     },
@@ -48,7 +48,7 @@
       "letter": "l",
       "word": "lá",
       "meaning": "Từ “lá” có l.",
-      "image": "images/la.svg",
+      "image": "images/la.webp",
       "audio": "audio/c4.mp3",
       "audio_slow": "audio/c4_cham.mp3"
     },
@@ -57,7 +57,7 @@
       "letter": "u",
       "word": "mũ",
       "meaning": "Từ “mũ” có u.",
-      "image": "images/u.svg",
+      "image": "images/u.webp",
       "audio": "audio/c5.mp3",
       "audio_slow": "audio/c5_cham.mp3"
     },
@@ -66,7 +66,7 @@
       "letter": "ư",
       "word": "sư tử",
       "meaning": "Từ “sư tử” có ư.",
-      "image": "images/sutu.svg",
+      "image": "images/sutu.webp",
       "audio": "audio/c6.mp3",
       "audio_slow": "audio/c6_cham.mp3"
     },
@@ -75,7 +75,7 @@
       "letter": "ch",
       "word": "chỉ",
       "meaning": "Từ “chỉ” có ch.",
-      "image": "images/chi.svg",
+      "image": "images/chi.webp",
       "audio": "audio/c7.mp3",
       "audio_slow": "audio/c7_cham.mp3"
     },
@@ -84,7 +84,7 @@
       "letter": "kh",
       "word": "khỉ",
       "meaning": "Từ “khỉ” có kh.",
-      "image": "images/khi.svg",
+      "image": "images/khi.webp",
       "audio": "audio/c8.mp3",
       "audio_slow": "audio/c8_cham.mp3"
     }
@@ -95,7 +95,7 @@
       "type": "single_choice",
       "prompt": "Chữ nào đứng đầu?",
       "label": "lá",
-      "image": "images/la.svg",
+      "image": "images/la.webp",
       "audio": "audio/q1.mp3",
       "options": [
         {
@@ -129,7 +129,7 @@
       "type": "single_choice",
       "prompt": "Chữ nào đứng đầu?",
       "label": "hoa",
-      "image": "images/h.svg",
+      "image": "images/h.webp",
       "audio": "audio/q2.mp3",
       "options": [
         {
@@ -163,7 +163,7 @@
       "type": "single_choice",
       "prompt": "Chữ nào đứng đầu?",
       "label": "khỉ",
-      "image": "images/khi.svg",
+      "image": "images/khi.webp",
       "audio": "audio/q3.mp3",
       "options": [
         {
@@ -197,7 +197,7 @@
       "type": "single_choice",
       "prompt": "Chữ nào đứng đầu?",
       "label": "chỉ",
-      "image": "images/chi.svg",
+      "image": "images/chi.webp",
       "audio": "audio/q4.mp3",
       "options": [
         {
@@ -231,7 +231,7 @@
       "type": "single_choice",
       "prompt": "Chữ nào đứng đầu?",
       "label": "kéo",
-      "image": "images/k.svg",
+      "image": "images/k.webp",
       "audio": "audio/q5.mp3",
       "options": [
         {

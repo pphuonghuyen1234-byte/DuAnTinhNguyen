@@ -1,0 +1,693 @@
+{
+  "schema_version": "1.0",
+  "bundle_id": "VK-PT-01",
+  "subject_id": "vui-kham-pha",
+  "subject": "Vui khám phá",
+  "kind": "game",
+  "game": "xe",
+  "play": "Xe chạy qua",
+  "guide": "Chạm vào xe để nghe",
+  "rounds": 6,
+  "title": "Phương tiện",
+  "order": 4,
+  "cover": "images/xe-buyt.webp",
+  "grade": "1-2",
+  "objectives": [
+    "Nhận ra và gọi tên 10 phương tiện giao thông"
+  ],
+  "estimated_minutes": 5,
+  "vocabulary": [
+    {
+      "id": "xe-ddap",
+      "word": "xe đạp",
+      "meaning": "xe đạp",
+      "image": "images/xe-ddap.webp",
+      "lane": "duong",
+      "audio": "audio/xe-ddap.mp3"
+    },
+    {
+      "id": "xe-may",
+      "word": "xe máy",
+      "meaning": "xe máy",
+      "image": "images/xe-may.webp",
+      "lane": "duong",
+      "audio": "audio/xe-may.mp3"
+    },
+    {
+      "id": "o-to",
+      "word": "ô tô",
+      "meaning": "ô tô",
+      "image": "images/o-to.webp",
+      "lane": "duong",
+      "audio": "audio/o-to.mp3"
+    },
+    {
+      "id": "xe-buyt",
+      "word": "xe buýt",
+      "meaning": "xe buýt",
+      "image": "images/xe-buyt.webp",
+      "lane": "duong",
+      "audio": "audio/xe-buyt.mp3"
+    },
+    {
+      "id": "xe-tai",
+      "word": "xe tải",
+      "meaning": "xe tải",
+      "image": "images/xe-tai.webp",
+      "lane": "duong",
+      "audio": "audio/xe-tai.mp3"
+    },
+    {
+      "id": "tau-hoa",
+      "word": "tàu hỏa",
+      "meaning": "tàu hỏa",
+      "image": "images/tau-hoa.webp",
+      "lane": "ray",
+      "audio": "audio/tau-hoa.mp3"
+    },
+    {
+      "id": "may-bay",
+      "word": "máy bay",
+      "meaning": "máy bay",
+      "image": "images/may-bay.webp",
+      "lane": "troi",
+      "audio": "audio/may-bay.mp3"
+    },
+    {
+      "id": "truwc-thawng",
+      "word": "trực thăng",
+      "meaning": "trực thăng",
+      "image": "images/truwc-thawng.webp",
+      "lane": "troi",
+      "audio": "audio/truwc-thawng.mp3"
+    },
+    {
+      "id": "thuyen-buom",
+      "word": "thuyền buồm",
+      "meaning": "thuyền buồm",
+      "image": "images/thuyen-buom.webp",
+      "lane": "nuoc",
+      "audio": "audio/thuyen-buom.mp3"
+    },
+    {
+      "id": "tau-thuy",
+      "word": "tàu thủy",
+      "meaning": "tàu thủy",
+      "image": "images/tau-thuy.webp",
+      "lane": "nuoc",
+      "audio": "audio/tau-thuy.mp3"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q-xe-ddap",
+      "prompt": "Xe đạp đâu nhỉ?",
+      "options": [
+        {
+          "id": "xe-ddap",
+          "text": "xe đạp"
+        },
+        {
+          "id": "xe-may",
+          "text": "xe máy"
+        },
+        {
+          "id": "o-to",
+          "text": "ô tô"
+        },
+        {
+          "id": "xe-buyt",
+          "text": "xe buýt"
+        },
+        {
+          "id": "xe-tai",
+          "text": "xe tải"
+        },
+        {
+          "id": "tau-hoa",
+          "text": "tàu hỏa"
+        },
+        {
+          "id": "may-bay",
+          "text": "máy bay"
+        },
+        {
+          "id": "truwc-thawng",
+          "text": "trực thăng"
+        },
+        {
+          "id": "thuyen-buom",
+          "text": "thuyền buồm"
+        },
+        {
+          "id": "tau-thuy",
+          "text": "tàu thủy"
+        }
+      ],
+      "correct": "xe-ddap",
+      "explain_wrong": {
+        "xe-may": "Đây là xe máy. Xe đạp đâu nhỉ?",
+        "o-to": "Đây là ô tô. Xe đạp đâu nhỉ?",
+        "xe-buyt": "Đây là xe buýt. Xe đạp đâu nhỉ?",
+        "xe-tai": "Đây là xe tải. Xe đạp đâu nhỉ?",
+        "tau-hoa": "Đây là tàu hỏa. Xe đạp đâu nhỉ?",
+        "may-bay": "Đây là máy bay. Xe đạp đâu nhỉ?",
+        "truwc-thawng": "Đây là trực thăng. Xe đạp đâu nhỉ?",
+        "thuyen-buom": "Đây là thuyền buồm. Xe đạp đâu nhỉ?",
+        "tau-thuy": "Đây là tàu thủy. Xe đạp đâu nhỉ?"
+      },
+      "audio": "audio/xe-ddap_hoi.mp3"
+    },
+    {
+      "id": "q-xe-may",
+      "prompt": "Xe máy đâu nhỉ?",
+      "options": [
+        {
+          "id": "xe-ddap",
+          "text": "xe đạp"
+        },
+        {
+          "id": "xe-may",
+          "text": "xe máy"
+        },
+        {
+          "id": "o-to",
+          "text": "ô tô"
+        },
+        {
+          "id": "xe-buyt",
+          "text": "xe buýt"
+        },
+        {
+          "id": "xe-tai",
+          "text": "xe tải"
+        },
+        {
+          "id": "tau-hoa",
+          "text": "tàu hỏa"
+        },
+        {
+          "id": "may-bay",
+          "text": "máy bay"
+        },
+        {
+          "id": "truwc-thawng",
+          "text": "trực thăng"
+        },
+        {
+          "id": "thuyen-buom",
+          "text": "thuyền buồm"
+        },
+        {
+          "id": "tau-thuy",
+          "text": "tàu thủy"
+        }
+      ],
+      "correct": "xe-may",
+      "explain_wrong": {
+        "xe-ddap": "Đây là xe đạp. Xe máy đâu nhỉ?",
+        "o-to": "Đây là ô tô. Xe máy đâu nhỉ?",
+        "xe-buyt": "Đây là xe buýt. Xe máy đâu nhỉ?",
+        "xe-tai": "Đây là xe tải. Xe máy đâu nhỉ?",
+        "tau-hoa": "Đây là tàu hỏa. Xe máy đâu nhỉ?",
+        "may-bay": "Đây là máy bay. Xe máy đâu nhỉ?",
+        "truwc-thawng": "Đây là trực thăng. Xe máy đâu nhỉ?",
+        "thuyen-buom": "Đây là thuyền buồm. Xe máy đâu nhỉ?",
+        "tau-thuy": "Đây là tàu thủy. Xe máy đâu nhỉ?"
+      },
+      "audio": "audio/xe-may_hoi.mp3"
+    },
+    {
+      "id": "q-o-to",
+      "prompt": "Ô tô đâu nhỉ?",
+      "options": [
+        {
+          "id": "xe-ddap",
+          "text": "xe đạp"
+        },
+        {
+          "id": "xe-may",
+          "text": "xe máy"
+        },
+        {
+          "id": "o-to",
+          "text": "ô tô"
+        },
+        {
+          "id": "xe-buyt",
+          "text": "xe buýt"
+        },
+        {
+          "id": "xe-tai",
+          "text": "xe tải"
+        },
+        {
+          "id": "tau-hoa",
+          "text": "tàu hỏa"
+        },
+        {
+          "id": "may-bay",
+          "text": "máy bay"
+        },
+        {
+          "id": "truwc-thawng",
+          "text": "trực thăng"
+        },
+        {
+          "id": "thuyen-buom",
+          "text": "thuyền buồm"
+        },
+        {
+          "id": "tau-thuy",
+          "text": "tàu thủy"
+        }
+      ],
+      "correct": "o-to",
+      "explain_wrong": {
+        "xe-ddap": "Đây là xe đạp. Ô tô đâu nhỉ?",
+        "xe-may": "Đây là xe máy. Ô tô đâu nhỉ?",
+        "xe-buyt": "Đây là xe buýt. Ô tô đâu nhỉ?",
+        "xe-tai": "Đây là xe tải. Ô tô đâu nhỉ?",
+        "tau-hoa": "Đây là tàu hỏa. Ô tô đâu nhỉ?",
+        "may-bay": "Đây là máy bay. Ô tô đâu nhỉ?",
+        "truwc-thawng": "Đây là trực thăng. Ô tô đâu nhỉ?",
+        "thuyen-buom": "Đây là thuyền buồm. Ô tô đâu nhỉ?",
+        "tau-thuy": "Đây là tàu thủy. Ô tô đâu nhỉ?"
+      },
+      "audio": "audio/o-to_hoi.mp3"
+    },
+    {
+      "id": "q-xe-buyt",
+      "prompt": "Xe buýt đâu nhỉ?",
+      "options": [
+        {
+          "id": "xe-ddap",
+          "text": "xe đạp"
+        },
+        {
+          "id": "xe-may",
+          "text": "xe máy"
+        },
+        {
+          "id": "o-to",
+          "text": "ô tô"
+        },
+        {
+          "id": "xe-buyt",
+          "text": "xe buýt"
+        },
+        {
+          "id": "xe-tai",
+          "text": "xe tải"
+        },
+        {
+          "id": "tau-hoa",
+          "text": "tàu hỏa"
+        },
+        {
+          "id": "may-bay",
+          "text": "máy bay"
+        },
+        {
+          "id": "truwc-thawng",
+          "text": "trực thăng"
+        },
+        {
+          "id": "thuyen-buom",
+          "text": "thuyền buồm"
+        },
+        {
+          "id": "tau-thuy",
+          "text": "tàu thủy"
+        }
+      ],
+      "correct": "xe-buyt",
+      "explain_wrong": {
+        "xe-ddap": "Đây là xe đạp. Xe buýt đâu nhỉ?",
+        "xe-may": "Đây là xe máy. Xe buýt đâu nhỉ?",
+        "o-to": "Đây là ô tô. Xe buýt đâu nhỉ?",
+        "xe-tai": "Đây là xe tải. Xe buýt đâu nhỉ?",
+        "tau-hoa": "Đây là tàu hỏa. Xe buýt đâu nhỉ?",
+        "may-bay": "Đây là máy bay. Xe buýt đâu nhỉ?",
+        "truwc-thawng": "Đây là trực thăng. Xe buýt đâu nhỉ?",
+        "thuyen-buom": "Đây là thuyền buồm. Xe buýt đâu nhỉ?",
+        "tau-thuy": "Đây là tàu thủy. Xe buýt đâu nhỉ?"
+      },
+      "audio": "audio/xe-buyt_hoi.mp3"
+    },
+    {
+      "id": "q-xe-tai",
+      "prompt": "Xe tải đâu nhỉ?",
+      "options": [
+        {
+          "id": "xe-ddap",
+          "text": "xe đạp"
+        },
+        {
+          "id": "xe-may",
+          "text": "xe máy"
+        },
+        {
+          "id": "o-to",
+          "text": "ô tô"
+        },
+        {
+          "id": "xe-buyt",
+          "text": "xe buýt"
+        },
+        {
+          "id": "xe-tai",
+          "text": "xe tải"
+        },
+        {
+          "id": "tau-hoa",
+          "text": "tàu hỏa"
+        },
+        {
+          "id": "may-bay",
+          "text": "máy bay"
+        },
+        {
+          "id": "truwc-thawng",
+          "text": "trực thăng"
+        },
+        {
+          "id": "thuyen-buom",
+          "text": "thuyền buồm"
+        },
+        {
+          "id": "tau-thuy",
+          "text": "tàu thủy"
+        }
+      ],
+      "correct": "xe-tai",
+      "explain_wrong": {
+        "xe-ddap": "Đây là xe đạp. Xe tải đâu nhỉ?",
+        "xe-may": "Đây là xe máy. Xe tải đâu nhỉ?",
+        "o-to": "Đây là ô tô. Xe tải đâu nhỉ?",
+        "xe-buyt": "Đây là xe buýt. Xe tải đâu nhỉ?",
+        "tau-hoa": "Đây là tàu hỏa. Xe tải đâu nhỉ?",
+        "may-bay": "Đây là máy bay. Xe tải đâu nhỉ?",
+        "truwc-thawng": "Đây là trực thăng. Xe tải đâu nhỉ?",
+        "thuyen-buom": "Đây là thuyền buồm. Xe tải đâu nhỉ?",
+        "tau-thuy": "Đây là tàu thủy. Xe tải đâu nhỉ?"
+      },
+      "audio": "audio/xe-tai_hoi.mp3"
+    },
+    {
+      "id": "q-tau-hoa",
+      "prompt": "Tàu hỏa đâu nhỉ?",
+      "options": [
+        {
+          "id": "xe-ddap",
+          "text": "xe đạp"
+        },
+        {
+          "id": "xe-may",
+          "text": "xe máy"
+        },
+        {
+          "id": "o-to",
+          "text": "ô tô"
+        },
+        {
+          "id": "xe-buyt",
+          "text": "xe buýt"
+        },
+        {
+          "id": "xe-tai",
+          "text": "xe tải"
+        },
+        {
+          "id": "tau-hoa",
+          "text": "tàu hỏa"
+        },
+        {
+          "id": "may-bay",
+          "text": "máy bay"
+        },
+        {
+          "id": "truwc-thawng",
+          "text": "trực thăng"
+        },
+        {
+          "id": "thuyen-buom",
+          "text": "thuyền buồm"
+        },
+        {
+          "id": "tau-thuy",
+          "text": "tàu thủy"
+        }
+      ],
+      "correct": "tau-hoa",
+      "explain_wrong": {
+        "xe-ddap": "Đây là xe đạp. Tàu hỏa đâu nhỉ?",
+        "xe-may": "Đây là xe máy. Tàu hỏa đâu nhỉ?",
+        "o-to": "Đây là ô tô. Tàu hỏa đâu nhỉ?",
+        "xe-buyt": "Đây là xe buýt. Tàu hỏa đâu nhỉ?",
+        "xe-tai": "Đây là xe tải. Tàu hỏa đâu nhỉ?",
+        "may-bay": "Đây là máy bay. Tàu hỏa đâu nhỉ?",
+        "truwc-thawng": "Đây là trực thăng. Tàu hỏa đâu nhỉ?",
+        "thuyen-buom": "Đây là thuyền buồm. Tàu hỏa đâu nhỉ?",
+        "tau-thuy": "Đây là tàu thủy. Tàu hỏa đâu nhỉ?"
+      },
+      "audio": "audio/tau-hoa_hoi.mp3"
+    },
+    {
+      "id": "q-may-bay",
+      "prompt": "Máy bay đâu nhỉ?",
+      "options": [
+        {
+          "id": "xe-ddap",
+          "text": "xe đạp"
+        },
+        {
+          "id": "xe-may",
+          "text": "xe máy"
+        },
+        {
+          "id": "o-to",
+          "text": "ô tô"
+        },
+        {
+          "id": "xe-buyt",
+          "text": "xe buýt"
+        },
+        {
+          "id": "xe-tai",
+          "text": "xe tải"
+        },
+        {
+          "id": "tau-hoa",
+          "text": "tàu hỏa"
+        },
+        {
+          "id": "may-bay",
+          "text": "máy bay"
+        },
+        {
+          "id": "truwc-thawng",
+          "text": "trực thăng"
+        },
+        {
+          "id": "thuyen-buom",
+          "text": "thuyền buồm"
+        },
+        {
+          "id": "tau-thuy",
+          "text": "tàu thủy"
+        }
+      ],
+      "correct": "may-bay",
+      "explain_wrong": {
+        "xe-ddap": "Đây là xe đạp. Máy bay đâu nhỉ?",
+        "xe-may": "Đây là xe máy. Máy bay đâu nhỉ?",
+        "o-to": "Đây là ô tô. Máy bay đâu nhỉ?",
+        "xe-buyt": "Đây là xe buýt. Máy bay đâu nhỉ?",
+        "xe-tai": "Đây là xe tải. Máy bay đâu nhỉ?",
+        "tau-hoa": "Đây là tàu hỏa. Máy bay đâu nhỉ?",
+        "truwc-thawng": "Đây là trực thăng. Máy bay đâu nhỉ?",
+        "thuyen-buom": "Đây là thuyền buồm. Máy bay đâu nhỉ?",
+        "tau-thuy": "Đây là tàu thủy. Máy bay đâu nhỉ?"
+      },
+      "audio": "audio/may-bay_hoi.mp3"
+    },
+    {
+      "id": "q-truwc-thawng",
+      "prompt": "Trực thăng đâu nhỉ?",
+      "options": [
+        {
+          "id": "xe-ddap",
+          "text": "xe đạp"
+        },
+        {
+          "id": "xe-may",
+          "text": "xe máy"
+        },
+        {
+          "id": "o-to",
+          "text": "ô tô"
+        },
+        {
+          "id": "xe-buyt",
+          "text": "xe buýt"
+        },
+        {
+          "id": "xe-tai",
+          "text": "xe tải"
+        },
+        {
+          "id": "tau-hoa",
+          "text": "tàu hỏa"
+        },
+        {
+          "id": "may-bay",
+          "text": "máy bay"
+        },
+        {
+          "id": "truwc-thawng",
+          "text": "trực thăng"
+        },
+        {
+          "id": "thuyen-buom",
+          "text": "thuyền buồm"
+        },
+        {
+          "id": "tau-thuy",
+          "text": "tàu thủy"
+        }
+      ],
+      "correct": "truwc-thawng",
+      "explain_wrong": {
+        "xe-ddap": "Đây là xe đạp. Trực thăng đâu nhỉ?",
+        "xe-may": "Đây là xe máy. Trực thăng đâu nhỉ?",
+        "o-to": "Đây là ô tô. Trực thăng đâu nhỉ?",
+        "xe-buyt": "Đây là xe buýt. Trực thăng đâu nhỉ?",
+        "xe-tai": "Đây là xe tải. Trực thăng đâu nhỉ?",
+        "tau-hoa": "Đây là tàu hỏa. Trực thăng đâu nhỉ?",
+        "may-bay": "Đây là máy bay. Trực thăng đâu nhỉ?",
+        "thuyen-buom": "Đây là thuyền buồm. Trực thăng đâu nhỉ?",
+        "tau-thuy": "Đây là tàu thủy. Trực thăng đâu nhỉ?"
+      },
+      "audio": "audio/truwc-thawng_hoi.mp3"
+    },
+    {
+      "id": "q-thuyen-buom",
+      "prompt": "Thuyền buồm đâu nhỉ?",
+      "options": [
+        {
+          "id": "xe-ddap",
+          "text": "xe đạp"
+        },
+        {
+          "id": "xe-may",
+          "text": "xe máy"
+        },
+        {
+          "id": "o-to",
+          "text": "ô tô"
+        },
+        {
+          "id": "xe-buyt",
+          "text": "xe buýt"
+        },
+        {
+          "id": "xe-tai",
+          "text": "xe tải"
+        },
+        {
+          "id": "tau-hoa",
+          "text": "tàu hỏa"
+        },
+        {
+          "id": "may-bay",
+          "text": "máy bay"
+        },
+        {
+          "id": "truwc-thawng",
+          "text": "trực thăng"
+        },
+        {
+          "id": "thuyen-buom",
+          "text": "thuyền buồm"
+        },
+        {
+          "id": "tau-thuy",
+          "text": "tàu thủy"
+        }
+      ],
+      "correct": "thuyen-buom",
+      "explain_wrong": {
+        "xe-ddap": "Đây là xe đạp. Thuyền buồm đâu nhỉ?",
+        "xe-may": "Đây là xe máy. Thuyền buồm đâu nhỉ?",
+        "o-to": "Đây là ô tô. Thuyền buồm đâu nhỉ?",
+        "xe-buyt": "Đây là xe buýt. Thuyền buồm đâu nhỉ?",
+        "xe-tai": "Đây là xe tải. Thuyền buồm đâu nhỉ?",
+        "tau-hoa": "Đây là tàu hỏa. Thuyền buồm đâu nhỉ?",
+        "may-bay": "Đây là máy bay. Thuyền buồm đâu nhỉ?",
+        "truwc-thawng": "Đây là trực thăng. Thuyền buồm đâu nhỉ?",
+        "tau-thuy": "Đây là tàu thủy. Thuyền buồm đâu nhỉ?"
+      },
+      "audio": "audio/thuyen-buom_hoi.mp3"
+    },
+    {
+      "id": "q-tau-thuy",
+      "prompt": "Tàu thủy đâu nhỉ?",
+      "options": [
+        {
+          "id": "xe-ddap",
+          "text": "xe đạp"
+        },
+        {
+          "id": "xe-may",
+          "text": "xe máy"
+        },
+        {
+          "id": "o-to",
+          "text": "ô tô"
+        },
+        {
+          "id": "xe-buyt",
+          "text": "xe buýt"
+        },
+        {
+          "id": "xe-tai",
+          "text": "xe tải"
+        },
+        {
+          "id": "tau-hoa",
+          "text": "tàu hỏa"
+        },
+        {
+          "id": "may-bay",
+          "text": "máy bay"
+        },
+        {
+          "id": "truwc-thawng",
+          "text": "trực thăng"
+        },
+        {
+          "id": "thuyen-buom",
+          "text": "thuyền buồm"
+        },
+        {
+          "id": "tau-thuy",
+          "text": "tàu thủy"
+        }
+      ],
+      "correct": "tau-thuy",
+      "explain_wrong": {
+        "xe-ddap": "Đây là xe đạp. Tàu thủy đâu nhỉ?",
+        "xe-may": "Đây là xe máy. Tàu thủy đâu nhỉ?",
+        "o-to": "Đây là ô tô. Tàu thủy đâu nhỉ?",
+        "xe-buyt": "Đây là xe buýt. Tàu thủy đâu nhỉ?",
+        "xe-tai": "Đây là xe tải. Tàu thủy đâu nhỉ?",
+        "tau-hoa": "Đây là tàu hỏa. Tàu thủy đâu nhỉ?",
+        "may-bay": "Đây là máy bay. Tàu thủy đâu nhỉ?",
+        "truwc-thawng": "Đây là trực thăng. Tàu thủy đâu nhỉ?",
+        "thuyen-buom": "Đây là thuyền buồm. Tàu thủy đâu nhỉ?"
+      },
+      "audio": "audio/tau-thuy_hoi.mp3"
+    }
+  ]
+}

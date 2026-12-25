@@ -1,0 +1,683 @@
+{
+  "schema_version": "1.0",
+  "bundle_id": "VK-LQ-01",
+  "subject_id": "vui-kham-pha",
+  "subject": "Vui khám phá",
+  "kind": "game",
+  "game": "cho",
+  "play": "Đi chợ mua quả",
+  "guide": "Chạm vào quả để nghe",
+  "rounds": 6,
+  "title": "Loại quả",
+  "order": 3,
+  "cover": "images/qua-cam.webp",
+  "grade": "1-2",
+  "objectives": [
+    "Nhận ra và gọi tên 10 loại quả"
+  ],
+  "estimated_minutes": 5,
+  "vocabulary": [
+    {
+      "id": "qua-chuoi",
+      "word": "quả chuối",
+      "meaning": "quả chuối",
+      "image": "images/qua-chuoi.webp",
+      "audio": "audio/qua-chuoi.mp3"
+    },
+    {
+      "id": "qua-cam",
+      "word": "quả cam",
+      "meaning": "quả cam",
+      "image": "images/qua-cam.webp",
+      "audio": "audio/qua-cam.mp3"
+    },
+    {
+      "id": "qua-tao",
+      "word": "quả táo",
+      "meaning": "quả táo",
+      "image": "images/qua-tao.webp",
+      "audio": "audio/qua-tao.mp3"
+    },
+    {
+      "id": "qua-duwa-hau",
+      "word": "quả dưa hấu",
+      "meaning": "quả dưa hấu",
+      "image": "images/qua-duwa-hau.webp",
+      "audio": "audio/qua-duwa-hau.mp3"
+    },
+    {
+      "id": "qua-xoai",
+      "word": "quả xoài",
+      "meaning": "quả xoài",
+      "image": "images/qua-xoai.webp",
+      "audio": "audio/qua-xoai.mp3"
+    },
+    {
+      "id": "qua-nho",
+      "word": "quả nho",
+      "meaning": "quả nho",
+      "image": "images/qua-nho.webp",
+      "audio": "audio/qua-nho.mp3"
+    },
+    {
+      "id": "qua-duwa",
+      "word": "quả dừa",
+      "meaning": "quả dừa",
+      "image": "images/qua-duwa.webp",
+      "audio": "audio/qua-duwa.mp3"
+    },
+    {
+      "id": "qua-thom",
+      "word": "quả dứa",
+      "meaning": "quả dứa",
+      "image": "images/qua-thom.webp",
+      "audio": "audio/qua-thom.mp3"
+    },
+    {
+      "id": "qua-ddao",
+      "word": "quả đào",
+      "meaning": "quả đào",
+      "image": "images/qua-ddao.webp",
+      "audio": "audio/qua-ddao.mp3"
+    },
+    {
+      "id": "qua-dau-tay",
+      "word": "quả dâu tây",
+      "meaning": "quả dâu tây",
+      "image": "images/qua-dau-tay.webp",
+      "audio": "audio/qua-dau-tay.mp3"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q-qua-chuoi",
+      "prompt": "Em lấy quả chuối nhé!",
+      "options": [
+        {
+          "id": "qua-chuoi",
+          "text": "quả chuối"
+        },
+        {
+          "id": "qua-cam",
+          "text": "quả cam"
+        },
+        {
+          "id": "qua-tao",
+          "text": "quả táo"
+        },
+        {
+          "id": "qua-duwa-hau",
+          "text": "quả dưa hấu"
+        },
+        {
+          "id": "qua-xoai",
+          "text": "quả xoài"
+        },
+        {
+          "id": "qua-nho",
+          "text": "quả nho"
+        },
+        {
+          "id": "qua-duwa",
+          "text": "quả dừa"
+        },
+        {
+          "id": "qua-thom",
+          "text": "quả dứa"
+        },
+        {
+          "id": "qua-ddao",
+          "text": "quả đào"
+        },
+        {
+          "id": "qua-dau-tay",
+          "text": "quả dâu tây"
+        }
+      ],
+      "correct": "qua-chuoi",
+      "explain_wrong": {
+        "qua-cam": "Đây là quả cam. Em lấy quả chuối nhé!",
+        "qua-tao": "Đây là quả táo. Em lấy quả chuối nhé!",
+        "qua-duwa-hau": "Đây là quả dưa hấu. Em lấy quả chuối nhé!",
+        "qua-xoai": "Đây là quả xoài. Em lấy quả chuối nhé!",
+        "qua-nho": "Đây là quả nho. Em lấy quả chuối nhé!",
+        "qua-duwa": "Đây là quả dừa. Em lấy quả chuối nhé!",
+        "qua-thom": "Đây là quả dứa. Em lấy quả chuối nhé!",
+        "qua-ddao": "Đây là quả đào. Em lấy quả chuối nhé!",
+        "qua-dau-tay": "Đây là quả dâu tây. Em lấy quả chuối nhé!"
+      },
+      "audio": "audio/qua-chuoi_hoi.mp3"
+    },
+    {
+      "id": "q-qua-cam",
+      "prompt": "Em lấy quả cam nhé!",
+      "options": [
+        {
+          "id": "qua-chuoi",
+          "text": "quả chuối"
+        },
+        {
+          "id": "qua-cam",
+          "text": "quả cam"
+        },
+        {
+          "id": "qua-tao",
+          "text": "quả táo"
+        },
+        {
+          "id": "qua-duwa-hau",
+          "text": "quả dưa hấu"
+        },
+        {
+          "id": "qua-xoai",
+          "text": "quả xoài"
+        },
+        {
+          "id": "qua-nho",
+          "text": "quả nho"
+        },
+        {
+          "id": "qua-duwa",
+          "text": "quả dừa"
+        },
+        {
+          "id": "qua-thom",
+          "text": "quả dứa"
+        },
+        {
+          "id": "qua-ddao",
+          "text": "quả đào"
+        },
+        {
+          "id": "qua-dau-tay",
+          "text": "quả dâu tây"
+        }
+      ],
+      "correct": "qua-cam",
+      "explain_wrong": {
+        "qua-chuoi": "Đây là quả chuối. Em lấy quả cam nhé!",
+        "qua-tao": "Đây là quả táo. Em lấy quả cam nhé!",
+        "qua-duwa-hau": "Đây là quả dưa hấu. Em lấy quả cam nhé!",
+        "qua-xoai": "Đây là quả xoài. Em lấy quả cam nhé!",
+        "qua-nho": "Đây là quả nho. Em lấy quả cam nhé!",
+        "qua-duwa": "Đây là quả dừa. Em lấy quả cam nhé!",
+        "qua-thom": "Đây là quả dứa. Em lấy quả cam nhé!",
+        "qua-ddao": "Đây là quả đào. Em lấy quả cam nhé!",
+        "qua-dau-tay": "Đây là quả dâu tây. Em lấy quả cam nhé!"
+      },
+      "audio": "audio/qua-cam_hoi.mp3"
+    },
+    {
+      "id": "q-qua-tao",
+      "prompt": "Em lấy quả táo nhé!",
+      "options": [
+        {
+          "id": "qua-chuoi",
+          "text": "quả chuối"
+        },
+        {
+          "id": "qua-cam",
+          "text": "quả cam"
+        },
+        {
+          "id": "qua-tao",
+          "text": "quả táo"
+        },
+        {
+          "id": "qua-duwa-hau",
+          "text": "quả dưa hấu"
+        },
+        {
+          "id": "qua-xoai",
+          "text": "quả xoài"
+        },
+        {
+          "id": "qua-nho",
+          "text": "quả nho"
+        },
+        {
+          "id": "qua-duwa",
+          "text": "quả dừa"
+        },
+        {
+          "id": "qua-thom",
+          "text": "quả dứa"
+        },
+        {
+          "id": "qua-ddao",
+          "text": "quả đào"
+        },
+        {
+          "id": "qua-dau-tay",
+          "text": "quả dâu tây"
+        }
+      ],
+      "correct": "qua-tao",
+      "explain_wrong": {
+        "qua-chuoi": "Đây là quả chuối. Em lấy quả táo nhé!",
+        "qua-cam": "Đây là quả cam. Em lấy quả táo nhé!",
+        "qua-duwa-hau": "Đây là quả dưa hấu. Em lấy quả táo nhé!",
+        "qua-xoai": "Đây là quả xoài. Em lấy quả táo nhé!",
+        "qua-nho": "Đây là quả nho. Em lấy quả táo nhé!",
+        "qua-duwa": "Đây là quả dừa. Em lấy quả táo nhé!",
+        "qua-thom": "Đây là quả dứa. Em lấy quả táo nhé!",
+        "qua-ddao": "Đây là quả đào. Em lấy quả táo nhé!",
+        "qua-dau-tay": "Đây là quả dâu tây. Em lấy quả táo nhé!"
+      },
+      "audio": "audio/qua-tao_hoi.mp3"
+    },
+    {
+      "id": "q-qua-duwa-hau",
+      "prompt": "Em lấy quả dưa hấu nhé!",
+      "options": [
+        {
+          "id": "qua-chuoi",
+          "text": "quả chuối"
+        },
+        {
+          "id": "qua-cam",
+          "text": "quả cam"
+        },
+        {
+          "id": "qua-tao",
+          "text": "quả táo"
+        },
+        {
+          "id": "qua-duwa-hau",
+          "text": "quả dưa hấu"
+        },
+        {
+          "id": "qua-xoai",
+          "text": "quả xoài"
+        },
+        {
+          "id": "qua-nho",
+          "text": "quả nho"
+        },
+        {
+          "id": "qua-duwa",
+          "text": "quả dừa"
+        },
+        {
+          "id": "qua-thom",
+          "text": "quả dứa"
+        },
+        {
+          "id": "qua-ddao",
+          "text": "quả đào"
+        },
+        {
+          "id": "qua-dau-tay",
+          "text": "quả dâu tây"
+        }
+      ],
+      "correct": "qua-duwa-hau",
+      "explain_wrong": {
+        "qua-chuoi": "Đây là quả chuối. Em lấy quả dưa hấu nhé!",
+        "qua-cam": "Đây là quả cam. Em lấy quả dưa hấu nhé!",
+        "qua-tao": "Đây là quả táo. Em lấy quả dưa hấu nhé!",
+        "qua-xoai": "Đây là quả xoài. Em lấy quả dưa hấu nhé!",
+        "qua-nho": "Đây là quả nho. Em lấy quả dưa hấu nhé!",
+        "qua-duwa": "Đây là quả dừa. Em lấy quả dưa hấu nhé!",
+        "qua-thom": "Đây là quả dứa. Em lấy quả dưa hấu nhé!",
+        "qua-ddao": "Đây là quả đào. Em lấy quả dưa hấu nhé!",
+        "qua-dau-tay": "Đây là quả dâu tây. Em lấy quả dưa hấu nhé!"
+      },
+      "audio": "audio/qua-duwa-hau_hoi.mp3"
+    },
+    {
+      "id": "q-qua-xoai",
+      "prompt": "Em lấy quả xoài nhé!",
+      "options": [
+        {
+          "id": "qua-chuoi",
+          "text": "quả chuối"
+        },
+        {
+          "id": "qua-cam",
+          "text": "quả cam"
+        },
+        {
+          "id": "qua-tao",
+          "text": "quả táo"
+        },
+        {
+          "id": "qua-duwa-hau",
+          "text": "quả dưa hấu"
+        },
+        {
+          "id": "qua-xoai",
+          "text": "quả xoài"
+        },
+        {
+          "id": "qua-nho",
+          "text": "quả nho"
+        },
+        {
+          "id": "qua-duwa",
+          "text": "quả dừa"
+        },
+        {
+          "id": "qua-thom",
+          "text": "quả dứa"
+        },
+        {
+          "id": "qua-ddao",
+          "text": "quả đào"
+        },
+        {
+          "id": "qua-dau-tay",
+          "text": "quả dâu tây"
+        }
+      ],
+      "correct": "qua-xoai",
+      "explain_wrong": {
+        "qua-chuoi": "Đây là quả chuối. Em lấy quả xoài nhé!",
+        "qua-cam": "Đây là quả cam. Em lấy quả xoài nhé!",
+        "qua-tao": "Đây là quả táo. Em lấy quả xoài nhé!",
+        "qua-duwa-hau": "Đây là quả dưa hấu. Em lấy quả xoài nhé!",
+        "qua-nho": "Đây là quả nho. Em lấy quả xoài nhé!",
+        "qua-duwa": "Đây là quả dừa. Em lấy quả xoài nhé!",
+        "qua-thom": "Đây là quả dứa. Em lấy quả xoài nhé!",
+        "qua-ddao": "Đây là quả đào. Em lấy quả xoài nhé!",
+        "qua-dau-tay": "Đây là quả dâu tây. Em lấy quả xoài nhé!"
+      },
+      "audio": "audio/qua-xoai_hoi.mp3"
+    },
+    {
+      "id": "q-qua-nho",
+      "prompt": "Em lấy quả nho nhé!",
+      "options": [
+        {
+          "id": "qua-chuoi",
+          "text": "quả chuối"
+        },
+        {
+          "id": "qua-cam",
+          "text": "quả cam"
+        },
+        {
+          "id": "qua-tao",
+          "text": "quả táo"
+        },
+        {
+          "id": "qua-duwa-hau",
+          "text": "quả dưa hấu"
+        },
+        {
+          "id": "qua-xoai",
+          "text": "quả xoài"
+        },
+        {
+          "id": "qua-nho",
+          "text": "quả nho"
+        },
+        {
+          "id": "qua-duwa",
+          "text": "quả dừa"
+        },
+        {
+          "id": "qua-thom",
+          "text": "quả dứa"
+        },
+        {
+          "id": "qua-ddao",
+          "text": "quả đào"
+        },
+        {
+          "id": "qua-dau-tay",
+          "text": "quả dâu tây"
+        }
+      ],
+      "correct": "qua-nho",
+      "explain_wrong": {
+        "qua-chuoi": "Đây là quả chuối. Em lấy quả nho nhé!",
+        "qua-cam": "Đây là quả cam. Em lấy quả nho nhé!",
+        "qua-tao": "Đây là quả táo. Em lấy quả nho nhé!",
+        "qua-duwa-hau": "Đây là quả dưa hấu. Em lấy quả nho nhé!",
+        "qua-xoai": "Đây là quả xoài. Em lấy quả nho nhé!",
+        "qua-duwa": "Đây là quả dừa. Em lấy quả nho nhé!",
+        "qua-thom": "Đây là quả dứa. Em lấy quả nho nhé!",
+        "qua-ddao": "Đây là quả đào. Em lấy quả nho nhé!",
+        "qua-dau-tay": "Đây là quả dâu tây. Em lấy quả nho nhé!"
+      },
+      "audio": "audio/qua-nho_hoi.mp3"
+    },
+    {
+      "id": "q-qua-duwa",
+      "prompt": "Em lấy quả dừa nhé!",
+      "options": [
+        {
+          "id": "qua-chuoi",
+          "text": "quả chuối"
+        },
+        {
+          "id": "qua-cam",
+          "text": "quả cam"
+        },
+        {
+          "id": "qua-tao",
+          "text": "quả táo"
+        },
+        {
+          "id": "qua-duwa-hau",
+          "text": "quả dưa hấu"
+        },
+        {
+          "id": "qua-xoai",
+          "text": "quả xoài"
+        },
+        {
+          "id": "qua-nho",
+          "text": "quả nho"
+        },
+        {
+          "id": "qua-duwa",
+          "text": "quả dừa"
+        },
+        {
+          "id": "qua-thom",
+          "text": "quả dứa"
+        },
+        {
+          "id": "qua-ddao",
+          "text": "quả đào"
+        },
+        {
+          "id": "qua-dau-tay",
+          "text": "quả dâu tây"
+        }
+      ],
+      "correct": "qua-duwa",
+      "explain_wrong": {
+        "qua-chuoi": "Đây là quả chuối. Em lấy quả dừa nhé!",
+        "qua-cam": "Đây là quả cam. Em lấy quả dừa nhé!",
+        "qua-tao": "Đây là quả táo. Em lấy quả dừa nhé!",
+        "qua-duwa-hau": "Đây là quả dưa hấu. Em lấy quả dừa nhé!",
+        "qua-xoai": "Đây là quả xoài. Em lấy quả dừa nhé!",
+        "qua-nho": "Đây là quả nho. Em lấy quả dừa nhé!",
+        "qua-thom": "Đây là quả dứa. Em lấy quả dừa nhé!",
+        "qua-ddao": "Đây là quả đào. Em lấy quả dừa nhé!",
+        "qua-dau-tay": "Đây là quả dâu tây. Em lấy quả dừa nhé!"
+      },
+      "audio": "audio/qua-duwa_hoi.mp3"
+    },
+    {
+      "id": "q-qua-thom",
+      "prompt": "Em lấy quả dứa nhé!",
+      "options": [
+        {
+          "id": "qua-chuoi",
+          "text": "quả chuối"
+        },
+        {
+          "id": "qua-cam",
+          "text": "quả cam"
+        },
+        {
+          "id": "qua-tao",
+          "text": "quả táo"
+        },
+        {
+          "id": "qua-duwa-hau",
+          "text": "quả dưa hấu"
+        },
+        {
+          "id": "qua-xoai",
+          "text": "quả xoài"
+        },
+        {
+          "id": "qua-nho",
+          "text": "quả nho"
+        },
+        {
+          "id": "qua-duwa",
+          "text": "quả dừa"
+        },
+        {
+          "id": "qua-thom",
+          "text": "quả dứa"
+        },
+        {
+          "id": "qua-ddao",
+          "text": "quả đào"
+        },
+        {
+          "id": "qua-dau-tay",
+          "text": "quả dâu tây"
+        }
+      ],
+      "correct": "qua-thom",
+      "explain_wrong": {
+        "qua-chuoi": "Đây là quả chuối. Em lấy quả dứa nhé!",
+        "qua-cam": "Đây là quả cam. Em lấy quả dứa nhé!",
+        "qua-tao": "Đây là quả táo. Em lấy quả dứa nhé!",
+        "qua-duwa-hau": "Đây là quả dưa hấu. Em lấy quả dứa nhé!",
+        "qua-xoai": "Đây là quả xoài. Em lấy quả dứa nhé!",
+        "qua-nho": "Đây là quả nho. Em lấy quả dứa nhé!",
+        "qua-duwa": "Đây là quả dừa. Em lấy quả dứa nhé!",
+        "qua-ddao": "Đây là quả đào. Em lấy quả dứa nhé!",
+        "qua-dau-tay": "Đây là quả dâu tây. Em lấy quả dứa nhé!"
+      },
+      "audio": "audio/qua-thom_hoi.mp3"
+    },
+    {
+      "id": "q-qua-ddao",
+      "prompt": "Em lấy quả đào nhé!",
+      "options": [
+        {
+          "id": "qua-chuoi",
+          "text": "quả chuối"
+        },
+        {
+          "id": "qua-cam",
+          "text": "quả cam"
+        },
+        {
+          "id": "qua-tao",
+          "text": "quả táo"
+        },
+        {
+          "id": "qua-duwa-hau",
+          "text": "quả dưa hấu"
+        },
+        {
+          "id": "qua-xoai",
+          "text": "quả xoài"
+        },
+        {
+          "id": "qua-nho",
+          "text": "quả nho"
+        },
+        {
+          "id": "qua-duwa",
+          "text": "quả dừa"
+        },
+        {
+          "id": "qua-thom",
+          "text": "quả dứa"
+        },
+        {
+          "id": "qua-ddao",
+          "text": "quả đào"
+        },
+        {
+          "id": "qua-dau-tay",
+          "text": "quả dâu tây"
+        }
+      ],
+      "correct": "qua-ddao",
+      "explain_wrong": {
+        "qua-chuoi": "Đây là quả chuối. Em lấy quả đào nhé!",
+        "qua-cam": "Đây là quả cam. Em lấy quả đào nhé!",
+        "qua-tao": "Đây là quả táo. Em lấy quả đào nhé!",
+        "qua-duwa-hau": "Đây là quả dưa hấu. Em lấy quả đào nhé!",
+        "qua-xoai": "Đây là quả xoài. Em lấy quả đào nhé!",
+        "qua-nho": "Đây là quả nho. Em lấy quả đào nhé!",
+        "qua-duwa": "Đây là quả dừa. Em lấy quả đào nhé!",
+        "qua-thom": "Đây là quả dứa. Em lấy quả đào nhé!",
+        "qua-dau-tay": "Đây là quả dâu tây. Em lấy quả đào nhé!"
+      },
+      "audio": "audio/qua-ddao_hoi.mp3"
+    },
+    {
+      "id": "q-qua-dau-tay",
+      "prompt": "Em lấy quả dâu tây nhé!",
+      "options": [
+        {
+          "id": "qua-chuoi",
+          "text": "quả chuối"
+        },
+        {
+          "id": "qua-cam",
+          "text": "quả cam"
+        },
+        {
+          "id": "qua-tao",
+          "text": "quả táo"
+        },
+        {
+          "id": "qua-duwa-hau",
+          "text": "quả dưa hấu"
+        },
+        {
+          "id": "qua-xoai",
+          "text": "quả xoài"
+        },
+        {
+          "id": "qua-nho",
+          "text": "quả nho"
+        },
+        {
+          "id": "qua-duwa",
+          "text": "quả dừa"
+        },
+        {
+          "id": "qua-thom",
+          "text": "quả dứa"
+        },
+        {
+          "id": "qua-ddao",
+          "text": "quả đào"
+        },
+        {
+          "id": "qua-dau-tay",
+          "text": "quả dâu tây"
+        }
+      ],
+      "correct": "qua-dau-tay",
+      "explain_wrong": {
+        "qua-chuoi": "Đây là quả chuối. Em lấy quả dâu tây nhé!",
+        "qua-cam": "Đây là quả cam. Em lấy quả dâu tây nhé!",
+        "qua-tao": "Đây là quả táo. Em lấy quả dâu tây nhé!",
+        "qua-duwa-hau": "Đây là quả dưa hấu. Em lấy quả dâu tây nhé!",
+        "qua-xoai": "Đây là quả xoài. Em lấy quả dâu tây nhé!",
+        "qua-nho": "Đây là quả nho. Em lấy quả dâu tây nhé!",
+        "qua-duwa": "Đây là quả dừa. Em lấy quả dâu tây nhé!",
+        "qua-thom": "Đây là quả dứa. Em lấy quả dâu tây nhé!",
+        "qua-ddao": "Đây là quả đào. Em lấy quả dâu tây nhé!"
+      },
+      "audio": "audio/qua-dau-tay_hoi.mp3"
+    }
+  ]
+}

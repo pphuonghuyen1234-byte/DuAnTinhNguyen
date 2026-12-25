@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "bundle_id": "TV12-GD-01",
-  "bundle_version": "1.6.0",
+  "bundle_version": "1.7.0",
   "created_at": "2026-12-22",
   "title": "Gia đình em",
   "subject": "Tiếng Việt",
@@ -256,46 +256,46 @@
       "sha256": "14dd85923dac6d7b48cbce51285e50a6a44331edfee80ffb44ec3d3dbe68240c"
     },
     {
-      "path": "images/anh.svg",
+      "path": "images/anh.webp",
       "type": "image",
-      "size_bytes": 951,
-      "sha256": "719ba42705a19a002e6ff7f9012af4aae4528a97f495e9ef03beac7361092c2a"
+      "size_bytes": 10806,
+      "sha256": "c8ab370b0f2b29db20a14479b36db8a1bbd038056359ff2f4d0fd1a867d785d5"
     },
     {
-      "path": "images/ba.svg",
+      "path": "images/ba.webp",
       "type": "image",
-      "size_bytes": 1244,
-      "sha256": "105e1de3749c462b16f96478958ee039a4069b05e309e00106d2ffd6bc883872"
+      "size_bytes": 13072,
+      "sha256": "eda392ffdd33cfc64b3859d25e43a276f9d0eff2a3aeb19c3d8b59dd516f20ad"
     },
     {
-      "path": "images/bo.svg",
+      "path": "images/bo.webp",
       "type": "image",
-      "size_bytes": 1009,
-      "sha256": "388e439cea090d954da9fc4dc60620266b3c4d4b0622df876940ef02a319837e"
+      "size_bytes": 10398,
+      "sha256": "6278fadc472bc67e8dc133962fa9880ba12adb23ac2ace29f5e3a6c2ab3d1935"
     },
     {
-      "path": "images/chi.svg",
+      "path": "images/chi.webp",
       "type": "image",
-      "size_bytes": 1122,
-      "sha256": "a9bfa901ecd6f87d6dfe0b343c9255e892579effe262f8abb764847b3f75c181"
+      "size_bytes": 12028,
+      "sha256": "1f8886518255974c0b7b5d63c9e1393a53693f92090adf65b2d8eddedcf138a6"
     },
     {
-      "path": "images/me.svg",
+      "path": "images/me.webp",
       "type": "image",
-      "size_bytes": 1101,
-      "sha256": "eb2a0c091b2fece9cbfbceffa4f68ba13a3c1a04bd923acb33fff8496efa1203"
+      "size_bytes": 11858,
+      "sha256": "eaaa3dbf6167a3e49abb2e39431df5608d93538e258a25e57f56f570a6c06b14"
     },
     {
-      "path": "images/ong.svg",
+      "path": "images/ong.webp",
       "type": "image",
-      "size_bytes": 1170,
-      "sha256": "51c9ebcfe17b0c68d348cad980fc0f81f9a98c451255146636787b6ca636e01a"
+      "size_bytes": 12966,
+      "sha256": "b92e77509aa47a063aa9675e48afbd4e37efaf4332a6510156d3ccc935618ed8"
     },
     {
       "path": "lesson.json",
       "type": "lesson",
-      "size_bytes": 7988,
-      "sha256": "dcd2e8b191ef1aa197a74cc710e52ef011ca1d67ef05e7c0bb59dce300e14211"
+      "size_bytes": 8013,
+      "sha256": "e7c82244033eb76cdde551b3a30739a4ea92a3f694d0f93823aee410d5621db6"
     },
     {
       "path": "pdf/TV12-GD-01_A4.pdf",
@@ -310,7 +310,7 @@
     "notes": "Bản nháp, chưa duyệt chính thức. Giọng đọc là giọng máy, cần thu âm lại."
   },
   "license": {
-    "images": "Hình vẽ của dự án Bản Sáng",
+    "images": "Hình minh họa của nhóm Bản Sáng, tạo bằng công cụ AI",
     "audio": "Giọng đọc tạo bằng ElevenLabs (elevenlabs.io), giọng Tam Nguyen. Dùng phi thương mại, cần ghi nguồn."
   }
 }

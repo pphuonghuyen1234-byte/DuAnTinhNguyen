@@ -7,8 +7,9 @@ export async function about(main) {
     <section class="status"><h2>Dự án đang ở đâu</h2><ul>
       <li>Đây là bản MVP thử nghiệm, chưa có trường pilot xác nhận.</li>
       <li>Chưa có số liệu về hiệu quả học tập.</li>
-      <li>Tiếng Việt lớp 1 có bảng chữ cái, học chữ, ghép chữ, ghép từ đến Bài 30 của sách; ba môn còn lại mỗi môn một bài, đều cho lớp 1 và 2. Các lớp 3, 4, 5 chưa có bài.</li>
-      <li>Bài mẫu chưa được giáo viên tiểu học duyệt. Giọng đọc hiện là giọng máy: bài Tiếng Việt tạo bằng ElevenLabs (elevenlabs.io), các bài khác bằng Supertonic 3.</li>
+      <li>Tiếng Việt lớp 1 có bảng chữ cái, học chữ, ghép chữ, ghép từ đến Bài 30 của sách; ba môn còn lại mỗi môn một bài, đều cho lớp 1 và 2. Mục Vui khám phá có bốn trò chơi: màu sắc, con vật, loại quả, phương tiện. Các lớp 3, 4, 5 chưa có bài.</li>
+      <li>Bài mẫu chưa được giáo viên tiểu học duyệt. Giọng đọc hiện là giọng máy: bài Tiếng Việt tạo bằng ElevenLabs (elevenlabs.io), các bài khác và phần trò chơi bằng Supertonic 3.</li>
+      <li>Hình minh họa của nhóm Bản Sáng, phần lớn tạo bằng công cụ AI.</li>
       <li>Không có AI chấm chữa. Nội dung song ngữ chỉ bật khi có người bản ngữ kiểm duyệt.</li></ul></section>
     <section><h2>Đưa bài học đến lớp bằng hai cách</h2><div class="cols">
       <div><h3>Mạng LAN xanh</h3><p>Một máy của trường làm Local Hub. Các máy cùng mạng nội bộ nhận bài và gửi kết quả về, không cần Internet.</p></div>

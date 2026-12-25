@@ -8,7 +8,7 @@
   "group": "a, b, c, e, ê",
   "lesson_ref": "Tiếng Việt 1, tập một, Bài 1–5",
   "order": 0.04,
-  "cover": "images/b.svg",
+  "cover": "images/b.webp",
   "grade": "1",
   "objectives": [
     "Nhận ra các chữ a, b, c, e, ê",
@@ -21,7 +21,7 @@
       "letter": "a",
       "word": "áo",
       "meaning": "Từ “áo” có a.",
-      "image": "images/a.svg",
+      "image": "images/a.webp",
       "audio": "audio/c1.mp3",
       "audio_slow": "audio/c1_cham.mp3"
     },
@@ -30,7 +30,7 @@
       "letter": "b",
       "word": "bò",
       "meaning": "Từ “bò” có b.",
-      "image": "images/b.svg",
+      "image": "images/b.webp",
       "audio": "audio/c2.mp3",
       "audio_slow": "audio/c2_cham.mp3"
     },
@@ -39,7 +39,7 @@
       "letter": "c",
       "word": "cá",
       "meaning": "Từ “cá” có c.",
-      "image": "images/c.svg",
+      "image": "images/c.webp",
       "audio": "audio/c3.mp3",
       "audio_slow": "audio/c3_cham.mp3"
     },
@@ -48,7 +48,7 @@
       "letter": "e",
       "word": "em bé",
       "meaning": "Từ “em bé” có e.",
-      "image": "images/e.svg",
+      "image": "images/e.webp",
       "audio": "audio/c4.mp3",
       "audio_slow": "audio/c4_cham.mp3"
     },
@@ -57,7 +57,7 @@
       "letter": "ê",
       "word": "ghế",
       "meaning": "Từ “ghế” có ê.",
-      "image": "images/ee.svg",
+      "image": "images/ee.webp",
       "audio": "audio/c5.mp3",
       "audio_slow": "audio/c5_cham.mp3"
     }
@@ -68,7 +68,7 @@
       "type": "single_choice",
       "prompt": "Chữ nào đứng đầu?",
       "label": "bò",
-      "image": "images/b.svg",
+      "image": "images/b.webp",
       "audio": "audio/q1.mp3",
       "options": [
         {
@@ -102,7 +102,7 @@
       "type": "single_choice",
       "prompt": "Chữ nào đứng đầu?",
       "label": "cá",
-      "image": "images/c.svg",
+      "image": "images/c.webp",
       "audio": "audio/q2.mp3",
       "options": [
         {
@@ -136,7 +136,7 @@
       "type": "single_choice",
       "prompt": "Chữ nào đứng đầu?",
       "label": "em bé",
-      "image": "images/e.svg",
+      "image": "images/e.webp",
       "audio": "audio/q3.mp3",
       "options": [
         {
@@ -170,7 +170,7 @@
       "type": "single_choice",
       "prompt": "Chữ nào đứng đầu?",
       "label": "áo",
-      "image": "images/a.svg",
+      "image": "images/a.webp",
       "audio": "audio/q4.mp3",
       "options": [
         {

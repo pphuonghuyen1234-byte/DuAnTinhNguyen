@@ -1,0 +1,208 @@
+{
+  "schema_version": "1.0",
+  "bundle_id": "VK-MS-01",
+  "bundle_version": "1.0.0",
+  "created_at": "2026-12-25",
+  "title": "Màu sắc",
+  "subject": "Vui khám phá",
+  "grade": "1-2",
+  "language": "vi",
+  "estimated_minutes": 5,
+  "files": [
+    {
+      "path": "audio/mau-cam.mp3",
+      "type": "audio",
+      "size_bytes": 8612,
+      "sha256": "fce0c49eac0feff9ef7235f85966df0aa241fd31fb4a8b6287c17d7ac30c052a"
+    },
+    {
+      "path": "audio/mau-cam_hoi.mp3",
+      "type": "audio",
+      "size_bytes": 11119,
+      "sha256": "82e3751852d19d670a63b7dedfe7f9d5bc5299da8a1a51eaf9403f65961cead8"
+    },
+    {
+      "path": "audio/mau-dden.mp3",
+      "type": "audio",
+      "size_bytes": 11328,
+      "sha256": "83bd427dec2e1ae7c70b6db043e3a0eb02e34fb180410b7ce46cacfe5db2e1b4"
+    },
+    {
+      "path": "audio/mau-dden_hoi.mp3",
+      "type": "audio",
+      "size_bytes": 10701,
+      "sha256": "bb918b2163379391e00d20833296ae94f7b5a251dcc7637cb3ab9ff7943afab9"
+    },
+    {
+      "path": "audio/mau-ddo.mp3",
+      "type": "audio",
+      "size_bytes": 8612,
+      "sha256": "07e4c99847c47f08a8fea33c82b0a641de39315cb9961c36e323b9f054d2758a"
+    },
+    {
+      "path": "audio/mau-ddo_hoi.mp3",
+      "type": "audio",
+      "size_bytes": 11119,
+      "sha256": "4c0ded8b359a361b1f474efdda0da3968f6e3e166582a9d466fc57c1357717cd"
+    },
+    {
+      "path": "audio/mau-hong.mp3",
+      "type": "audio",
+      "size_bytes": 9239,
+      "sha256": "b75107da79962f5ce494b3443a9326a06ebd89eb1e270272aee81fe15c235c49"
+    },
+    {
+      "path": "audio/mau-hong_hoi.mp3",
+      "type": "audio",
+      "size_bytes": 10701,
+      "sha256": "8bb8dacf6ddaca3706d87b474f489ce4907eb2168e87c711f0a62db79a932508"
+    },
+    {
+      "path": "audio/mau-nau.mp3",
+      "type": "audio",
+      "size_bytes": 10075,
+      "sha256": "b627f2421b434ba0f96c266dc55e84f0b67a68e80245805669e4a56a2699fe5c"
+    },
+    {
+      "path": "audio/mau-nau_hoi.mp3",
+      "type": "audio",
+      "size_bytes": 11328,
+      "sha256": "105b9aedae4b18ee6383995f55e8d873ae5cca15b31fa076f15321779146ad0d"
+    },
+    {
+      "path": "audio/mau-tim.mp3",
+      "type": "audio",
+      "size_bytes": 8612,
+      "sha256": "5659b4444acc11ef49aa61b2478ff053be8fc8a447e0059303e6f716a3a4c70f"
+    },
+    {
+      "path": "audio/mau-tim_hoi.mp3",
+      "type": "audio",
+      "size_bytes": 11746,
+      "sha256": "7ac4dd59c5b75f92cda985a397d3194c1789ec980d794c7a84667fa72786fd32"
+    },
+    {
+      "path": "audio/mau-trawng.mp3",
+      "type": "audio",
+      "size_bytes": 8612,
+      "sha256": "272a5dd404f7be5e4992c17cf8a3551629f942baac7409ff1fd2da91bf472b44"
+    },
+    {
+      "path": "audio/mau-trawng_hoi.mp3",
+      "type": "audio",
+      "size_bytes": 12164,
+      "sha256": "0a6df9785e3841e9564511a825cc9c269803a59b1cf6902fe672fb267b90d87b"
+    },
+    {
+      "path": "audio/mau-vang.mp3",
+      "type": "audio",
+      "size_bytes": 8821,
+      "sha256": "11434940b792d0e994d40d4584474188fc314eacb28e57bf4c01d6e1e481c574"
+    },
+    {
+      "path": "audio/mau-vang_hoi.mp3",
+      "type": "audio",
+      "size_bytes": 11746,
+      "sha256": "502ad920f72a49208d225ecbe04bc45a81e2d97931c01a8648e32328b4a6b582"
+    },
+    {
+      "path": "audio/mau-xanh-duwowng.mp3",
+      "type": "audio",
+      "size_bytes": 12582,
+      "sha256": "3694f6cfff4b7db9d3fc17920311d3a968a88171bcd61e1e4d81905a0cab9fc5"
+    },
+    {
+      "path": "audio/mau-xanh-duwowng_hoi.mp3",
+      "type": "audio",
+      "size_bytes": 16971,
+      "sha256": "658122e07fe7315aa9045c61e68c421197e4688626cf73586389fb7bd885e52d"
+    },
+    {
+      "path": "audio/mau-xanh-la.mp3",
+      "type": "audio",
+      "size_bytes": 11746,
+      "sha256": "8afdbfd03aed462cb14e206419cd10e6ae33aa113743fc3000b3448250320b3a"
+    },
+    {
+      "path": "audio/mau-xanh-la_hoi.mp3",
+      "type": "audio",
+      "size_bytes": 13627,
+      "sha256": "6c80a6f392fe09a4ad4331667027483dbff51635355513106a9306cef5a1aace"
+    },
+    {
+      "path": "images/mau-cam.webp",
+      "type": "image",
+      "size_bytes": 12846,
+      "sha256": "cfc62d33fc10ef6858ab4507f3ee6a2aa55b6627f73856be6b08d5c86c9d241b"
+    },
+    {
+      "path": "images/mau-dden.webp",
+      "type": "image",
+      "size_bytes": 11486,
+      "sha256": "0201e581e8c9454470c57b4e13a9698830df345bcdb3c32079319e03e48054f4"
+    },
+    {
+      "path": "images/mau-ddo.webp",
+      "type": "image",
+      "size_bytes": 12872,
+      "sha256": "c459924f592f6be8800bca49f1b1d7544ad324ac79aeb1de0ee5e263674e2386"
+    },
+    {
+      "path": "images/mau-hong.webp",
+      "type": "image",
+      "size_bytes": 11520,
+      "sha256": "df9c16dc63acbabef0158c670e995533a27e72ff9b87bc4723f1735de1c6057c"
+    },
+    {
+      "path": "images/mau-nau.webp",
+      "type": "image",
+      "size_bytes": 12250,
+      "sha256": "99c0a45fab3b6e914f0c6a677d1bedbd30968e02518cd1a0fd25fb8f65feb208"
+    },
+    {
+      "path": "images/mau-tim.webp",
+      "type": "image",
+      "size_bytes": 12552,
+      "sha256": "11590461e97ef6a3adc6ee0aa134ac41c2e7fc77b49a92ee16fc640fe5400f08"
+    },
+    {
+      "path": "images/mau-trawng.webp",
+      "type": "image",
+      "size_bytes": 11872,
+      "sha256": "55df25b91b39afaa02fef434a17611118a643ffd7b38ec87542807da7382b5d7"
+    },
+    {
+      "path": "images/mau-vang.webp",
+      "type": "image",
+      "size_bytes": 12246,
+      "sha256": "503727d453a7321e5b4afa54de2d07bea18ef43f39946460cd5f63f6e0b7569e"
+    },
+    {
+      "path": "images/mau-xanh-duwowng.webp",
+      "type": "image",
+      "size_bytes": 12834,
+      "sha256": "848975201b233dd848cd6de97e3edfbe7adc5392ef4d571052fb5a5654c8cd24"
+    },
+    {
+      "path": "images/mau-xanh-la.webp",
+      "type": "image",
+      "size_bytes": 12222,
+      "sha256": "57927c661b6a716686a0dd1dccc5351f59ca9da816ea381c53eecb721b720259"
+    },
+    {
+      "path": "lesson.json",
+      "type": "lesson",
+      "size_bytes": 19073,
+      "sha256": "8d4ce73846ec53e20c2ad27e770af36ff3780b5630d716db56b1250025181fbd"
+    }
+  ],
+  "qa": {
+    "reviewed_by_teacher": false,
+    "reviewed_by_native_speaker": false,
+    "notes": "Bản nháp, chưa duyệt chính thức. Giọng đọc tạm, sẽ thay bằng giọng Tâm Nguyễn."
+  },
+  "license": {
+    "images": "Hình minh họa của nhóm Bản Sáng, tạo bằng công cụ AI",
+    "audio": "Giọng tổng hợp Supertonic 3 (Supertone Inc.), dùng tạm"
+  }
+}

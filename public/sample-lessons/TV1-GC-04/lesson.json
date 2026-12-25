@@ -8,7 +8,7 @@
   "group": "m, n, g, gi, gh, nh, ng, ngh",
   "lesson_ref": "Tiếng Việt 1, tập một, Bài 16–20",
   "order": 0.14,
-  "cover": "images/nha.svg",
+  "cover": "images/nha.webp",
   "grade": "1",
   "objectives": [
     "Ghép chữ và dấu thành tiếng: gà, nhà, ghế, mẹ, nghé"
@@ -25,7 +25,7 @@
       ],
       "join": "+",
       "meaning": "Con gà.",
-      "image": "images/ga.svg",
+      "image": "images/ga.webp",
       "audio_tron": "audio/t1_tron.mp3",
       "audio": "audio/t1.mp3",
       "audio_slow": "audio/t1_cham.mp3"
@@ -40,7 +40,7 @@
       ],
       "join": "+",
       "meaning": "Ngôi nhà.",
-      "image": "images/nha.svg",
+      "image": "images/nha.webp",
       "audio_tron": "audio/t2_tron.mp3",
       "audio": "audio/t2.mp3",
       "audio_slow": "audio/t2_cham.mp3"
@@ -55,7 +55,7 @@
       ],
       "join": "+",
       "meaning": "Cái ghế.",
-      "image": "images/ghe.svg",
+      "image": "images/ghe.webp",
       "audio_tron": "audio/t3_tron.mp3",
       "audio": "audio/t3.mp3",
       "audio_slow": "audio/t3_cham.mp3"
@@ -70,7 +70,7 @@
       ],
       "join": "+",
       "meaning": "Mẹ của em.",
-      "image": "images/me.svg",
+      "image": "images/me.webp",
       "audio_tron": "audio/t4_tron.mp3",
       "audio": "audio/t4.mp3",
       "audio_slow": "audio/t4_cham.mp3"
@@ -85,7 +85,7 @@
       ],
       "join": "+",
       "meaning": "Con nghé là con của trâu.",
-      "image": "images/nghe.svg",
+      "image": "images/nghe.webp",
       "audio_tron": "audio/t5_tron.mp3",
       "audio": "audio/t5.mp3",
       "audio_slow": "audio/t5_cham.mp3"
@@ -97,7 +97,7 @@
       "type": "single_choice",
       "prompt": "Em chọn chữ còn thiếu.",
       "label": "gà",
-      "image": "images/ga.svg",
+      "image": "images/ga.webp",
       "frame": [
         "?",
         "a",
@@ -131,7 +131,7 @@
       "type": "single_choice",
       "prompt": "Em chọn chữ còn thiếu.",
       "label": "nhà",
-      "image": "images/nha.svg",
+      "image": "images/nha.webp",
       "frame": [
         "?",
         "a",
@@ -165,7 +165,7 @@
       "type": "single_choice",
       "prompt": "Em chọn chữ còn thiếu.",
       "label": "ghế",
-      "image": "images/ghe.svg",
+      "image": "images/ghe.webp",
       "frame": [
         "gh",
         "?",
@@ -199,7 +199,7 @@
       "type": "single_choice",
       "prompt": "Em chọn dấu còn thiếu.",
       "label": "mẹ",
-      "image": "images/me.svg",
+      "image": "images/me.webp",
       "frame": [
         "m",
         "e",
@@ -235,7 +235,7 @@
       "type": "single_choice",
       "prompt": "Em chọn chữ còn thiếu.",
       "label": "nghé",
-      "image": "images/nghe.svg",
+      "image": "images/nghe.webp",
       "frame": [
         "?",
         "e",

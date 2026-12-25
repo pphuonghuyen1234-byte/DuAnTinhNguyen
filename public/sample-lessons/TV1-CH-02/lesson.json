@@ -8,7 +8,7 @@
   "group": "o, ô, d, đ, ơ",
   "lesson_ref": "Tiếng Việt 1, tập một, Bài 6–10",
   "order": 0.07,
-  "cover": "images/odo.svg",
+  "cover": "images/odo.webp",
   "grade": "1",
   "objectives": [
     "Nhận ra các chữ o, ô, d, đ, ơ",
@@ -21,7 +21,7 @@
       "letter": "o",
       "word": "bò",
       "meaning": "Từ “bò” có o.",
-      "image": "images/bo2.svg",
+      "image": "images/bo2.webp",
       "audio": "audio/c1.mp3",
       "audio_slow": "audio/c1_cham.mp3"
     },
@@ -30,7 +30,7 @@
       "letter": "ô",
       "word": "ô",
       "meaning": "Từ “ô” có ô.",
-      "image": "images/odo.svg",
+      "image": "images/odo.webp",
       "audio": "audio/c2.mp3",
       "audio_slow": "audio/c2_cham.mp3"
     },
@@ -39,7 +39,7 @@
       "letter": "d",
       "word": "dừa",
       "meaning": "Từ “dừa” có d.",
-      "image": "images/d.svg",
+      "image": "images/d.webp",
       "audio": "audio/c3.mp3",
       "audio_slow": "audio/c3_cham.mp3"
     },
@@ -48,7 +48,7 @@
       "letter": "đ",
       "word": "đèn",
       "meaning": "Từ “đèn” có đ.",
-      "image": "images/dd.svg",
+      "image": "images/dd.webp",
       "audio": "audio/c4.mp3",
       "audio_slow": "audio/c4_cham.mp3"
     },
@@ -57,7 +57,7 @@
       "letter": "ơ",
       "word": "cờ",
       "meaning": "Từ “cờ” có ơ.",
-      "image": "images/co.svg",
+      "image": "images/co.webp",
       "audio": "audio/c5.mp3",
       "audio_slow": "audio/c5_cham.mp3"
     }
@@ -68,7 +68,7 @@
       "type": "single_choice",
       "prompt": "Chữ nào đứng đầu?",
       "label": "dừa",
-      "image": "images/d.svg",
+      "image": "images/d.webp",
       "audio": "audio/q1.mp3",
       "options": [
         {
@@ -102,7 +102,7 @@
       "type": "single_choice",
       "prompt": "Chữ nào đứng đầu?",
       "label": "đèn",
-      "image": "images/dd.svg",
+      "image": "images/dd.webp",
       "audio": "audio/q2.mp3",
       "options": [
         {
@@ -136,7 +136,7 @@
       "type": "single_choice",
       "prompt": "Chữ nào đứng đầu?",
       "label": "ô",
-      "image": "images/odo.svg",
+      "image": "images/odo.webp",
       "audio": "audio/q3.mp3",
       "options": [
         {
@@ -170,7 +170,7 @@
       "type": "single_choice",
       "prompt": "Chữ nào đứng đầu?",
       "label": "bò",
-      "image": "images/bo2.svg",
+      "image": "images/bo2.webp",
       "audio": "audio/q4.mp3",
       "options": [
         {

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "bundle_id": "TV1-GT-05",
-  "bundle_version": "2.1.0",
+  "bundle_version": "2.2.0",
   "created_at": "2026-12-22",
   "title": "Nhóm 5: Ghép từ",
   "subject": "Tiếng Việt",
@@ -178,34 +178,34 @@
       "sha256": "1fbc13412496bab44796226619505dc445fe7e385b9b2281c4f5384b82b2e767"
     },
     {
-      "path": "images/cachua.svg",
+      "path": "images/cachua.webp",
       "type": "image",
-      "size_bytes": 2414,
-      "sha256": "20765bed66538cb4343ed9f75d9b537c5d78c75166a3aa43729972c78b7999d5"
+      "size_bytes": 8592,
+      "sha256": "2f9f1d370b2f6b46eab198ae1fe485dffac143d512eea195b001123f01c9c4fa"
     },
     {
-      "path": "images/cuaso.svg",
+      "path": "images/cuaso.webp",
       "type": "image",
-      "size_bytes": 4370,
-      "sha256": "0cf094224be825665f40a2a3b6391f644068c96946c79371416d214cd7394775"
+      "size_bytes": 5860,
+      "sha256": "645fa3d4c33827437634d633ba1acc587d9daafd1a953b4b85e83915459faaa0"
     },
     {
-      "path": "images/oto.svg",
+      "path": "images/oto.webp",
       "type": "image",
-      "size_bytes": 3072,
-      "sha256": "0f08f34187685146a214b0fc118409a974baeaf8d6f09aadcaa7fa6ee291fe3d"
+      "size_bytes": 7578,
+      "sha256": "713b227a9e7c61aba196ab9ea48c8b6aa01f2d8a1f06034d25e24b1bf69b2afc"
     },
     {
-      "path": "images/sutu.svg",
+      "path": "images/sutu.webp",
       "type": "image",
-      "size_bytes": 3357,
-      "sha256": "cdb9459e6d50e01e2462fa0fa0b4ccceca9ee93aff43df7a8e9d6a1d5a7b987e"
+      "size_bytes": 13396,
+      "sha256": "d433046e46523b0d6a6a90f61e96c11693b7e14ab261a66007678bc897962cce"
     },
     {
       "path": "lesson.json",
       "type": "lesson",
-      "size_bytes": 6023,
-      "sha256": "f029c1f9c0fa23aea2e3b3a7ec0480cf120b2b4b39f52aad805c7505cd5ccc63"
+      "size_bytes": 6033,
+      "sha256": "6949f478411049c128c314ae29abfa5c2a048a23638befead69f3de41c095977"
     },
     {
       "path": "pdf/TV1-GT-05_A4.pdf",
@@ -220,7 +220,7 @@
     "notes": "Bản nháp, chưa có giáo viên duyệt. Đọc âm và đánh vần theo Sách giáo viên Tiếng Việt 1, tập một (Kết nối tri thức). Giọng Tâm Nguyễn (ElevenLabs)."
   },
   "license": {
-    "images": "Noto Emoji (Google, Apache 2.0) và hình vẽ của dự án Bản Sáng",
+    "images": "Hình minh họa của nhóm Bản Sáng, tạo bằng công cụ AI",
     "audio": "Giọng Tâm Nguyễn, tạo bằng ElevenLabs (elevenlabs.io), dùng phi thương mại"
   }
 }

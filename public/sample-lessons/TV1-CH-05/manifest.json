@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "bundle_id": "TV1-CH-05",
-  "bundle_version": "2.1.0",
+  "bundle_version": "2.2.0",
   "created_at": "2026-12-22",
   "title": "Nhóm 5: Học chữ",
   "subject": "Tiếng Việt",
@@ -226,58 +226,58 @@
       "sha256": "a255acf6f396c8ab2468d256989ef12a5c090bd74ef1f006d1dbbe3f3b4c6d83"
     },
     {
-      "path": "images/cua.svg",
+      "path": "images/cua.webp",
       "type": "image",
-      "size_bytes": 6838,
-      "sha256": "f835cc028f67d09642c0508da91d99ef1532954879895a0b85936962e8bf707d"
+      "size_bytes": 14410,
+      "sha256": "828b0657344ac386df6890871898d8f33110860cd0d9e7f043f422b48f1777bc"
     },
     {
-      "path": "images/dua.svg",
+      "path": "images/dua.webp",
       "type": "image",
-      "size_bytes": 2429,
-      "sha256": "95534eecca3d0a5521e290519b74fd3f2d9feffb741fe7b5a7b945f128457be9"
+      "size_bytes": 10724,
+      "sha256": "dd11c3f0850be6c88a011b2f8898721ec2074e60c9735d13726b75317fe9e3f0"
     },
     {
-      "path": "images/rau.svg",
+      "path": "images/rau.webp",
       "type": "image",
-      "size_bytes": 3606,
-      "sha256": "3dcca30994527472e09f47e8f35ec161096b917982805fa6549749088cfe23a8"
+      "size_bytes": 9702,
+      "sha256": "4852b73c0f76c2c8fb229897e8264d183419229cbbd158a69b5f6299f2a8822e"
     },
     {
-      "path": "images/soc.svg",
+      "path": "images/soc.webp",
       "type": "image",
-      "size_bytes": 4917,
-      "sha256": "c5d6f9b32c2e098639a4912c2778410710ab5cc24c1b0c60e28c7c4f75af2bb5"
+      "size_bytes": 11366,
+      "sha256": "0675af395e162c154803224f30fc487a1ce921cfa972d4ace2b001b157e5d744"
     },
     {
-      "path": "images/tao.svg",
+      "path": "images/tao.webp",
       "type": "image",
-      "size_bytes": 1739,
-      "sha256": "86052417bd69cd1571cec112017776b17d23ff68bdb5e7f11ff3dbdf63cc14df"
+      "size_bytes": 6156,
+      "sha256": "630df5289d04b867ea5bf84d128b889e1b32abe1c185294d8f107a2dfc5107d0"
     },
     {
-      "path": "images/thia.svg",
+      "path": "images/thia.webp",
       "type": "image",
-      "size_bytes": 1373,
-      "sha256": "760cda98344a3d6139a3d0f0c0aea7e7185edaaeaca5b164251a549a08d07bea"
+      "size_bytes": 3740,
+      "sha256": "77d4a1f48533f2361fdb352eebc0efcc7006c7ad9e03162c913aa128f83f1b55"
     },
     {
-      "path": "images/tho.svg",
+      "path": "images/tho.webp",
       "type": "image",
-      "size_bytes": 3519,
-      "sha256": "888f22e816debacd516af2620d580dc91b9eb5e878d94833b5843204ebf0c301"
+      "size_bytes": 8246,
+      "sha256": "334dadc0a2bfea9cd19d0908f3b60676d9e7f4504d6aa3d13410d51ead404981"
     },
     {
-      "path": "images/trung.svg",
+      "path": "images/trung.webp",
       "type": "image",
-      "size_bytes": 1251,
-      "sha256": "6888e403f3ffad6e902a20e217443b0d7109fb15e89bbc6721d8d37dc0831f68"
+      "size_bytes": 5194,
+      "sha256": "62c651003155a394dd56dc4a0c1b1d17b226dd1f7ba4de5b6e25dba603422f27"
     },
     {
       "path": "lesson.json",
       "type": "lesson",
-      "size_bytes": 6445,
-      "sha256": "05e6c4ed30d05b41e83a6e215093666955fc4438381ed8bacae00d51cb0d6be1"
+      "size_bytes": 6459,
+      "sha256": "f5b3296394a268d9e6bcccd0cec578942d4ff156304c0d1dcc7e8feee95ee6d8"
     },
     {
       "path": "pdf/TV1-CH-05_A4.pdf",
@@ -292,7 +292,7 @@
     "notes": "Bản nháp, chưa có giáo viên duyệt. Đọc âm và đánh vần theo Sách giáo viên Tiếng Việt 1, tập một (Kết nối tri thức). Giọng Tâm Nguyễn (ElevenLabs)."
   },
   "license": {
-    "images": "Noto Emoji (Google, Apache 2.0) và hình vẽ của dự án Bản Sáng",
+    "images": "Hình minh họa của nhóm Bản Sáng, tạo bằng công cụ AI",
     "audio": "Giọng Tâm Nguyễn, tạo bằng ElevenLabs (elevenlabs.io), dùng phi thương mại"
   }
 }

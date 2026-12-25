@@ -8,7 +8,7 @@
   "group": "r, s, t, tr, th, ia, ua, ưa",
   "lesson_ref": "Tiếng Việt 1, tập một, Bài 21–25",
   "order": 0.16,
-  "cover": "images/soc.svg",
+  "cover": "images/soc.webp",
   "grade": "1",
   "objectives": [
     "Nhận ra các chữ r, s, t, tr, th, ia, ua, ưa",
@@ -21,7 +21,7 @@
       "letter": "r",
       "word": "rau",
       "meaning": "Từ “rau” có r.",
-      "image": "images/rau.svg",
+      "image": "images/rau.webp",
       "audio": "audio/c1.mp3",
       "audio_slow": "audio/c1_cham.mp3"
     },
@@ -30,7 +30,7 @@
       "letter": "s",
       "word": "sóc",
       "meaning": "Từ “sóc” có s.",
-      "image": "images/soc.svg",
+      "image": "images/soc.webp",
       "audio": "audio/c2.mp3",
       "audio_slow": "audio/c2_cham.mp3"
     },
@@ -39,7 +39,7 @@
       "letter": "t",
       "word": "táo",
       "meaning": "Từ “táo” có t.",
-      "image": "images/tao.svg",
+      "image": "images/tao.webp",
       "audio": "audio/c3.mp3",
       "audio_slow": "audio/c3_cham.mp3"
     },
@@ -48,7 +48,7 @@
       "letter": "tr",
       "word": "trứng",
       "meaning": "Từ “trứng” có tr.",
-      "image": "images/trung.svg",
+      "image": "images/trung.webp",
       "audio": "audio/c4.mp3",
       "audio_slow": "audio/c4_cham.mp3"
     },
@@ -57,7 +57,7 @@
       "letter": "th",
       "word": "thỏ",
       "meaning": "Từ “thỏ” có th.",
-      "image": "images/tho.svg",
+      "image": "images/tho.webp",
       "audio": "audio/c5.mp3",
       "audio_slow": "audio/c5_cham.mp3"
     },
@@ -66,7 +66,7 @@
       "letter": "ia",
       "word": "thìa",
       "meaning": "Từ “thìa” có ia.",
-      "image": "images/thia.svg",
+      "image": "images/thia.webp",
       "audio": "audio/c6.mp3",
       "audio_slow": "audio/c6_cham.mp3"
     },
@@ -75,7 +75,7 @@
       "letter": "ua",
       "word": "cua",
       "meaning": "Từ “cua” có ua.",
-      "image": "images/cua.svg",
+      "image": "images/cua.webp",
       "audio": "audio/c7.mp3",
       "audio_slow": "audio/c7_cham.mp3"
     },
@@ -84,7 +84,7 @@
       "letter": "ưa",
       "word": "dưa",
       "meaning": "Từ “dưa” có ưa.",
-      "image": "images/dua.svg",
+      "image": "images/dua.webp",
       "audio": "audio/c8.mp3",
       "audio_slow": "audio/c8_cham.mp3"
     }
@@ -95,7 +95,7 @@
       "type": "single_choice",
       "prompt": "Chữ nào đứng đầu?",
       "label": "rau",
-      "image": "images/rau.svg",
+      "image": "images/rau.webp",
       "audio": "audio/q1.mp3",
       "options": [
         {
@@ -129,7 +129,7 @@
       "type": "single_choice",
       "prompt": "Chữ nào đứng đầu?",
       "label": "táo",
-      "image": "images/tao.svg",
+      "image": "images/tao.webp",
       "audio": "audio/q2.mp3",
       "options": [
         {
@@ -163,7 +163,7 @@
       "type": "single_choice",
       "prompt": "Chữ nào đứng đầu?",
       "label": "thỏ",
-      "image": "images/tho.svg",
+      "image": "images/tho.webp",
       "audio": "audio/q3.mp3",
       "options": [
         {
@@ -197,7 +197,7 @@
       "type": "single_choice",
       "prompt": "Chữ nào đứng đầu?",
       "label": "trứng",
-      "image": "images/trung.svg",
+      "image": "images/trung.webp",
       "audio": "audio/q4.mp3",
       "options": [
         {
@@ -231,7 +231,7 @@
       "type": "single_choice",
       "prompt": "Chữ nào đứng đầu?",
       "label": "sóc",
-      "image": "images/soc.svg",
+      "image": "images/soc.webp",
       "audio": "audio/q5.mp3",
       "options": [
         {

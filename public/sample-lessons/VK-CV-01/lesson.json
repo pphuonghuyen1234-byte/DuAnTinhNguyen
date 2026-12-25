@@ -1,0 +1,935 @@
+{
+  "schema_version": "1.0",
+  "bundle_id": "VK-CV-01",
+  "subject_id": "vui-kham-pha",
+  "subject": "Vui khám phá",
+  "kind": "game",
+  "game": "tron",
+  "play": "Trốn tìm",
+  "guide": "Chạm vào con vật để nghe",
+  "rounds": 6,
+  "title": "Con vật",
+  "order": 2,
+  "cover": "images/con-tho.webp",
+  "grade": "1-2",
+  "objectives": [
+    "Nhận ra và gọi tên 12 con vật quen thuộc"
+  ],
+  "estimated_minutes": 5,
+  "vocabulary": [
+    {
+      "id": "con-cho",
+      "word": "con chó",
+      "meaning": "con chó",
+      "image": "images/con-cho.webp",
+      "audio": "audio/con-cho.mp3"
+    },
+    {
+      "id": "con-meo",
+      "word": "con mèo",
+      "meaning": "con mèo",
+      "image": "images/con-meo.webp",
+      "audio": "audio/con-meo.mp3"
+    },
+    {
+      "id": "con-ga",
+      "word": "con gà",
+      "meaning": "con gà",
+      "image": "images/con-ga.webp",
+      "audio": "audio/con-ga.mp3"
+    },
+    {
+      "id": "con-vit",
+      "word": "con vịt",
+      "meaning": "con vịt",
+      "image": "images/con-vit.webp",
+      "audio": "audio/con-vit.mp3"
+    },
+    {
+      "id": "con-lown",
+      "word": "con lợn",
+      "meaning": "con lợn",
+      "image": "images/con-lown.webp",
+      "audio": "audio/con-lown.mp3"
+    },
+    {
+      "id": "con-trau",
+      "word": "con trâu",
+      "meaning": "con trâu",
+      "image": "images/con-trau.webp",
+      "audio": "audio/con-trau.mp3"
+    },
+    {
+      "id": "con-bo",
+      "word": "con bò",
+      "meaning": "con bò",
+      "image": "images/con-bo.webp",
+      "audio": "audio/con-bo.mp3"
+    },
+    {
+      "id": "con-nguwa",
+      "word": "con ngựa",
+      "meaning": "con ngựa",
+      "image": "images/con-nguwa.webp",
+      "audio": "audio/con-nguwa.mp3"
+    },
+    {
+      "id": "con-de",
+      "word": "con dê",
+      "meaning": "con dê",
+      "image": "images/con-de.webp",
+      "audio": "audio/con-de.mp3"
+    },
+    {
+      "id": "con-tho",
+      "word": "con thỏ",
+      "meaning": "con thỏ",
+      "image": "images/con-tho.webp",
+      "audio": "audio/con-tho.mp3"
+    },
+    {
+      "id": "con-khi",
+      "word": "con khỉ",
+      "meaning": "con khỉ",
+      "image": "images/con-khi.webp",
+      "audio": "audio/con-khi.mp3"
+    },
+    {
+      "id": "con-voi",
+      "word": "con voi",
+      "meaning": "con voi",
+      "image": "images/con-voi.webp",
+      "audio": "audio/con-voi.mp3"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q-con-cho",
+      "prompt": "Con chó trốn đâu nhỉ?",
+      "options": [
+        {
+          "id": "con-cho",
+          "text": "con chó"
+        },
+        {
+          "id": "con-meo",
+          "text": "con mèo"
+        },
+        {
+          "id": "con-ga",
+          "text": "con gà"
+        },
+        {
+          "id": "con-vit",
+          "text": "con vịt"
+        },
+        {
+          "id": "con-lown",
+          "text": "con lợn"
+        },
+        {
+          "id": "con-trau",
+          "text": "con trâu"
+        },
+        {
+          "id": "con-bo",
+          "text": "con bò"
+        },
+        {
+          "id": "con-nguwa",
+          "text": "con ngựa"
+        },
+        {
+          "id": "con-de",
+          "text": "con dê"
+        },
+        {
+          "id": "con-tho",
+          "text": "con thỏ"
+        },
+        {
+          "id": "con-khi",
+          "text": "con khỉ"
+        },
+        {
+          "id": "con-voi",
+          "text": "con voi"
+        }
+      ],
+      "correct": "con-cho",
+      "explain_wrong": {
+        "con-meo": "Đây là con mèo. Con chó trốn đâu nhỉ?",
+        "con-ga": "Đây là con gà. Con chó trốn đâu nhỉ?",
+        "con-vit": "Đây là con vịt. Con chó trốn đâu nhỉ?",
+        "con-lown": "Đây là con lợn. Con chó trốn đâu nhỉ?",
+        "con-trau": "Đây là con trâu. Con chó trốn đâu nhỉ?",
+        "con-bo": "Đây là con bò. Con chó trốn đâu nhỉ?",
+        "con-nguwa": "Đây là con ngựa. Con chó trốn đâu nhỉ?",
+        "con-de": "Đây là con dê. Con chó trốn đâu nhỉ?",
+        "con-tho": "Đây là con thỏ. Con chó trốn đâu nhỉ?",
+        "con-khi": "Đây là con khỉ. Con chó trốn đâu nhỉ?",
+        "con-voi": "Đây là con voi. Con chó trốn đâu nhỉ?"
+      },
+      "audio": "audio/con-cho_hoi.mp3"
+    },
+    {
+      "id": "q-con-meo",
+      "prompt": "Con mèo trốn đâu nhỉ?",
+      "options": [
+        {
+          "id": "con-cho",
+          "text": "con chó"
+        },
+        {
+          "id": "con-meo",
+          "text": "con mèo"
+        },
+        {
+          "id": "con-ga",
+          "text": "con gà"
+        },
+        {
+          "id": "con-vit",
+          "text": "con vịt"
+        },
+        {
+          "id": "con-lown",
+          "text": "con lợn"
+        },
+        {
+          "id": "con-trau",
+          "text": "con trâu"
+        },
+        {
+          "id": "con-bo",
+          "text": "con bò"
+        },
+        {
+          "id": "con-nguwa",
+          "text": "con ngựa"
+        },
+        {
+          "id": "con-de",
+          "text": "con dê"
+        },
+        {
+          "id": "con-tho",
+          "text": "con thỏ"
+        },
+        {
+          "id": "con-khi",
+          "text": "con khỉ"
+        },
+        {
+          "id": "con-voi",
+          "text": "con voi"
+        }
+      ],
+      "correct": "con-meo",
+      "explain_wrong": {
+        "con-cho": "Đây là con chó. Con mèo trốn đâu nhỉ?",
+        "con-ga": "Đây là con gà. Con mèo trốn đâu nhỉ?",
+        "con-vit": "Đây là con vịt. Con mèo trốn đâu nhỉ?",
+        "con-lown": "Đây là con lợn. Con mèo trốn đâu nhỉ?",
+        "con-trau": "Đây là con trâu. Con mèo trốn đâu nhỉ?",
+        "con-bo": "Đây là con bò. Con mèo trốn đâu nhỉ?",
+        "con-nguwa": "Đây là con ngựa. Con mèo trốn đâu nhỉ?",
+        "con-de": "Đây là con dê. Con mèo trốn đâu nhỉ?",
+        "con-tho": "Đây là con thỏ. Con mèo trốn đâu nhỉ?",
+        "con-khi": "Đây là con khỉ. Con mèo trốn đâu nhỉ?",
+        "con-voi": "Đây là con voi. Con mèo trốn đâu nhỉ?"
+      },
+      "audio": "audio/con-meo_hoi.mp3"
+    },
+    {
+      "id": "q-con-ga",
+      "prompt": "Con gà trốn đâu nhỉ?",
+      "options": [
+        {
+          "id": "con-cho",
+          "text": "con chó"
+        },
+        {
+          "id": "con-meo",
+          "text": "con mèo"
+        },
+        {
+          "id": "con-ga",
+          "text": "con gà"
+        },
+        {
+          "id": "con-vit",
+          "text": "con vịt"
+        },
+        {
+          "id": "con-lown",
+          "text": "con lợn"
+        },
+        {
+          "id": "con-trau",
+          "text": "con trâu"
+        },
+        {
+          "id": "con-bo",
+          "text": "con bò"
+        },
+        {
+          "id": "con-nguwa",
+          "text": "con ngựa"
+        },
+        {
+          "id": "con-de",
+          "text": "con dê"
+        },
+        {
+          "id": "con-tho",
+          "text": "con thỏ"
+        },
+        {
+          "id": "con-khi",
+          "text": "con khỉ"
+        },
+        {
+          "id": "con-voi",
+          "text": "con voi"
+        }
+      ],
+      "correct": "con-ga",
+      "explain_wrong": {
+        "con-cho": "Đây là con chó. Con gà trốn đâu nhỉ?",
+        "con-meo": "Đây là con mèo. Con gà trốn đâu nhỉ?",
+        "con-vit": "Đây là con vịt. Con gà trốn đâu nhỉ?",
+        "con-lown": "Đây là con lợn. Con gà trốn đâu nhỉ?",
+        "con-trau": "Đây là con trâu. Con gà trốn đâu nhỉ?",
+        "con-bo": "Đây là con bò. Con gà trốn đâu nhỉ?",
+        "con-nguwa": "Đây là con ngựa. Con gà trốn đâu nhỉ?",
+        "con-de": "Đây là con dê. Con gà trốn đâu nhỉ?",
+        "con-tho": "Đây là con thỏ. Con gà trốn đâu nhỉ?",
+        "con-khi": "Đây là con khỉ. Con gà trốn đâu nhỉ?",
+        "con-voi": "Đây là con voi. Con gà trốn đâu nhỉ?"
+      },
+      "audio": "audio/con-ga_hoi.mp3"
+    },
+    {
+      "id": "q-con-vit",
+      "prompt": "Con vịt trốn đâu nhỉ?",
+      "options": [
+        {
+          "id": "con-cho",
+          "text": "con chó"
+        },
+        {
+          "id": "con-meo",
+          "text": "con mèo"
+        },
+        {
+          "id": "con-ga",
+          "text": "con gà"
+        },
+        {
+          "id": "con-vit",
+          "text": "con vịt"
+        },
+        {
+          "id": "con-lown",
+          "text": "con lợn"
+        },
+        {
+          "id": "con-trau",
+          "text": "con trâu"
+        },
+        {
+          "id": "con-bo",
+          "text": "con bò"
+        },
+        {
+          "id": "con-nguwa",
+          "text": "con ngựa"
+        },
+        {
+          "id": "con-de",
+          "text": "con dê"
+        },
+        {
+          "id": "con-tho",
+          "text": "con thỏ"
+        },
+        {
+          "id": "con-khi",
+          "text": "con khỉ"
+        },
+        {
+          "id": "con-voi",
+          "text": "con voi"
+        }
+      ],
+      "correct": "con-vit",
+      "explain_wrong": {
+        "con-cho": "Đây là con chó. Con vịt trốn đâu nhỉ?",
+        "con-meo": "Đây là con mèo. Con vịt trốn đâu nhỉ?",
+        "con-ga": "Đây là con gà. Con vịt trốn đâu nhỉ?",
+        "con-lown": "Đây là con lợn. Con vịt trốn đâu nhỉ?",
+        "con-trau": "Đây là con trâu. Con vịt trốn đâu nhỉ?",
+        "con-bo": "Đây là con bò. Con vịt trốn đâu nhỉ?",
+        "con-nguwa": "Đây là con ngựa. Con vịt trốn đâu nhỉ?",
+        "con-de": "Đây là con dê. Con vịt trốn đâu nhỉ?",
+        "con-tho": "Đây là con thỏ. Con vịt trốn đâu nhỉ?",
+        "con-khi": "Đây là con khỉ. Con vịt trốn đâu nhỉ?",
+        "con-voi": "Đây là con voi. Con vịt trốn đâu nhỉ?"
+      },
+      "audio": "audio/con-vit_hoi.mp3"
+    },
+    {
+      "id": "q-con-lown",
+      "prompt": "Con lợn trốn đâu nhỉ?",
+      "options": [
+        {
+          "id": "con-cho",
+          "text": "con chó"
+        },
+        {
+          "id": "con-meo",
+          "text": "con mèo"
+        },
+        {
+          "id": "con-ga",
+          "text": "con gà"
+        },
+        {
+          "id": "con-vit",
+          "text": "con vịt"
+        },
+        {
+          "id": "con-lown",
+          "text": "con lợn"
+        },
+        {
+          "id": "con-trau",
+          "text": "con trâu"
+        },
+        {
+          "id": "con-bo",
+          "text": "con bò"
+        },
+        {
+          "id": "con-nguwa",
+          "text": "con ngựa"
+        },
+        {
+          "id": "con-de",
+          "text": "con dê"
+        },
+        {
+          "id": "con-tho",
+          "text": "con thỏ"
+        },
+        {
+          "id": "con-khi",
+          "text": "con khỉ"
+        },
+        {
+          "id": "con-voi",
+          "text": "con voi"
+        }
+      ],
+      "correct": "con-lown",
+      "explain_wrong": {
+        "con-cho": "Đây là con chó. Con lợn trốn đâu nhỉ?",
+        "con-meo": "Đây là con mèo. Con lợn trốn đâu nhỉ?",
+        "con-ga": "Đây là con gà. Con lợn trốn đâu nhỉ?",
+        "con-vit": "Đây là con vịt. Con lợn trốn đâu nhỉ?",
+        "con-trau": "Đây là con trâu. Con lợn trốn đâu nhỉ?",
+        "con-bo": "Đây là con bò. Con lợn trốn đâu nhỉ?",
+        "con-nguwa": "Đây là con ngựa. Con lợn trốn đâu nhỉ?",
+        "con-de": "Đây là con dê. Con lợn trốn đâu nhỉ?",
+        "con-tho": "Đây là con thỏ. Con lợn trốn đâu nhỉ?",
+        "con-khi": "Đây là con khỉ. Con lợn trốn đâu nhỉ?",
+        "con-voi": "Đây là con voi. Con lợn trốn đâu nhỉ?"
+      },
+      "audio": "audio/con-lown_hoi.mp3"
+    },
+    {
+      "id": "q-con-trau",
+      "prompt": "Con trâu trốn đâu nhỉ?",
+      "options": [
+        {
+          "id": "con-cho",
+          "text": "con chó"
+        },
+        {
+          "id": "con-meo",
+          "text": "con mèo"
+        },
+        {
+          "id": "con-ga",
+          "text": "con gà"
+        },
+        {
+          "id": "con-vit",
+          "text": "con vịt"
+        },
+        {
+          "id": "con-lown",
+          "text": "con lợn"
+        },
+        {
+          "id": "con-trau",
+          "text": "con trâu"
+        },
+        {
+          "id": "con-bo",
+          "text": "con bò"
+        },
+        {
+          "id": "con-nguwa",
+          "text": "con ngựa"
+        },
+        {
+          "id": "con-de",
+          "text": "con dê"
+        },
+        {
+          "id": "con-tho",
+          "text": "con thỏ"
+        },
+        {
+          "id": "con-khi",
+          "text": "con khỉ"
+        },
+        {
+          "id": "con-voi",
+          "text": "con voi"
+        }
+      ],
+      "correct": "con-trau",
+      "explain_wrong": {
+        "con-cho": "Đây là con chó. Con trâu trốn đâu nhỉ?",
+        "con-meo": "Đây là con mèo. Con trâu trốn đâu nhỉ?",
+        "con-ga": "Đây là con gà. Con trâu trốn đâu nhỉ?",
+        "con-vit": "Đây là con vịt. Con trâu trốn đâu nhỉ?",
+        "con-lown": "Đây là con lợn. Con trâu trốn đâu nhỉ?",
+        "con-bo": "Đây là con bò. Con trâu trốn đâu nhỉ?",
+        "con-nguwa": "Đây là con ngựa. Con trâu trốn đâu nhỉ?",
+        "con-de": "Đây là con dê. Con trâu trốn đâu nhỉ?",
+        "con-tho": "Đây là con thỏ. Con trâu trốn đâu nhỉ?",
+        "con-khi": "Đây là con khỉ. Con trâu trốn đâu nhỉ?",
+        "con-voi": "Đây là con voi. Con trâu trốn đâu nhỉ?"
+      },
+      "audio": "audio/con-trau_hoi.mp3"
+    },
+    {
+      "id": "q-con-bo",
+      "prompt": "Con bò trốn đâu nhỉ?",
+      "options": [
+        {
+          "id": "con-cho",
+          "text": "con chó"
+        },
+        {
+          "id": "con-meo",
+          "text": "con mèo"
+        },
+        {
+          "id": "con-ga",
+          "text": "con gà"
+        },
+        {
+          "id": "con-vit",
+          "text": "con vịt"
+        },
+        {
+          "id": "con-lown",
+          "text": "con lợn"
+        },
+        {
+          "id": "con-trau",
+          "text": "con trâu"
+        },
+        {
+          "id": "con-bo",
+          "text": "con bò"
+        },
+        {
+          "id": "con-nguwa",
+          "text": "con ngựa"
+        },
+        {
+          "id": "con-de",
+          "text": "con dê"
+        },
+        {
+          "id": "con-tho",
+          "text": "con thỏ"
+        },
+        {
+          "id": "con-khi",
+          "text": "con khỉ"
+        },
+        {
+          "id": "con-voi",
+          "text": "con voi"
+        }
+      ],
+      "correct": "con-bo",
+      "explain_wrong": {
+        "con-cho": "Đây là con chó. Con bò trốn đâu nhỉ?",
+        "con-meo": "Đây là con mèo. Con bò trốn đâu nhỉ?",
+        "con-ga": "Đây là con gà. Con bò trốn đâu nhỉ?",
+        "con-vit": "Đây là con vịt. Con bò trốn đâu nhỉ?",
+        "con-lown": "Đây là con lợn. Con bò trốn đâu nhỉ?",
+        "con-trau": "Đây là con trâu. Con bò trốn đâu nhỉ?",
+        "con-nguwa": "Đây là con ngựa. Con bò trốn đâu nhỉ?",
+        "con-de": "Đây là con dê. Con bò trốn đâu nhỉ?",
+        "con-tho": "Đây là con thỏ. Con bò trốn đâu nhỉ?",
+        "con-khi": "Đây là con khỉ. Con bò trốn đâu nhỉ?",
+        "con-voi": "Đây là con voi. Con bò trốn đâu nhỉ?"
+      },
+      "audio": "audio/con-bo_hoi.mp3"
+    },
+    {
+      "id": "q-con-nguwa",
+      "prompt": "Con ngựa trốn đâu nhỉ?",
+      "options": [
+        {
+          "id": "con-cho",
+          "text": "con chó"
+        },
+        {
+          "id": "con-meo",
+          "text": "con mèo"
+        },
+        {
+          "id": "con-ga",
+          "text": "con gà"
+        },
+        {
+          "id": "con-vit",
+          "text": "con vịt"
+        },
+        {
+          "id": "con-lown",
+          "text": "con lợn"
+        },
+        {
+          "id": "con-trau",
+          "text": "con trâu"
+        },
+        {
+          "id": "con-bo",
+          "text": "con bò"
+        },
+        {
+          "id": "con-nguwa",
+          "text": "con ngựa"
+        },
+        {
+          "id": "con-de",
+          "text": "con dê"
+        },
+        {
+          "id": "con-tho",
+          "text": "con thỏ"
+        },
+        {
+          "id": "con-khi",
+          "text": "con khỉ"
+        },
+        {
+          "id": "con-voi",
+          "text": "con voi"
+        }
+      ],
+      "correct": "con-nguwa",
+      "explain_wrong": {
+        "con-cho": "Đây là con chó. Con ngựa trốn đâu nhỉ?",
+        "con-meo": "Đây là con mèo. Con ngựa trốn đâu nhỉ?",
+        "con-ga": "Đây là con gà. Con ngựa trốn đâu nhỉ?",
+        "con-vit": "Đây là con vịt. Con ngựa trốn đâu nhỉ?",
+        "con-lown": "Đây là con lợn. Con ngựa trốn đâu nhỉ?",
+        "con-trau": "Đây là con trâu. Con ngựa trốn đâu nhỉ?",
+        "con-bo": "Đây là con bò. Con ngựa trốn đâu nhỉ?",
+        "con-de": "Đây là con dê. Con ngựa trốn đâu nhỉ?",
+        "con-tho": "Đây là con thỏ. Con ngựa trốn đâu nhỉ?",
+        "con-khi": "Đây là con khỉ. Con ngựa trốn đâu nhỉ?",
+        "con-voi": "Đây là con voi. Con ngựa trốn đâu nhỉ?"
+      },
+      "audio": "audio/con-nguwa_hoi.mp3"
+    },
+    {
+      "id": "q-con-de",
+      "prompt": "Con dê trốn đâu nhỉ?",
+      "options": [
+        {
+          "id": "con-cho",
+          "text": "con chó"
+        },
+        {
+          "id": "con-meo",
+          "text": "con mèo"
+        },
+        {
+          "id": "con-ga",
+          "text": "con gà"
+        },
+        {
+          "id": "con-vit",
+          "text": "con vịt"
+        },
+        {
+          "id": "con-lown",
+          "text": "con lợn"
+        },
+        {
+          "id": "con-trau",
+          "text": "con trâu"
+        },
+        {
+          "id": "con-bo",
+          "text": "con bò"
+        },
+        {
+          "id": "con-nguwa",
+          "text": "con ngựa"
+        },
+        {
+          "id": "con-de",
+          "text": "con dê"
+        },
+        {
+          "id": "con-tho",
+          "text": "con thỏ"
+        },
+        {
+          "id": "con-khi",
+          "text": "con khỉ"
+        },
+        {
+          "id": "con-voi",
+          "text": "con voi"
+        }
+      ],
+      "correct": "con-de",
+      "explain_wrong": {
+        "con-cho": "Đây là con chó. Con dê trốn đâu nhỉ?",
+        "con-meo": "Đây là con mèo. Con dê trốn đâu nhỉ?",
+        "con-ga": "Đây là con gà. Con dê trốn đâu nhỉ?",
+        "con-vit": "Đây là con vịt. Con dê trốn đâu nhỉ?",
+        "con-lown": "Đây là con lợn. Con dê trốn đâu nhỉ?",
+        "con-trau": "Đây là con trâu. Con dê trốn đâu nhỉ?",
+        "con-bo": "Đây là con bò. Con dê trốn đâu nhỉ?",
+        "con-nguwa": "Đây là con ngựa. Con dê trốn đâu nhỉ?",
+        "con-tho": "Đây là con thỏ. Con dê trốn đâu nhỉ?",
+        "con-khi": "Đây là con khỉ. Con dê trốn đâu nhỉ?",
+        "con-voi": "Đây là con voi. Con dê trốn đâu nhỉ?"
+      },
+      "audio": "audio/con-de_hoi.mp3"
+    },
+    {
+      "id": "q-con-tho",
+      "prompt": "Con thỏ trốn đâu nhỉ?",
+      "options": [
+        {
+          "id": "con-cho",
+          "text": "con chó"
+        },
+        {
+          "id": "con-meo",
+          "text": "con mèo"
+        },
+        {
+          "id": "con-ga",
+          "text": "con gà"
+        },
+        {
+          "id": "con-vit",
+          "text": "con vịt"
+        },
+        {
+          "id": "con-lown",
+          "text": "con lợn"
+        },
+        {
+          "id": "con-trau",
+          "text": "con trâu"
+        },
+        {
+          "id": "con-bo",
+          "text": "con bò"
+        },
+        {
+          "id": "con-nguwa",
+          "text": "con ngựa"
+        },
+        {
+          "id": "con-de",
+          "text": "con dê"
+        },
+        {
+          "id": "con-tho",
+          "text": "con thỏ"
+        },
+        {
+          "id": "con-khi",
+          "text": "con khỉ"
+        },
+        {
+          "id": "con-voi",
+          "text": "con voi"
+        }
+      ],
+      "correct": "con-tho",
+      "explain_wrong": {
+        "con-cho": "Đây là con chó. Con thỏ trốn đâu nhỉ?",
+        "con-meo": "Đây là con mèo. Con thỏ trốn đâu nhỉ?",
+        "con-ga": "Đây là con gà. Con thỏ trốn đâu nhỉ?",
+        "con-vit": "Đây là con vịt. Con thỏ trốn đâu nhỉ?",
+        "con-lown": "Đây là con lợn. Con thỏ trốn đâu nhỉ?",
+        "con-trau": "Đây là con trâu. Con thỏ trốn đâu nhỉ?",
+        "con-bo": "Đây là con bò. Con thỏ trốn đâu nhỉ?",
+        "con-nguwa": "Đây là con ngựa. Con thỏ trốn đâu nhỉ?",
+        "con-de": "Đây là con dê. Con thỏ trốn đâu nhỉ?",
+        "con-khi": "Đây là con khỉ. Con thỏ trốn đâu nhỉ?",
+        "con-voi": "Đây là con voi. Con thỏ trốn đâu nhỉ?"
+      },
+      "audio": "audio/con-tho_hoi.mp3"
+    },
+    {
+      "id": "q-con-khi",
+      "prompt": "Con khỉ trốn đâu nhỉ?",
+      "options": [
+        {
+          "id": "con-cho",
+          "text": "con chó"
+        },
+        {
+          "id": "con-meo",
+          "text": "con mèo"
+        },
+        {
+          "id": "con-ga",
+          "text": "con gà"
+        },
+        {
+          "id": "con-vit",
+          "text": "con vịt"
+        },
+        {
+          "id": "con-lown",
+          "text": "con lợn"
+        },
+        {
+          "id": "con-trau",
+          "text": "con trâu"
+        },
+        {
+          "id": "con-bo",
+          "text": "con bò"
+        },
+        {
+          "id": "con-nguwa",
+          "text": "con ngựa"
+        },
+        {
+          "id": "con-de",
+          "text": "con dê"
+        },
+        {
+          "id": "con-tho",
+          "text": "con thỏ"
+        },
+        {
+          "id": "con-khi",
+          "text": "con khỉ"
+        },
+        {
+          "id": "con-voi",
+          "text": "con voi"
+        }
+      ],
+      "correct": "con-khi",
+      "explain_wrong": {
+        "con-cho": "Đây là con chó. Con khỉ trốn đâu nhỉ?",
+        "con-meo": "Đây là con mèo. Con khỉ trốn đâu nhỉ?",
+        "con-ga": "Đây là con gà. Con khỉ trốn đâu nhỉ?",
+        "con-vit": "Đây là con vịt. Con khỉ trốn đâu nhỉ?",
+        "con-lown": "Đây là con lợn. Con khỉ trốn đâu nhỉ?",
+        "con-trau": "Đây là con trâu. Con khỉ trốn đâu nhỉ?",
+        "con-bo": "Đây là con bò. Con khỉ trốn đâu nhỉ?",
+        "con-nguwa": "Đây là con ngựa. Con khỉ trốn đâu nhỉ?",
+        "con-de": "Đây là con dê. Con khỉ trốn đâu nhỉ?",
+        "con-tho": "Đây là con thỏ. Con khỉ trốn đâu nhỉ?",
+        "con-voi": "Đây là con voi. Con khỉ trốn đâu nhỉ?"
+      },
+      "audio": "audio/con-khi_hoi.mp3"
+    },
+    {
+      "id": "q-con-voi",
+      "prompt": "Con voi trốn đâu nhỉ?",
+      "options": [
+        {
+          "id": "con-cho",
+          "text": "con chó"
+        },
+        {
+          "id": "con-meo",
+          "text": "con mèo"
+        },
+        {
+          "id": "con-ga",
+          "text": "con gà"
+        },
+        {
+          "id": "con-vit",
+          "text": "con vịt"
+        },
+        {
+          "id": "con-lown",
+          "text": "con lợn"
+        },
+        {
+          "id": "con-trau",
+          "text": "con trâu"
+        },
+        {
+          "id": "con-bo",
+          "text": "con bò"
+        },
+        {
+          "id": "con-nguwa",
+          "text": "con ngựa"
+        },
+        {
+          "id": "con-de",
+          "text": "con dê"
+        },
+        {
+          "id": "con-tho",
+          "text": "con thỏ"
+        },
+        {
+          "id": "con-khi",
+          "text": "con khỉ"
+        },
+        {
+          "id": "con-voi",
+          "text": "con voi"
+        }
+      ],
+      "correct": "con-voi",
+      "explain_wrong": {
+        "con-cho": "Đây là con chó. Con voi trốn đâu nhỉ?",
+        "con-meo": "Đây là con mèo. Con voi trốn đâu nhỉ?",
+        "con-ga": "Đây là con gà. Con voi trốn đâu nhỉ?",
+        "con-vit": "Đây là con vịt. Con voi trốn đâu nhỉ?",
+        "con-lown": "Đây là con lợn. Con voi trốn đâu nhỉ?",
+        "con-trau": "Đây là con trâu. Con voi trốn đâu nhỉ?",
+        "con-bo": "Đây là con bò. Con voi trốn đâu nhỉ?",
+        "con-nguwa": "Đây là con ngựa. Con voi trốn đâu nhỉ?",
+        "con-de": "Đây là con dê. Con voi trốn đâu nhỉ?",
+        "con-tho": "Đây là con thỏ. Con voi trốn đâu nhỉ?",
+        "con-khi": "Đây là con khỉ. Con voi trốn đâu nhỉ?"
+      },
+      "audio": "audio/con-voi_hoi.mp3"
+    }
+  ]
+}

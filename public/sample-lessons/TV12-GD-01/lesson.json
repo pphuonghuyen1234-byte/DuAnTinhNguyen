@@ -5,7 +5,7 @@
   "subject": "Tiếng Việt",
   "title": "Gia đình em",
   "order": 1,
-  "cover": "images/me.svg",
+  "cover": "images/me.webp",
   "grade": "1-2",
   "objectives": [
     "Nhận ra và đọc đúng 6 từ chỉ người trong gia đình",
@@ -19,7 +19,7 @@
       "meaning": "Có nơi gọi là ba, cha.",
       "example": "Bố bế em.",
       "img": "bo",
-      "image": "images/bo.svg",
+      "image": "images/bo.webp",
       "audio": "audio/bo.mp3",
       "audio_slow": "audio/bo_cham.mp3",
       "audio_example": "audio/bo_cau.mp3",
@@ -32,7 +32,7 @@
       "meaning": "Có nơi gọi là má, u.",
       "example": "Mẹ ôm em.",
       "img": "me",
-      "image": "images/me.svg",
+      "image": "images/me.webp",
       "audio": "audio/me.mp3",
       "audio_slow": "audio/me_cham.mp3",
       "audio_example": "audio/me_cau.mp3",
@@ -45,7 +45,7 @@
       "meaning": "Bố của bố, hoặc bố của mẹ.",
       "example": "Ông kể chuyện cho em nghe.",
       "img": "ong",
-      "image": "images/ong.svg",
+      "image": "images/ong.webp",
       "audio": "audio/ong.mp3",
       "audio_slow": "audio/ong_cham.mp3",
       "audio_example": "audio/ong_cau.mp3",
@@ -58,7 +58,7 @@
       "meaning": "Mẹ của bố, hoặc mẹ của mẹ.",
       "example": "Bà nấu cơm cho em.",
       "img": "ba",
-      "image": "images/ba.svg",
+      "image": "images/ba.webp",
       "audio": "audio/ba.mp3",
       "audio_slow": "audio/ba_cham.mp3",
       "audio_example": "audio/ba_cau.mp3",
@@ -71,7 +71,7 @@
       "meaning": "Con trai của bố mẹ, sinh trước em.",
       "example": "Anh dắt em đi học.",
       "img": "anh",
-      "image": "images/anh.svg",
+      "image": "images/anh.webp",
       "audio": "audio/anh.mp3",
       "audio_slow": "audio/anh_cham.mp3",
       "audio_example": "audio/anh_cau.mp3",
@@ -84,7 +84,7 @@
       "meaning": "Con gái của bố mẹ, sinh trước em.",
       "example": "Chị chơi với em.",
       "img": "chi",
-      "image": "images/chi.svg",
+      "image": "images/chi.webp",
       "audio": "audio/chi.mp3",
       "audio_slow": "audio/chi_cham.mp3",
       "audio_example": "audio/chi_cau.mp3",
@@ -102,22 +102,22 @@
         {
           "id": "a",
           "text": "bố",
-          "image": "images/bo.svg"
+          "image": "images/bo.webp"
         },
         {
           "id": "b",
           "text": "mẹ",
-          "image": "images/me.svg"
+          "image": "images/me.webp"
         },
         {
           "id": "c",
           "text": "anh",
-          "image": "images/anh.svg"
+          "image": "images/anh.webp"
         },
         {
           "id": "d",
           "text": "bà",
-          "image": "images/ba.svg"
+          "image": "images/ba.webp"
         }
       ],
       "correct": "b",
@@ -144,22 +144,22 @@
         {
           "id": "a",
           "text": "bà",
-          "image": "images/ba.svg"
+          "image": "images/ba.webp"
         },
         {
           "id": "b",
           "text": "bố",
-          "image": "images/bo.svg"
+          "image": "images/bo.webp"
         },
         {
           "id": "c",
           "text": "ông",
-          "image": "images/ong.svg"
+          "image": "images/ong.webp"
         },
         {
           "id": "d",
           "text": "chị",
-          "image": "images/chi.svg"
+          "image": "images/chi.webp"
         }
       ],
       "correct": "c",
@@ -186,22 +186,22 @@
         {
           "id": "a",
           "text": "chị",
-          "image": "images/chi.svg"
+          "image": "images/chi.webp"
         },
         {
           "id": "b",
           "text": "mẹ",
-          "image": "images/me.svg"
+          "image": "images/me.webp"
         },
         {
           "id": "c",
           "text": "anh",
-          "image": "images/anh.svg"
+          "image": "images/anh.webp"
         },
         {
           "id": "d",
           "text": "bà",
-          "image": "images/ba.svg"
+          "image": "images/ba.webp"
         }
       ],
       "correct": "a",
@@ -228,17 +228,17 @@
         {
           "id": "a",
           "text": "mẹ",
-          "image": "images/me.svg"
+          "image": "images/me.webp"
         },
         {
           "id": "b",
           "text": "bố",
-          "image": "images/bo.svg"
+          "image": "images/bo.webp"
         },
         {
           "id": "c",
           "text": "ông",
-          "image": "images/ong.svg"
+          "image": "images/ong.webp"
         }
       ],
       "correct": "b",
@@ -263,17 +263,17 @@
         {
           "id": "a",
           "text": "chị",
-          "image": "images/chi.svg"
+          "image": "images/chi.webp"
         },
         {
           "id": "b",
           "text": "bà",
-          "image": "images/ba.svg"
+          "image": "images/ba.webp"
         },
         {
           "id": "c",
           "text": "anh",
-          "image": "images/anh.svg"
+          "image": "images/anh.webp"
         }
       ],
       "correct": "a",

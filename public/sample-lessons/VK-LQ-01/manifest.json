@@ -1,0 +1,208 @@
+{
+  "schema_version": "1.0",
+  "bundle_id": "VK-LQ-01",
+  "bundle_version": "1.0.0",
+  "created_at": "2026-12-25",
+  "title": "Loại quả",
+  "subject": "Vui khám phá",
+  "grade": "1-2",
+  "language": "vi",
+  "estimated_minutes": 5,
+  "files": [
+    {
+      "path": "audio/qua-cam.mp3",
+      "type": "audio",
+      "size_bytes": 12164,
+      "sha256": "9911b4661750969266475b2e652ad866b75559bdf7f3ebf1b44afebff90e1163"
+    },
+    {
+      "path": "audio/qua-cam_hoi.mp3",
+      "type": "audio",
+      "size_bytes": 11328,
+      "sha256": "d030803fdd0628bf045ebbb37e5ab9ef2a0c864b6764f1b4cd8a005467a7e949"
+    },
+    {
+      "path": "audio/qua-chuoi.mp3",
+      "type": "audio",
+      "size_bytes": 9030,
+      "sha256": "9ead8247de336d7ea042e46fa0d0e62422760c5006d2e2b585b2f9cec4c4959a"
+    },
+    {
+      "path": "audio/qua-chuoi_hoi.mp3",
+      "type": "audio",
+      "size_bytes": 13836,
+      "sha256": "b941e4634dbd22c75f84e0039b9d2c3fbd4b827e731cf19fc9eae9b783e260c4"
+    },
+    {
+      "path": "audio/qua-dau-tay.mp3",
+      "type": "audio",
+      "size_bytes": 14463,
+      "sha256": "c8a1521768af29c2f009e8b3c8344742b196b5395f336510c94d8d1bf3362b46"
+    },
+    {
+      "path": "audio/qua-dau-tay_hoi.mp3",
+      "type": "audio",
+      "size_bytes": 13627,
+      "sha256": "dc6b5a18a24edba582dbcfddc0b1a3c8807e5557afeb5143764dda7d0495e9f7"
+    },
+    {
+      "path": "audio/qua-ddao.mp3",
+      "type": "audio",
+      "size_bytes": 10701,
+      "sha256": "2caa9de39a6748434acd12bbfdf4db5a1b2b18c0181770fbecc223994583e1f4"
+    },
+    {
+      "path": "audio/qua-ddao_hoi.mp3",
+      "type": "audio",
+      "size_bytes": 13836,
+      "sha256": "ab2f2bf6b6d79c9cbdeab932f01ac5ca8f6cc5a70e02057c9400a95629b23297"
+    },
+    {
+      "path": "audio/qua-duwa-hau.mp3",
+      "type": "audio",
+      "size_bytes": 11746,
+      "sha256": "c547173ab15fdb9a4eb6998f5cc5d8916535d27102c6941fce41f61b07b36c4b"
+    },
+    {
+      "path": "audio/qua-duwa-hau_hoi.mp3",
+      "type": "audio",
+      "size_bytes": 15508,
+      "sha256": "487fcd9e95d20a2e599f0482b64d82105911b5f4ab2ddfe04a2e5ba12abe7251"
+    },
+    {
+      "path": "audio/qua-duwa.mp3",
+      "type": "audio",
+      "size_bytes": 8821,
+      "sha256": "7cc8b45cc709aa6348d90e561f8be22c1727d1e94830f051b60558b78a39a046"
+    },
+    {
+      "path": "audio/qua-duwa_hoi.mp3",
+      "type": "audio",
+      "size_bytes": 11328,
+      "sha256": "ce2b285a48904582aec354c3c7e9dd2d16a22d0e082f91b66ddc73181627fabd"
+    },
+    {
+      "path": "audio/qua-nho.mp3",
+      "type": "audio",
+      "size_bytes": 8403,
+      "sha256": "63c823ca3a801c3d454ef79c9f6f049a8c7d848289f6537e7417ee0c86d8d3d5"
+    },
+    {
+      "path": "audio/qua-nho_hoi.mp3",
+      "type": "audio",
+      "size_bytes": 10701,
+      "sha256": "a3606bc01046332d9279df556fa193837e4d85c2c8a0de091a2bba88bba943b2"
+    },
+    {
+      "path": "audio/qua-tao.mp3",
+      "type": "audio",
+      "size_bytes": 12373,
+      "sha256": "5ca11badc809ef7ac44aeb4744364bffcc12f007dcb0c97e95d3fe2133aa68a7"
+    },
+    {
+      "path": "audio/qua-tao_hoi.mp3",
+      "type": "audio",
+      "size_bytes": 14045,
+      "sha256": "5eea58b0ca43508847feb60f63a66c03a0d45170e3c0555e9354c662dbd63ee3"
+    },
+    {
+      "path": "audio/qua-thom.mp3",
+      "type": "audio",
+      "size_bytes": 8821,
+      "sha256": "21dff73f6a57153a9e062bfe912100319530ced54915de980eece8a45713ee4f"
+    },
+    {
+      "path": "audio/qua-thom_hoi.mp3",
+      "type": "audio",
+      "size_bytes": 12791,
+      "sha256": "5d6e4c7c54041c3ecd88989e3ed978e8a4d96c18c1e07914c3b425b818a48010"
+    },
+    {
+      "path": "audio/qua-xoai.mp3",
+      "type": "audio",
+      "size_bytes": 9448,
+      "sha256": "0012d1b42266e2ba5227148a5673a92576d9efeea9f4047ec656f630527f3a18"
+    },
+    {
+      "path": "audio/qua-xoai_hoi.mp3",
+      "type": "audio",
+      "size_bytes": 12791,
+      "sha256": "530fc82b9c98adac07ffb50cc1a782dfd1605eb972be3d5be5b182cc18fcdd94"
+    },
+    {
+      "path": "images/qua-cam.webp",
+      "type": "image",
+      "size_bytes": 13052,
+      "sha256": "9500c736fff8bbfa08b29a75f910defc6088653fd581568c091d2d09d338a13d"
+    },
+    {
+      "path": "images/qua-chuoi.webp",
+      "type": "image",
+      "size_bytes": 17736,
+      "sha256": "ba36ac3271103310bce95fa3ed450eaefff38e22a079f8818058abe117123d48"
+    },
+    {
+      "path": "images/qua-dau-tay.webp",
+      "type": "image",
+      "size_bytes": 15164,
+      "sha256": "15bee4cc878dc7866c124ff73b2c9ceeab9b6e915aeb5967ff7623326e69926c"
+    },
+    {
+      "path": "images/qua-ddao.webp",
+      "type": "image",
+      "size_bytes": 13506,
+      "sha256": "03745784ef3537570784115534209056bf01ee39a5431cad249132d29c4382cb"
+    },
+    {
+      "path": "images/qua-duwa-hau.webp",
+      "type": "image",
+      "size_bytes": 15626,
+      "sha256": "00a4501c369c2990503c7fef569d5e261192ef1da0a3f8df7ede33f8cc0ae033"
+    },
+    {
+      "path": "images/qua-duwa.webp",
+      "type": "image",
+      "size_bytes": 17752,
+      "sha256": "984ab9f103babf313a52e30111008fd295fc8b4dd84aa20543c86cd3ea2656c1"
+    },
+    {
+      "path": "images/qua-nho.webp",
+      "type": "image",
+      "size_bytes": 17290,
+      "sha256": "5c5e0658fc47e7bc70459e6f232285b60897517796d37c4e37b452e26b8b0700"
+    },
+    {
+      "path": "images/qua-tao.webp",
+      "type": "image",
+      "size_bytes": 5616,
+      "sha256": "43cf23408bcc1797956cebeb1dec593b24c954fa8ccdb248137a4fc614644f81"
+    },
+    {
+      "path": "images/qua-thom.webp",
+      "type": "image",
+      "size_bytes": 19766,
+      "sha256": "ec9b1a3d3aa3beb1b683ec72ee8d0ee5a667ace5846d20bc91957fd8a03036cc"
+    },
+    {
+      "path": "images/qua-xoai.webp",
+      "type": "image",
+      "size_bytes": 14602,
+      "sha256": "56d530234d5e0d03f64bb9592546e4118f4a4a717e67ec596f9226b6f489be81"
+    },
+    {
+      "path": "lesson.json",
+      "type": "lesson",
+      "size_bytes": 19328,
+      "sha256": "02115e8ac06e878a6381cdb57ccdc67206eea77d3b55108030028cba0a1ccf68"
+    }
+  ],
+  "qa": {
+    "reviewed_by_teacher": false,
+    "reviewed_by_native_speaker": false,
+    "notes": "Bản nháp, chưa duyệt chính thức. Giọng đọc tạm, sẽ thay bằng giọng Tâm Nguyễn."
+  },
+  "license": {
+    "images": "Hình minh họa của nhóm Bản Sáng, tạo bằng công cụ AI",
+    "audio": "Giọng tổng hợp Supertonic 3 (Supertone Inc.), dùng tạm"
+  }
+}

@@ -8,7 +8,7 @@
   "group": "a, b, c, e, ê",
   "lesson_ref": "Tiếng Việt 1, tập một, Bài 1–5",
   "order": 0.06,
-  "cover": "images/baba.svg",
+  "cover": "images/baba.webp",
   "grade": "1",
   "objectives": [
     "Ghép hai tiếng thành từ: ba ba, bế bé, ba bà, cá bé"
@@ -23,7 +23,7 @@
         "ba"
       ],
       "meaning": "Con ba ba.",
-      "image": "images/baba.svg",
+      "image": "images/baba.webp",
       "audio": "audio/w1.mp3",
       "audio_slow": "audio/w1_cham.mp3"
     },
@@ -35,7 +35,7 @@
         "bé"
       ],
       "meaning": "Mẹ bế bé.",
-      "image": "images/bees.svg",
+      "image": "images/bees.webp",
       "audio": "audio/w2.mp3",
       "audio_slow": "audio/w2_cham.mp3"
     },
@@ -47,7 +47,7 @@
         "bà"
       ],
       "meaning": "Có ba bà.",
-      "image": "images/babaf.svg",
+      "image": "images/babaf.webp",
       "audio": "audio/w3.mp3",
       "audio_slow": "audio/w3_cham.mp3"
     },
@@ -59,7 +59,7 @@
         "bé"
       ],
       "meaning": "Con cá bé.",
-      "image": "images/cabe.svg",
+      "image": "images/cabe.webp",
       "audio": "audio/w4.mp3",
       "audio_slow": "audio/w4_cham.mp3"
     }
@@ -70,7 +70,7 @@
       "type": "single_choice",
       "prompt": "Em chọn tiếng còn thiếu.",
       "label": "ba ba",
-      "image": "images/baba.svg",
+      "image": "images/baba.webp",
       "frame": [
         "ba",
         "?"
@@ -109,7 +109,7 @@
       "type": "single_choice",
       "prompt": "Em chọn tiếng còn thiếu.",
       "label": "bế bé",
-      "image": "images/bees.svg",
+      "image": "images/bees.webp",
       "frame": [
         "?",
         "bé"
@@ -148,7 +148,7 @@
       "type": "single_choice",
       "prompt": "Em chọn tiếng còn thiếu.",
       "label": "ba bà",
-      "image": "images/babaf.svg",
+      "image": "images/babaf.webp",
       "frame": [
         "ba",
         "?"
@@ -187,7 +187,7 @@
       "type": "single_choice",
       "prompt": "Em chọn tiếng còn thiếu.",
       "label": "cá bé",
-      "image": "images/cabe.svg",
+      "image": "images/cabe.webp",
       "frame": [
         "cá",
         "?"
@@ -226,7 +226,7 @@
       "type": "single_choice",
       "prompt": "Em chọn tiếng còn thiếu.",
       "label": "cá bé",
-      "image": "images/cabe.svg",
+      "image": "images/cabe.webp",
       "frame": [
         "?",
         "bé"

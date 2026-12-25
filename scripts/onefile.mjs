@@ -4,7 +4,7 @@ import { join, relative } from 'node:path';
 import { pathToFileURL } from 'node:url';
 const [, , esb, out] = process.argv, PUB = new URL('../public', import.meta.url).pathname;
 const { build } = await import(pathToFileURL(esb).href);
-const MIME = { mp3: 'audio/mpeg', svg: 'image/svg+xml', png: 'image/png', json: 'application/json', pdf: 'application/pdf', woff2: 'font/woff2' };
+const MIME = { mp3: 'audio/mpeg', svg: 'image/svg+xml', webp: 'image/webp', png: 'image/png', json: 'application/json', pdf: 'application/pdf', woff2: 'font/woff2' };
 const mime = (p) => MIME[p.split('.').pop()] || 'application/octet-stream', b64 = async (p) => (await readFile(join(PUB, p))).toString('base64');
 const walk = async (d) => (await Promise.all((await readdir(join(PUB, d), { withFileTypes: true })).map((e) => (e.isDirectory() ? walk(join(d, e.name)) : [relative(PUB, join(PUB, d, e.name))])))).flat();
 const files = {};
@@ -12,7 +12,7 @@ for (const p of [...await walk('sample-lessons'), ...await walk('audio')]) files
 let css = await readFile(join(PUB, 'css/app.css'), 'utf8');
 for (const m of new Set(css.match(/\.\.\/fonts\/[\w-]+\.woff2/g))) css = css.replaceAll(m, `data:font/woff2;base64,${await b64(m.slice(3))}`);
 let js = (await build({ entryPoints: [join(PUB, 'js/app.js')], bundle: true, format: 'iife', minify: true, write: false, charset: 'utf8' })).outputFiles[0].text;
-for (const p of await walk('img')) js = js.replaceAll(p, `data:${mime(p)};base64,${await b64(p)}`);
+for (const p of await walk('assets')) js = js.replaceAll(p, `data:${mime(p)};base64,${await b64(p)}`);
 const zip = await readFile(join(PUB, 'js/vendor/jszip.min.js'), 'utf8');
 const safe = (s) => s.replace(/<\/(script)/gi, '<\\/$1').replace(/<!--/g, '<\\!--');
 const shim = `(()=>{const F=JSON.parse(document.getElementById('files').textContent),T=${JSON.stringify(MIME)},real=globalThis.fetch;globalThis.ONE_FILE=true;

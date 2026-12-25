@@ -19,7 +19,7 @@
       "meaning": "quyển sách",
       "example": "This is a book.",
       "img": "book",
-      "image": "images/book.svg",
+      "image": "images/book.webp",
       "audio": "audio/book.mp3",
       "audio_slow": "audio/book_cham.mp3",
       "audio_example": "audio/book_cau.mp3",
@@ -34,7 +34,7 @@
       "meaning": "bút chì",
       "example": "This is a pencil.",
       "img": "pencil",
-      "image": "images/pencil.svg",
+      "image": "images/pencil.webp",
       "audio": "audio/pencil.mp3",
       "audio_slow": "audio/pencil_cham.mp3",
       "audio_example": "audio/pencil_cau.mp3",
@@ -49,7 +49,7 @@
       "meaning": "cái thước",
       "example": "This is a ruler.",
       "img": "ruler",
-      "image": "images/ruler.svg",
+      "image": "images/ruler.webp",
       "audio": "audio/ruler.mp3",
       "audio_slow": "audio/ruler_cham.mp3",
       "audio_example": "audio/ruler_cau.mp3",
@@ -64,7 +64,7 @@
       "meaning": "cặp sách",
       "example": "This is a school bag.",
       "img": "bag",
-      "image": "images/bag.svg",
+      "image": "images/bag.webp",
       "audio": "audio/bag.mp3",
       "audio_slow": "audio/bag_cham.mp3",
       "audio_example": "audio/bag_cau.mp3",
@@ -79,7 +79,7 @@
       "meaning": "cái bảng",
       "example": "This is a board.",
       "img": "board",
-      "image": "images/board.svg",
+      "image": "images/board.webp",
       "audio": "audio/board.mp3",
       "audio_slow": "audio/board_cham.mp3",
       "audio_example": "audio/board_cau.mp3",
@@ -94,7 +94,7 @@
       "meaning": "cái kéo",
       "example": "These are scissors.",
       "img": "scissors",
-      "image": "images/scissors.svg",
+      "image": "images/scissors.webp",
       "audio": "audio/scissors.mp3",
       "audio_slow": "audio/scissors_cham.mp3",
       "audio_example": "audio/scissors_cau.mp3",
@@ -112,17 +112,17 @@
         {
           "id": "a",
           "text": "cái thước",
-          "image": "images/ruler.svg"
+          "image": "images/ruler.webp"
         },
         {
           "id": "b",
           "text": "bút chì",
-          "image": "images/pencil.svg"
+          "image": "images/pencil.webp"
         },
         {
           "id": "c",
           "text": "quyển sách",
-          "image": "images/book.svg"
+          "image": "images/book.webp"
         }
       ],
       "correct": "b",
@@ -147,17 +147,17 @@
         {
           "id": "a",
           "text": "cặp sách",
-          "image": "images/bag.svg"
+          "image": "images/bag.webp"
         },
         {
           "id": "b",
           "text": "cái bảng",
-          "image": "images/board.svg"
+          "image": "images/board.webp"
         },
         {
           "id": "c",
           "text": "cái kéo",
-          "image": "images/scissors.svg"
+          "image": "images/scissors.webp"
         }
       ],
       "correct": "a",
@@ -182,17 +182,17 @@
         {
           "id": "a",
           "text": "quyển sách",
-          "image": "images/book.svg"
+          "image": "images/book.webp"
         },
         {
           "id": "b",
           "text": "cái kéo",
-          "image": "images/scissors.svg"
+          "image": "images/scissors.webp"
         },
         {
           "id": "c",
           "text": "cái thước",
-          "image": "images/ruler.svg"
+          "image": "images/ruler.webp"
         }
       ],
       "correct": "c",
@@ -217,17 +217,17 @@
         {
           "id": "a",
           "text": "quyển sách",
-          "image": "images/book.svg"
+          "image": "images/book.webp"
         },
         {
           "id": "b",
           "text": "cái thước",
-          "image": "images/ruler.svg"
+          "image": "images/ruler.webp"
         },
         {
           "id": "c",
           "text": "cặp sách",
-          "image": "images/bag.svg"
+          "image": "images/bag.webp"
         }
       ],
       "correct": "a",
@@ -252,17 +252,17 @@
         {
           "id": "a",
           "text": "bút chì",
-          "image": "images/pencil.svg"
+          "image": "images/pencil.webp"
         },
         {
           "id": "b",
           "text": "cái kéo",
-          "image": "images/scissors.svg"
+          "image": "images/scissors.webp"
         },
         {
           "id": "c",
           "text": "cái bảng",
-          "image": "images/board.svg"
+          "image": "images/board.webp"
         }
       ],
       "correct": "b",

@@ -8,7 +8,7 @@
   "group": "ph, qu, v, x, y",
   "lesson_ref": "Tiếng Việt 1, tập một, Bài 26–30",
   "order": 0.19,
-  "cover": "images/q.svg",
+  "cover": "images/q.webp",
   "grade": "1",
   "objectives": [
     "Nhận ra các chữ ph, qu, v, x, y",
@@ -21,7 +21,7 @@
       "letter": "ph",
       "word": "phở",
       "meaning": "Từ “phở” có ph.",
-      "image": "images/pho.svg",
+      "image": "images/pho.webp",
       "audio": "audio/c1.mp3",
       "audio_slow": "audio/c1_cham.mp3"
     },
@@ -30,7 +30,7 @@
       "letter": "qu",
       "word": "quả cam",
       "meaning": "Từ “quả cam” có qu.",
-      "image": "images/q.svg",
+      "image": "images/q.webp",
       "audio": "audio/c2.mp3",
       "audio_slow": "audio/c2_cham.mp3"
     },
@@ -39,7 +39,7 @@
       "letter": "v",
       "word": "voi",
       "meaning": "Từ “voi” có v.",
-      "image": "images/voi.svg",
+      "image": "images/voi.webp",
       "audio": "audio/c3.mp3",
       "audio_slow": "audio/c3_cham.mp3"
     },
@@ -48,7 +48,7 @@
       "letter": "x",
       "word": "xe",
       "meaning": "Từ “xe” có x.",
-      "image": "images/xe.svg",
+      "image": "images/xe.webp",
       "audio": "audio/c4.mp3",
       "audio_slow": "audio/c4_cham.mp3"
     },
@@ -57,7 +57,7 @@
       "letter": "y",
       "word": "y tá",
       "meaning": "Từ “y tá” có y.",
-      "image": "images/yta.svg",
+      "image": "images/yta.webp",
       "audio": "audio/c5.mp3",
       "audio_slow": "audio/c5_cham.mp3"
     }
@@ -68,7 +68,7 @@
       "type": "single_choice",
       "prompt": "Chữ nào đứng đầu?",
       "label": "voi",
-      "image": "images/voi.svg",
+      "image": "images/voi.webp",
       "audio": "audio/q1.mp3",
       "options": [
         {
@@ -102,7 +102,7 @@
       "type": "single_choice",
       "prompt": "Chữ nào đứng đầu?",
       "label": "xe",
-      "image": "images/xe.svg",
+      "image": "images/xe.webp",
       "audio": "audio/q2.mp3",
       "options": [
         {
@@ -136,7 +136,7 @@
       "type": "single_choice",
       "prompt": "Chữ nào đứng đầu?",
       "label": "phở",
-      "image": "images/pho.svg",
+      "image": "images/pho.webp",
       "audio": "audio/q3.mp3",
       "options": [
         {
@@ -170,7 +170,7 @@
       "type": "single_choice",
       "prompt": "Chữ nào đứng đầu?",
       "label": "quả cam",
-      "image": "images/q.svg",
+      "image": "images/q.webp",
       "audio": "audio/q4.mp3",
       "options": [
         {
@@ -204,7 +204,7 @@
       "type": "single_choice",
       "prompt": "Chữ nào đứng đầu?",
       "label": "y tá",
-      "image": "images/yta.svg",
+      "image": "images/yta.webp",
       "audio": "audio/q5.mp3",
       "options": [
         {

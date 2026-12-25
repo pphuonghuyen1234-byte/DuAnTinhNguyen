@@ -10,6 +10,7 @@ import { quietPush } from './lan.js';
 import { allSubjects, subjectOf } from './subjects.js';
 import { reckon, NEED, RUN } from './rewards.js';
 import { fireworks, clearFireworks } from './fireworks.js';
+import { isGame, intro, pickRound, round } from './game.js';
 
 export const GROUPS = ['Xanh', 'Vàng', 'Đỏ', 'Tím'];
 export const codeOf = (i) => 'HS-' + String(i + 1).padStart(2, '0');
@@ -50,7 +51,7 @@ async function startSession(l) {
   const resume = old && !old.completed && new Date(old.ts).toDateString() === new Date().toDateString();
   ses = {
     touched: false, since: Date.now(), tries: (resume && p.tries) || {},
-    progress: { word: p.word || 0, heard: p.heard || [], done: p.done || [] },
+    progress: { word: p.word || 0, heard: p.heard || [], done: p.done || [], round: p.round || null },
     rec: resume ? old : { id: uid(), student, bundle_id: state.lesson.bundle_id, ts: Date.now(), duration_ms: 0, completed: false, device: await db.deviceId() },
   };
   keepAwake();
@@ -193,9 +194,27 @@ async function alphabet(main, alive) {
   await open(Math.min(P.word, words.length - 1), true);
 }
 
+/* ---------- Vui khám phá: đồ dùng chung đưa cho game.js ---------- */
+const kit = () => {
+  const L = state.lesson, word = (id) => L.vocabulary.find((v) => v.id === id);
+  const hear = (v) => say({ path: v.audio, text: v.word, rate: 1 });
+  return { L, P: ses.progress, img: imgTag, icon: ICON, touch, save: saveProgress, go, stop: audio.stop, hear,
+    guide: () => audio.playApp('audio/cham-hinh.mp3').catch(() => {}), ask: (q) => say({ path: q.audio, text: q.prompt, rate: 1 }), word };
+};
+const record = async (q, choice) => {
+  const S = ses, who = state.student, L = state.lesson;      // em bấm về trang khác giữa chừng thì vẫn ghi đúng lượt
+  const correct = choice === q.correct, n = S.tries[q.id] = (S.tries[q.id] || 0) + 1;
+  if (correct) S.progress.done.push(q.id);
+  await touch();
+  await db.record('attempts', { id: uid(), session: S.rec.id, student: who, bundle_id: L.bundle_id, question: q.id, choice, correct, try: n, ts: Date.now(), device: S.rec.device });
+  if (ses === S) await saveProgress();
+  return correct;
+};
+
 /* ---------- 3. Học thẻ ---------- */
 export async function learn(main, alive) {
   if (state.lesson.kind === 'alphabet') return alphabet(main, alive);
+  if (isGame(state.lesson)) { dots([]); return intro(main, alive, kit()); }
   const L = state.lesson, words = L.vocabulary, P = ses.progress;
   audio.preload(L.bundle_id, [...words.flatMap((v) => [v.audio_slow || v.audio, v.audio_example, v.audio_tron]), ...L.questions.flatMap((q) => [q.audio, q.audio_right, ...Object.values(q.explain_audio || {})])]).catch(() => {});
   // Phần tiếng dân tộc chỉ hiện khi gói ghi rõ người bản ngữ đã duyệt.
@@ -287,13 +306,41 @@ async function handsFree(main, alive, done) {
 
 /* ---------- 4. Bài tập ---------- */
 export async function quiz(main, alive) {
-  const L = state.lesson, P = ses.progress, start = await rewards();
+  const L = state.lesson, P = ses.progress, start = await rewards(), play = isGame(L);
   let total = start.total;
   if (!alive()) return;
-  const nextQ = () => L.questions.findIndex((q) => !P.done.includes(q.id));
+  const list = play ? pickRound(L, P.round) : L.questions;
+  if (play) P.round = list.map((q) => q.id);
+  const nextQ = () => list.findIndex((q) => !P.done.includes(q.id));
+  const cheer = async (q) => {            // khen, chấm chuỗi đúng, nút sang câu sau
+    const fb = $('#fb'), lastOne = nextQ() < 0, w = await rewards(), up = w.total > total, run = up ? RUN : w.streak(L.bundle_id), text = play ? '' : q.explain_right;
+    total = w.total; paintStars(w);
+    if (!alive()) return;
+    fb.innerHTML = `<div class="fb ok"><span class="cheer">${animalOf(state.student).svg}</span><p><b>Đúng rồi, bé giỏi quá!</b>${text ? ` ${esc(text)}` : ''}<span class="run" role="img" aria-label="${run} câu đúng liền">${Array.from({ length: RUN }, (_, k) => `<i class="${k < run ? 'on' : ''}"></i>`).join('')}${up ? '<em>+1 điểm</em>' : ''}</span></p><button class="btn round dark" id="go" aria-label="${lastOne ? 'Hoàn thành' : 'Câu tiếp theo'}">${ICON.next}</button></div>`;
+    const here = $('#go');
+    fireworks(up ? 2 : 1, audio.bang);
+    // Khen trước, rồi đọc lại đáp án. Em bấm sang câu khác thì thôi, không đọc đè.
+    praise().then(() => {
+      if (!alive() || !here.isConnected) return;
+      if (play) { const v = L.vocabulary.find((x) => x.id === q.correct); say({ path: v.audio, text: v.word, rate: 1 }); }
+      else if (q.audio_right || q.explain_right) say({ path: q.audio_right, text: q.explain_right, rate: 1 });
+    });
+    here.onclick = () => { here.remove(); clearFireworks(); audio.stop(); show(); };
+    fb.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+  };
+  const K = play && { ...kit(), answer: record, right: cheer,
+    wrong: async (q, id) => {             // đọc tên hình vừa chạm, rồi nhắc lại câu hỏi
+      const fb = $('#fb'), v = L.vocabulary.find((x) => x.id === id);
+      fb.innerHTML = `<div class="fb"><p>${esc(q.explain_wrong[id])}</p></div>`;
+      const box = fb.firstElementChild, on = () => alive() && box.isConnected;
+      await say({ path: v.audio, text: v.word, rate: 1 });
+      await audio.pause(250, on);
+      if (on() && !document.documentElement.classList.contains('speaking') && !$('.won', main)) say({ path: q.audio, text: q.prompt, rate: 1 });
+    } };
   const show = async () => {
     const i = nextQ();
     if (i < 0) return finish();
+    if (play) { dots(list.map((x, k) => (k === i ? 'now' : P.done.includes(x.id) ? 'done' : '')), `Câu ${i + 1} trên ${list.length}`); return round(main, alive, K, list[i]); }
     const q = L.questions[i], pics = await Promise.all(q.options.map((o) => o.image ? imgTag(o.image, '') : '')), hint = q.image ? await imgTag(q.image, '') : '';
     if (!alive()) return;
     dots(L.questions.map((x, k) => (k === i ? 'now' : P.done.includes(x.id) ? 'done' : '')), `Câu ${i + 1} trên ${L.questions.length}`);
@@ -310,26 +357,14 @@ export async function quiz(main, alive) {
     $$('.opt', main).forEach((b) => { b.onclick = async () => {
       if (busy || b.disabled) return;
       busy = true;
-      const choice = b.dataset.id, correct = choice === q.correct;
-      const n = ses.tries[q.id] = (ses.tries[q.id] || 0) + 1;
-      await touch();
-      await db.record('attempts', { id: uid(), session: ses.rec.id, student: state.student, bundle_id: L.bundle_id, question: q.id, choice, correct, try: n, ts: Date.now(), device: ses.rec.device });
+      const choice = b.dataset.id, correct = await record(q, choice);
       const fb = $('#fb');
-      if (!correct) await saveProgress();
       if (correct) {
-        P.done.push(q.id); await saveProgress();
         b.classList.add('right');
         const gap = $('.gap', main), right = q.options.find((o) => o.id === choice);
         if (gap) { gap.innerHTML = glyph(right.tone || right.text); gap.classList.add('full'); }
         $$('.opt', main).forEach((x) => { x.disabled = true; });
-        const lastOne = nextQ() < 0, w = await rewards(), up = w.total > total, run = up ? RUN : w.streak(L.bundle_id);
-        total = w.total; paintStars(w);
-        fb.innerHTML = `<div class="fb ok"><span class="cheer">${animalOf(state.student).svg}</span><p><b>Đúng rồi, bé giỏi quá!</b>${q.explain_right ? ` ${esc(q.explain_right)}` : ''}<span class="run" role="img" aria-label="${run} câu đúng liền">${Array.from({ length: RUN }, (_, k) => `<i class="${k < run ? 'on' : ''}"></i>`).join('')}${up ? '<em>+1 điểm</em>' : ''}</span></p><button class="btn round dark" id="go" aria-label="${lastOne ? 'Hoàn thành' : 'Câu tiếp theo'}">${ICON.next}</button></div>`;
-        const here = $('#go');
-        fireworks(up ? 2 : 1, audio.bang);
-        // Khen trước, rồi đọc lại đáp án. Em bấm sang câu khác thì thôi, không đọc đè.
-        praise().then(() => { if (alive() && here.isConnected && (q.audio_right || q.explain_right)) say({ path: q.audio_right, text: q.explain_right, rate: 1 }); });
-        here.onclick = () => { here.remove(); clearFireworks(); audio.stop(); show(); };
+        await cheer(q);
       } else {
         // Đọc gợi ý, làm mờ hình vừa chọn; em chạm hình khác luôn, không phải bấm thêm nút.
         const text = q.explain_wrong[choice], play = () => say({ path: q.explain_audio?.[choice], text, rate: 1 });
@@ -350,7 +385,7 @@ export async function quiz(main, alive) {
     await db.clearProgress(state.student, L.bundle_id);
     const a = animalOf(state.student);
     if (!alive()) return;
-    dots(L.questions.map(() => 'done'), 'Đã xong bài');
+    dots(list.map(() => 'done'), 'Đã xong bài');
     main.innerHTML = `<section class="done"><div class="pic">${a.svg}</div><h1>${bonus ? `Đủ ${NEED} điểm rồi!` : 'Em học xong rồi!'}</h1>
       <div class="gift">${ICON.star}${bonus && newStar ? ICON.star : ''}</div>
       <p class="won">${bonus ? `Em được ${newStar ? 2 : 1} ngôi sao` : newStar ? 'Em được 1 ngôi sao' : 'Bài này em đã có sao'}</p>

@@ -17,7 +17,7 @@
       "meaning": "Bước 1. Để hai tay dưới nước sạch.",
       "example": "Em làm ướt hai tay.",
       "img": "uot",
-      "image": "images/uot.svg",
+      "image": "images/uot.webp",
       "audio": "audio/uot.mp3",
       "audio_slow": "audio/uot_cham.mp3",
       "audio_example": "audio/uot_cau.mp3",
@@ -30,7 +30,7 @@
       "meaning": "Bước 2. Xoa xà phòng ra hai tay.",
       "example": "Em lấy xà phòng.",
       "img": "xa",
-      "image": "images/xa.svg",
+      "image": "images/xa.webp",
       "audio": "audio/xa.mp3",
       "audio_slow": "audio/xa_cham.mp3",
       "audio_example": "audio/xa_cau.mp3",
@@ -43,7 +43,7 @@
       "meaning": "Bước 3. Chà lòng, mu bàn tay, kẽ ngón và ngón cái.",
       "example": "Em chà tay ít nhất hai mươi giây.",
       "img": "cha",
-      "image": "images/cha.svg",
+      "image": "images/cha.webp",
       "audio": "audio/cha.mp3",
       "audio_slow": "audio/cha_cham.mp3",
       "audio_example": "audio/cha_cau.mp3",
@@ -56,7 +56,7 @@
       "meaning": "Bước 4. Xả hết bọt dưới nước sạch.",
       "example": "Em xả tay cho hết bọt.",
       "img": "xar",
-      "image": "images/xar.svg",
+      "image": "images/xar.webp",
       "audio": "audio/xar.mp3",
       "audio_slow": "audio/xar_cham.mp3",
       "audio_example": "audio/xar_cau.mp3",
@@ -69,7 +69,7 @@
       "meaning": "Bước 5. Lau bằng khăn sạch.",
       "example": "Em lau khô tay bằng khăn sạch.",
       "img": "lau",
-      "image": "images/lau.svg",
+      "image": "images/lau.webp",
       "audio": "audio/lau.mp3",
       "audio_slow": "audio/lau_cham.mp3",
       "audio_example": "audio/lau_cau.mp3",
@@ -87,17 +87,17 @@
         {
           "id": "a",
           "text": "Lau khô",
-          "image": "images/lau.svg"
+          "image": "images/lau.webp"
         },
         {
           "id": "b",
           "text": "Lấy xà phòng",
-          "image": "images/xa.svg"
+          "image": "images/xa.webp"
         },
         {
           "id": "c",
           "text": "Đi ăn",
-          "image": "images/an.svg"
+          "image": "images/an.webp"
         }
       ],
       "correct": "b",
@@ -154,12 +154,12 @@
         {
           "id": "a",
           "text": "Trước khi ăn",
-          "image": "images/an.svg"
+          "image": "images/an.webp"
         },
         {
           "id": "b",
           "text": "Khi tay đã sạch và khô",
-          "image": "images/lau.svg"
+          "image": "images/lau.webp"
         }
       ],
       "correct": "a",
@@ -182,17 +182,17 @@
         {
           "id": "a",
           "text": "Xả sạch",
-          "image": "images/xar.svg"
+          "image": "images/xar.webp"
         },
         {
           "id": "b",
           "text": "Lấy xà phòng",
-          "image": "images/xa.svg"
+          "image": "images/xa.webp"
         },
         {
           "id": "c",
           "text": "Đi ăn",
-          "image": "images/an.svg"
+          "image": "images/an.webp"
         }
       ],
       "correct": "a",
@@ -217,17 +217,17 @@
         {
           "id": "a",
           "text": "Làm ướt tay",
-          "image": "images/uot.svg"
+          "image": "images/uot.webp"
         },
         {
           "id": "b",
           "text": "Lấy xà phòng",
-          "image": "images/xa.svg"
+          "image": "images/xa.webp"
         },
         {
           "id": "c",
           "text": "Lau khô",
-          "image": "images/lau.svg"
+          "image": "images/lau.webp"
         }
       ],
       "correct": "c",

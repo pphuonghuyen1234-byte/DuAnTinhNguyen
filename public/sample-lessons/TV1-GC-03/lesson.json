@@ -8,7 +8,7 @@
   "group": "i, k, h, l, u, ư, ch, kh",
   "lesson_ref": "Tiếng Việt 1, tập một, Bài 11–15",
   "order": 0.11,
-  "cover": "images/ho.svg",
+  "cover": "images/ho.webp",
   "grade": "1",
   "objectives": [
     "Ghép chữ và dấu thành tiếng: lá, hổ, chỉ, khỉ, lọ"
@@ -25,7 +25,7 @@
       ],
       "join": "+",
       "meaning": "Lá cây.",
-      "image": "images/la.svg",
+      "image": "images/la.webp",
       "audio_tron": "audio/t1_tron.mp3",
       "audio": "audio/t1.mp3",
       "audio_slow": "audio/t1_cham.mp3"
@@ -40,7 +40,7 @@
       ],
       "join": "+",
       "meaning": "Con hổ.",
-      "image": "images/ho.svg",
+      "image": "images/ho.webp",
       "audio_tron": "audio/t2_tron.mp3",
       "audio": "audio/t2.mp3",
       "audio_slow": "audio/t2_cham.mp3"
@@ -55,7 +55,7 @@
       ],
       "join": "+",
       "meaning": "Cuộn chỉ.",
-      "image": "images/chi.svg",
+      "image": "images/chi.webp",
       "audio_tron": "audio/t3_tron.mp3",
       "audio": "audio/t3.mp3",
       "audio_slow": "audio/t3_cham.mp3"
@@ -70,7 +70,7 @@
       ],
       "join": "+",
       "meaning": "Con khỉ.",
-      "image": "images/khi.svg",
+      "image": "images/khi.webp",
       "audio_tron": "audio/t4_tron.mp3",
       "audio": "audio/t4.mp3",
       "audio_slow": "audio/t4_cham.mp3"
@@ -85,7 +85,7 @@
       ],
       "join": "+",
       "meaning": "Cái lọ.",
-      "image": "images/lo.svg",
+      "image": "images/lo.webp",
       "audio_tron": "audio/t5_tron.mp3",
       "audio": "audio/t5.mp3",
       "audio_slow": "audio/t5_cham.mp3"
@@ -97,7 +97,7 @@
       "type": "single_choice",
       "prompt": "Em chọn chữ còn thiếu.",
       "label": "hổ",
-      "image": "images/ho.svg",
+      "image": "images/ho.webp",
       "frame": [
         "?",
         "ô",
@@ -131,7 +131,7 @@
       "type": "single_choice",
       "prompt": "Em chọn dấu còn thiếu.",
       "label": "lá",
-      "image": "images/la.svg",
+      "image": "images/la.webp",
       "frame": [
         "l",
         "a",
@@ -167,7 +167,7 @@
       "type": "single_choice",
       "prompt": "Em chọn chữ còn thiếu.",
       "label": "chỉ",
-      "image": "images/chi.svg",
+      "image": "images/chi.webp",
       "frame": [
         "?",
         "i",
@@ -201,7 +201,7 @@
       "type": "single_choice",
       "prompt": "Em chọn chữ còn thiếu.",
       "label": "khỉ",
-      "image": "images/khi.svg",
+      "image": "images/khi.webp",
       "frame": [
         "kh",
         "?",
@@ -235,7 +235,7 @@
       "type": "single_choice",
       "prompt": "Em chọn dấu còn thiếu.",
       "label": "lọ",
-      "image": "images/lo.svg",
+      "image": "images/lo.webp",
       "frame": [
         "l",
         "o",

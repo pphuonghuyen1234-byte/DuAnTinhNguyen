@@ -8,7 +8,7 @@
   "group": "ph, qu, v, x, y",
   "lesson_ref": "Tiếng Việt 1, tập một, Bài 26–30",
   "order": 0.21,
-  "cover": "images/quakhe.svg",
+  "cover": "images/quakhe.webp",
   "grade": "1",
   "objectives": [
     "Ghép hai tiếng thành từ: quả khế, y tá, vở vẽ, quả dừa"
@@ -23,7 +23,7 @@
         "khế"
       ],
       "meaning": "Quả khế chín vàng.",
-      "image": "images/quakhe.svg",
+      "image": "images/quakhe.webp",
       "audio": "audio/w1.mp3",
       "audio_slow": "audio/w1_cham.mp3"
     },
@@ -35,7 +35,7 @@
         "tá"
       ],
       "meaning": "Cô y tá.",
-      "image": "images/yta.svg",
+      "image": "images/yta.webp",
       "audio": "audio/w2.mp3",
       "audio_slow": "audio/w2_cham.mp3"
     },
@@ -47,7 +47,7 @@
         "vẽ"
       ],
       "meaning": "Quyển vở vẽ.",
-      "image": "images/vove.svg",
+      "image": "images/vove.webp",
       "audio": "audio/w3.mp3",
       "audio_slow": "audio/w3_cham.mp3"
     },
@@ -59,7 +59,7 @@
         "dừa"
       ],
       "meaning": "Quả dừa.",
-      "image": "images/quadua.svg",
+      "image": "images/quadua.webp",
       "audio": "audio/w4.mp3",
       "audio_slow": "audio/w4_cham.mp3"
     }
@@ -70,7 +70,7 @@
       "type": "single_choice",
       "prompt": "Em chọn tiếng còn thiếu.",
       "label": "quả khế",
-      "image": "images/quakhe.svg",
+      "image": "images/quakhe.webp",
       "frame": [
         "quả",
         "?"
@@ -109,7 +109,7 @@
       "type": "single_choice",
       "prompt": "Em chọn tiếng còn thiếu.",
       "label": "y tá",
-      "image": "images/yta.svg",
+      "image": "images/yta.webp",
       "frame": [
         "y",
         "?"
@@ -148,7 +148,7 @@
       "type": "single_choice",
       "prompt": "Em chọn tiếng còn thiếu.",
       "label": "vở vẽ",
-      "image": "images/vove.svg",
+      "image": "images/vove.webp",
       "frame": [
         "vở",
         "?"
@@ -187,7 +187,7 @@
       "type": "single_choice",
       "prompt": "Em chọn tiếng còn thiếu.",
       "label": "quả dừa",
-      "image": "images/quadua.svg",
+      "image": "images/quadua.webp",
       "frame": [
         "quả",
         "?"
@@ -226,7 +226,7 @@
       "type": "single_choice",
       "prompt": "Em chọn tiếng còn thiếu.",
       "label": "quả dừa",
-      "image": "images/quadua.svg",
+      "image": "images/quadua.webp",
       "frame": [
         "?",
         "dừa"

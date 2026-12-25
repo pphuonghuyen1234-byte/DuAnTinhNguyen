@@ -8,7 +8,7 @@
   "group": "o, ô, d, đ, ơ",
   "lesson_ref": "Tiếng Việt 1, tập một, Bài 6–10",
   "order": 0.09,
-  "cover": "images/co.svg",
+  "cover": "images/co.webp",
   "grade": "1",
   "objectives": [
     "Ghép hai tiếng thành từ: cờ đỏ, bể cá, ô đỏ, cô bé"
@@ -23,7 +23,7 @@
         "đỏ"
       ],
       "meaning": "Lá cờ màu đỏ.",
-      "image": "images/co.svg",
+      "image": "images/co.webp",
       "audio": "audio/w1.mp3",
       "audio_slow": "audio/w1_cham.mp3"
     },
@@ -35,7 +35,7 @@
         "cá"
       ],
       "meaning": "Bể nuôi cá.",
-      "image": "images/beca.svg",
+      "image": "images/beca.webp",
       "audio": "audio/w2.mp3",
       "audio_slow": "audio/w2_cham.mp3"
     },
@@ -47,7 +47,7 @@
         "đỏ"
       ],
       "meaning": "Cái ô màu đỏ.",
-      "image": "images/odo.svg",
+      "image": "images/odo.webp",
       "audio": "audio/w3.mp3",
       "audio_slow": "audio/w3_cham.mp3"
     },
@@ -59,7 +59,7 @@
         "bé"
       ],
       "meaning": "Một cô bé.",
-      "image": "images/cobe.svg",
+      "image": "images/cobe.webp",
       "audio": "audio/w4.mp3",
       "audio_slow": "audio/w4_cham.mp3"
     }
@@ -70,7 +70,7 @@
       "type": "single_choice",
       "prompt": "Em chọn tiếng còn thiếu.",
       "label": "cờ đỏ",
-      "image": "images/co.svg",
+      "image": "images/co.webp",
       "frame": [
         "cờ",
         "?"
@@ -109,7 +109,7 @@
       "type": "single_choice",
       "prompt": "Em chọn tiếng còn thiếu.",
       "label": "bể cá",
-      "image": "images/beca.svg",
+      "image": "images/beca.webp",
       "frame": [
         "bể",
         "?"
@@ -148,7 +148,7 @@
       "type": "single_choice",
       "prompt": "Em chọn tiếng còn thiếu.",
       "label": "ô đỏ",
-      "image": "images/odo.svg",
+      "image": "images/odo.webp",
       "frame": [
         "?",
         "đỏ"
@@ -187,7 +187,7 @@
       "type": "single_choice",
       "prompt": "Em chọn tiếng còn thiếu.",
       "label": "cô bé",
-      "image": "images/cobe.svg",
+      "image": "images/cobe.webp",
       "frame": [
         "cô",
         "?"
@@ -226,7 +226,7 @@
       "type": "single_choice",
       "prompt": "Em chọn tiếng còn thiếu.",
       "label": "bể cá",
-      "image": "images/beca.svg",
+      "image": "images/beca.webp",
       "frame": [
         "?",
         "cá"

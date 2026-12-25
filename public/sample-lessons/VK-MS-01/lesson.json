@@ -1,0 +1,683 @@
+{
+  "schema_version": "1.0",
+  "bundle_id": "VK-MS-01",
+  "subject_id": "vui-kham-pha",
+  "subject": "Vui khám phá",
+  "kind": "game",
+  "game": "bong",
+  "play": "Nổ bóng bay",
+  "guide": "Chạm vào quả bóng để nghe",
+  "rounds": 6,
+  "title": "Màu sắc",
+  "order": 1,
+  "cover": "images/mau-vang.webp",
+  "grade": "1-2",
+  "objectives": [
+    "Nhận ra và gọi tên 10 màu"
+  ],
+  "estimated_minutes": 5,
+  "vocabulary": [
+    {
+      "id": "mau-ddo",
+      "word": "màu đỏ",
+      "meaning": "màu đỏ",
+      "image": "images/mau-ddo.webp",
+      "audio": "audio/mau-ddo.mp3"
+    },
+    {
+      "id": "mau-cam",
+      "word": "màu cam",
+      "meaning": "màu cam",
+      "image": "images/mau-cam.webp",
+      "audio": "audio/mau-cam.mp3"
+    },
+    {
+      "id": "mau-vang",
+      "word": "màu vàng",
+      "meaning": "màu vàng",
+      "image": "images/mau-vang.webp",
+      "audio": "audio/mau-vang.mp3"
+    },
+    {
+      "id": "mau-xanh-la",
+      "word": "màu xanh lá",
+      "meaning": "màu xanh lá",
+      "image": "images/mau-xanh-la.webp",
+      "audio": "audio/mau-xanh-la.mp3"
+    },
+    {
+      "id": "mau-xanh-duwowng",
+      "word": "màu xanh dương",
+      "meaning": "màu xanh dương",
+      "image": "images/mau-xanh-duwowng.webp",
+      "audio": "audio/mau-xanh-duwowng.mp3"
+    },
+    {
+      "id": "mau-tim",
+      "word": "màu tím",
+      "meaning": "màu tím",
+      "image": "images/mau-tim.webp",
+      "audio": "audio/mau-tim.mp3"
+    },
+    {
+      "id": "mau-hong",
+      "word": "màu hồng",
+      "meaning": "màu hồng",
+      "image": "images/mau-hong.webp",
+      "audio": "audio/mau-hong.mp3"
+    },
+    {
+      "id": "mau-nau",
+      "word": "màu nâu",
+      "meaning": "màu nâu",
+      "image": "images/mau-nau.webp",
+      "audio": "audio/mau-nau.mp3"
+    },
+    {
+      "id": "mau-dden",
+      "word": "màu đen",
+      "meaning": "màu đen",
+      "image": "images/mau-dden.webp",
+      "audio": "audio/mau-dden.mp3"
+    },
+    {
+      "id": "mau-trawng",
+      "word": "màu trắng",
+      "meaning": "màu trắng",
+      "image": "images/mau-trawng.webp",
+      "audio": "audio/mau-trawng.mp3"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q-mau-ddo",
+      "prompt": "Em tìm màu đỏ nhé!",
+      "options": [
+        {
+          "id": "mau-ddo",
+          "text": "màu đỏ"
+        },
+        {
+          "id": "mau-cam",
+          "text": "màu cam"
+        },
+        {
+          "id": "mau-vang",
+          "text": "màu vàng"
+        },
+        {
+          "id": "mau-xanh-la",
+          "text": "màu xanh lá"
+        },
+        {
+          "id": "mau-xanh-duwowng",
+          "text": "màu xanh dương"
+        },
+        {
+          "id": "mau-tim",
+          "text": "màu tím"
+        },
+        {
+          "id": "mau-hong",
+          "text": "màu hồng"
+        },
+        {
+          "id": "mau-nau",
+          "text": "màu nâu"
+        },
+        {
+          "id": "mau-dden",
+          "text": "màu đen"
+        },
+        {
+          "id": "mau-trawng",
+          "text": "màu trắng"
+        }
+      ],
+      "correct": "mau-ddo",
+      "explain_wrong": {
+        "mau-cam": "Đây là màu cam. Em tìm màu đỏ nhé!",
+        "mau-vang": "Đây là màu vàng. Em tìm màu đỏ nhé!",
+        "mau-xanh-la": "Đây là màu xanh lá. Em tìm màu đỏ nhé!",
+        "mau-xanh-duwowng": "Đây là màu xanh dương. Em tìm màu đỏ nhé!",
+        "mau-tim": "Đây là màu tím. Em tìm màu đỏ nhé!",
+        "mau-hong": "Đây là màu hồng. Em tìm màu đỏ nhé!",
+        "mau-nau": "Đây là màu nâu. Em tìm màu đỏ nhé!",
+        "mau-dden": "Đây là màu đen. Em tìm màu đỏ nhé!",
+        "mau-trawng": "Đây là màu trắng. Em tìm màu đỏ nhé!"
+      },
+      "audio": "audio/mau-ddo_hoi.mp3"
+    },
+    {
+      "id": "q-mau-cam",
+      "prompt": "Em tìm màu cam nhé!",
+      "options": [
+        {
+          "id": "mau-ddo",
+          "text": "màu đỏ"
+        },
+        {
+          "id": "mau-cam",
+          "text": "màu cam"
+        },
+        {
+          "id": "mau-vang",
+          "text": "màu vàng"
+        },
+        {
+          "id": "mau-xanh-la",
+          "text": "màu xanh lá"
+        },
+        {
+          "id": "mau-xanh-duwowng",
+          "text": "màu xanh dương"
+        },
+        {
+          "id": "mau-tim",
+          "text": "màu tím"
+        },
+        {
+          "id": "mau-hong",
+          "text": "màu hồng"
+        },
+        {
+          "id": "mau-nau",
+          "text": "màu nâu"
+        },
+        {
+          "id": "mau-dden",
+          "text": "màu đen"
+        },
+        {
+          "id": "mau-trawng",
+          "text": "màu trắng"
+        }
+      ],
+      "correct": "mau-cam",
+      "explain_wrong": {
+        "mau-ddo": "Đây là màu đỏ. Em tìm màu cam nhé!",
+        "mau-vang": "Đây là màu vàng. Em tìm màu cam nhé!",
+        "mau-xanh-la": "Đây là màu xanh lá. Em tìm màu cam nhé!",
+        "mau-xanh-duwowng": "Đây là màu xanh dương. Em tìm màu cam nhé!",
+        "mau-tim": "Đây là màu tím. Em tìm màu cam nhé!",
+        "mau-hong": "Đây là màu hồng. Em tìm màu cam nhé!",
+        "mau-nau": "Đây là màu nâu. Em tìm màu cam nhé!",
+        "mau-dden": "Đây là màu đen. Em tìm màu cam nhé!",
+        "mau-trawng": "Đây là màu trắng. Em tìm màu cam nhé!"
+      },
+      "audio": "audio/mau-cam_hoi.mp3"
+    },
+    {
+      "id": "q-mau-vang",
+      "prompt": "Em tìm màu vàng nhé!",
+      "options": [
+        {
+          "id": "mau-ddo",
+          "text": "màu đỏ"
+        },
+        {
+          "id": "mau-cam",
+          "text": "màu cam"
+        },
+        {
+          "id": "mau-vang",
+          "text": "màu vàng"
+        },
+        {
+          "id": "mau-xanh-la",
+          "text": "màu xanh lá"
+        },
+        {
+          "id": "mau-xanh-duwowng",
+          "text": "màu xanh dương"
+        },
+        {
+          "id": "mau-tim",
+          "text": "màu tím"
+        },
+        {
+          "id": "mau-hong",
+          "text": "màu hồng"
+        },
+        {
+          "id": "mau-nau",
+          "text": "màu nâu"
+        },
+        {
+          "id": "mau-dden",
+          "text": "màu đen"
+        },
+        {
+          "id": "mau-trawng",
+          "text": "màu trắng"
+        }
+      ],
+      "correct": "mau-vang",
+      "explain_wrong": {
+        "mau-ddo": "Đây là màu đỏ. Em tìm màu vàng nhé!",
+        "mau-cam": "Đây là màu cam. Em tìm màu vàng nhé!",
+        "mau-xanh-la": "Đây là màu xanh lá. Em tìm màu vàng nhé!",
+        "mau-xanh-duwowng": "Đây là màu xanh dương. Em tìm màu vàng nhé!",
+        "mau-tim": "Đây là màu tím. Em tìm màu vàng nhé!",
+        "mau-hong": "Đây là màu hồng. Em tìm màu vàng nhé!",
+        "mau-nau": "Đây là màu nâu. Em tìm màu vàng nhé!",
+        "mau-dden": "Đây là màu đen. Em tìm màu vàng nhé!",
+        "mau-trawng": "Đây là màu trắng. Em tìm màu vàng nhé!"
+      },
+      "audio": "audio/mau-vang_hoi.mp3"
+    },
+    {
+      "id": "q-mau-xanh-la",
+      "prompt": "Em tìm màu xanh lá nhé!",
+      "options": [
+        {
+          "id": "mau-ddo",
+          "text": "màu đỏ"
+        },
+        {
+          "id": "mau-cam",
+          "text": "màu cam"
+        },
+        {
+          "id": "mau-vang",
+          "text": "màu vàng"
+        },
+        {
+          "id": "mau-xanh-la",
+          "text": "màu xanh lá"
+        },
+        {
+          "id": "mau-xanh-duwowng",
+          "text": "màu xanh dương"
+        },
+        {
+          "id": "mau-tim",
+          "text": "màu tím"
+        },
+        {
+          "id": "mau-hong",
+          "text": "màu hồng"
+        },
+        {
+          "id": "mau-nau",
+          "text": "màu nâu"
+        },
+        {
+          "id": "mau-dden",
+          "text": "màu đen"
+        },
+        {
+          "id": "mau-trawng",
+          "text": "màu trắng"
+        }
+      ],
+      "correct": "mau-xanh-la",
+      "explain_wrong": {
+        "mau-ddo": "Đây là màu đỏ. Em tìm màu xanh lá nhé!",
+        "mau-cam": "Đây là màu cam. Em tìm màu xanh lá nhé!",
+        "mau-vang": "Đây là màu vàng. Em tìm màu xanh lá nhé!",
+        "mau-xanh-duwowng": "Đây là màu xanh dương. Em tìm màu xanh lá nhé!",
+        "mau-tim": "Đây là màu tím. Em tìm màu xanh lá nhé!",
+        "mau-hong": "Đây là màu hồng. Em tìm màu xanh lá nhé!",
+        "mau-nau": "Đây là màu nâu. Em tìm màu xanh lá nhé!",
+        "mau-dden": "Đây là màu đen. Em tìm màu xanh lá nhé!",
+        "mau-trawng": "Đây là màu trắng. Em tìm màu xanh lá nhé!"
+      },
+      "audio": "audio/mau-xanh-la_hoi.mp3"
+    },
+    {
+      "id": "q-mau-xanh-duwowng",
+      "prompt": "Em tìm màu xanh dương nhé!",
+      "options": [
+        {
+          "id": "mau-ddo",
+          "text": "màu đỏ"
+        },
+        {
+          "id": "mau-cam",
+          "text": "màu cam"
+        },
+        {
+          "id": "mau-vang",
+          "text": "màu vàng"
+        },
+        {
+          "id": "mau-xanh-la",
+          "text": "màu xanh lá"
+        },
+        {
+          "id": "mau-xanh-duwowng",
+          "text": "màu xanh dương"
+        },
+        {
+          "id": "mau-tim",
+          "text": "màu tím"
+        },
+        {
+          "id": "mau-hong",
+          "text": "màu hồng"
+        },
+        {
+          "id": "mau-nau",
+          "text": "màu nâu"
+        },
+        {
+          "id": "mau-dden",
+          "text": "màu đen"
+        },
+        {
+          "id": "mau-trawng",
+          "text": "màu trắng"
+        }
+      ],
+      "correct": "mau-xanh-duwowng",
+      "explain_wrong": {
+        "mau-ddo": "Đây là màu đỏ. Em tìm màu xanh dương nhé!",
+        "mau-cam": "Đây là màu cam. Em tìm màu xanh dương nhé!",
+        "mau-vang": "Đây là màu vàng. Em tìm màu xanh dương nhé!",
+        "mau-xanh-la": "Đây là màu xanh lá. Em tìm màu xanh dương nhé!",
+        "mau-tim": "Đây là màu tím. Em tìm màu xanh dương nhé!",
+        "mau-hong": "Đây là màu hồng. Em tìm màu xanh dương nhé!",
+        "mau-nau": "Đây là màu nâu. Em tìm màu xanh dương nhé!",
+        "mau-dden": "Đây là màu đen. Em tìm màu xanh dương nhé!",
+        "mau-trawng": "Đây là màu trắng. Em tìm màu xanh dương nhé!"
+      },
+      "audio": "audio/mau-xanh-duwowng_hoi.mp3"
+    },
+    {
+      "id": "q-mau-tim",
+      "prompt": "Em tìm màu tím nhé!",
+      "options": [
+        {
+          "id": "mau-ddo",
+          "text": "màu đỏ"
+        },
+        {
+          "id": "mau-cam",
+          "text": "màu cam"
+        },
+        {
+          "id": "mau-vang",
+          "text": "màu vàng"
+        },
+        {
+          "id": "mau-xanh-la",
+          "text": "màu xanh lá"
+        },
+        {
+          "id": "mau-xanh-duwowng",
+          "text": "màu xanh dương"
+        },
+        {
+          "id": "mau-tim",
+          "text": "màu tím"
+        },
+        {
+          "id": "mau-hong",
+          "text": "màu hồng"
+        },
+        {
+          "id": "mau-nau",
+          "text": "màu nâu"
+        },
+        {
+          "id": "mau-dden",
+          "text": "màu đen"
+        },
+        {
+          "id": "mau-trawng",
+          "text": "màu trắng"
+        }
+      ],
+      "correct": "mau-tim",
+      "explain_wrong": {
+        "mau-ddo": "Đây là màu đỏ. Em tìm màu tím nhé!",
+        "mau-cam": "Đây là màu cam. Em tìm màu tím nhé!",
+        "mau-vang": "Đây là màu vàng. Em tìm màu tím nhé!",
+        "mau-xanh-la": "Đây là màu xanh lá. Em tìm màu tím nhé!",
+        "mau-xanh-duwowng": "Đây là màu xanh dương. Em tìm màu tím nhé!",
+        "mau-hong": "Đây là màu hồng. Em tìm màu tím nhé!",
+        "mau-nau": "Đây là màu nâu. Em tìm màu tím nhé!",
+        "mau-dden": "Đây là màu đen. Em tìm màu tím nhé!",
+        "mau-trawng": "Đây là màu trắng. Em tìm màu tím nhé!"
+      },
+      "audio": "audio/mau-tim_hoi.mp3"
+    },
+    {
+      "id": "q-mau-hong",
+      "prompt": "Em tìm màu hồng nhé!",
+      "options": [
+        {
+          "id": "mau-ddo",
+          "text": "màu đỏ"
+        },
+        {
+          "id": "mau-cam",
+          "text": "màu cam"
+        },
+        {
+          "id": "mau-vang",
+          "text": "màu vàng"
+        },
+        {
+          "id": "mau-xanh-la",
+          "text": "màu xanh lá"
+        },
+        {
+          "id": "mau-xanh-duwowng",
+          "text": "màu xanh dương"
+        },
+        {
+          "id": "mau-tim",
+          "text": "màu tím"
+        },
+        {
+          "id": "mau-hong",
+          "text": "màu hồng"
+        },
+        {
+          "id": "mau-nau",
+          "text": "màu nâu"
+        },
+        {
+          "id": "mau-dden",
+          "text": "màu đen"
+        },
+        {
+          "id": "mau-trawng",
+          "text": "màu trắng"
+        }
+      ],
+      "correct": "mau-hong",
+      "explain_wrong": {
+        "mau-ddo": "Đây là màu đỏ. Em tìm màu hồng nhé!",
+        "mau-cam": "Đây là màu cam. Em tìm màu hồng nhé!",
+        "mau-vang": "Đây là màu vàng. Em tìm màu hồng nhé!",
+        "mau-xanh-la": "Đây là màu xanh lá. Em tìm màu hồng nhé!",
+        "mau-xanh-duwowng": "Đây là màu xanh dương. Em tìm màu hồng nhé!",
+        "mau-tim": "Đây là màu tím. Em tìm màu hồng nhé!",
+        "mau-nau": "Đây là màu nâu. Em tìm màu hồng nhé!",
+        "mau-dden": "Đây là màu đen. Em tìm màu hồng nhé!",
+        "mau-trawng": "Đây là màu trắng. Em tìm màu hồng nhé!"
+      },
+      "audio": "audio/mau-hong_hoi.mp3"
+    },
+    {
+      "id": "q-mau-nau",
+      "prompt": "Em tìm màu nâu nhé!",
+      "options": [
+        {
+          "id": "mau-ddo",
+          "text": "màu đỏ"
+        },
+        {
+          "id": "mau-cam",
+          "text": "màu cam"
+        },
+        {
+          "id": "mau-vang",
+          "text": "màu vàng"
+        },
+        {
+          "id": "mau-xanh-la",
+          "text": "màu xanh lá"
+        },
+        {
+          "id": "mau-xanh-duwowng",
+          "text": "màu xanh dương"
+        },
+        {
+          "id": "mau-tim",
+          "text": "màu tím"
+        },
+        {
+          "id": "mau-hong",
+          "text": "màu hồng"
+        },
+        {
+          "id": "mau-nau",
+          "text": "màu nâu"
+        },
+        {
+          "id": "mau-dden",
+          "text": "màu đen"
+        },
+        {
+          "id": "mau-trawng",
+          "text": "màu trắng"
+        }
+      ],
+      "correct": "mau-nau",
+      "explain_wrong": {
+        "mau-ddo": "Đây là màu đỏ. Em tìm màu nâu nhé!",
+        "mau-cam": "Đây là màu cam. Em tìm màu nâu nhé!",
+        "mau-vang": "Đây là màu vàng. Em tìm màu nâu nhé!",
+        "mau-xanh-la": "Đây là màu xanh lá. Em tìm màu nâu nhé!",
+        "mau-xanh-duwowng": "Đây là màu xanh dương. Em tìm màu nâu nhé!",
+        "mau-tim": "Đây là màu tím. Em tìm màu nâu nhé!",
+        "mau-hong": "Đây là màu hồng. Em tìm màu nâu nhé!",
+        "mau-dden": "Đây là màu đen. Em tìm màu nâu nhé!",
+        "mau-trawng": "Đây là màu trắng. Em tìm màu nâu nhé!"
+      },
+      "audio": "audio/mau-nau_hoi.mp3"
+    },
+    {
+      "id": "q-mau-dden",
+      "prompt": "Em tìm màu đen nhé!",
+      "options": [
+        {
+          "id": "mau-ddo",
+          "text": "màu đỏ"
+        },
+        {
+          "id": "mau-cam",
+          "text": "màu cam"
+        },
+        {
+          "id": "mau-vang",
+          "text": "màu vàng"
+        },
+        {
+          "id": "mau-xanh-la",
+          "text": "màu xanh lá"
+        },
+        {
+          "id": "mau-xanh-duwowng",
+          "text": "màu xanh dương"
+        },
+        {
+          "id": "mau-tim",
+          "text": "màu tím"
+        },
+        {
+          "id": "mau-hong",
+          "text": "màu hồng"
+        },
+        {
+          "id": "mau-nau",
+          "text": "màu nâu"
+        },
+        {
+          "id": "mau-dden",
+          "text": "màu đen"
+        },
+        {
+          "id": "mau-trawng",
+          "text": "màu trắng"
+        }
+      ],
+      "correct": "mau-dden",
+      "explain_wrong": {
+        "mau-ddo": "Đây là màu đỏ. Em tìm màu đen nhé!",
+        "mau-cam": "Đây là màu cam. Em tìm màu đen nhé!",
+        "mau-vang": "Đây là màu vàng. Em tìm màu đen nhé!",
+        "mau-xanh-la": "Đây là màu xanh lá. Em tìm màu đen nhé!",
+        "mau-xanh-duwowng": "Đây là màu xanh dương. Em tìm màu đen nhé!",
+        "mau-tim": "Đây là màu tím. Em tìm màu đen nhé!",
+        "mau-hong": "Đây là màu hồng. Em tìm màu đen nhé!",
+        "mau-nau": "Đây là màu nâu. Em tìm màu đen nhé!",
+        "mau-trawng": "Đây là màu trắng. Em tìm màu đen nhé!"
+      },
+      "audio": "audio/mau-dden_hoi.mp3"
+    },
+    {
+      "id": "q-mau-trawng",
+      "prompt": "Em tìm màu trắng nhé!",
+      "options": [
+        {
+          "id": "mau-ddo",
+          "text": "màu đỏ"
+        },
+        {
+          "id": "mau-cam",
+          "text": "màu cam"
+        },
+        {
+          "id": "mau-vang",
+          "text": "màu vàng"
+        },
+        {
+          "id": "mau-xanh-la",
+          "text": "màu xanh lá"
+        },
+        {
+          "id": "mau-xanh-duwowng",
+          "text": "màu xanh dương"
+        },
+        {
+          "id": "mau-tim",
+          "text": "màu tím"
+        },
+        {
+          "id": "mau-hong",
+          "text": "màu hồng"
+        },
+        {
+          "id": "mau-nau",
+          "text": "màu nâu"
+        },
+        {
+          "id": "mau-dden",
+          "text": "màu đen"
+        },
+        {
+          "id": "mau-trawng",
+          "text": "màu trắng"
+        }
+      ],
+      "correct": "mau-trawng",
+      "explain_wrong": {
+        "mau-ddo": "Đây là màu đỏ. Em tìm màu trắng nhé!",
+        "mau-cam": "Đây là màu cam. Em tìm màu trắng nhé!",
+        "mau-vang": "Đây là màu vàng. Em tìm màu trắng nhé!",
+        "mau-xanh-la": "Đây là màu xanh lá. Em tìm màu trắng nhé!",
+        "mau-xanh-duwowng": "Đây là màu xanh dương. Em tìm màu trắng nhé!",
+        "mau-tim": "Đây là màu tím. Em tìm màu trắng nhé!",
+        "mau-hong": "Đây là màu hồng. Em tìm màu trắng nhé!",
+        "mau-nau": "Đây là màu nâu. Em tìm màu trắng nhé!",
+        "mau-dden": "Đây là màu đen. Em tìm màu trắng nhé!"
+      },
+      "audio": "audio/mau-trawng_hoi.mp3"
+    }
+  ]
+}

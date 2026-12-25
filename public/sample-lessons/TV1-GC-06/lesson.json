@@ -8,7 +8,7 @@
   "group": "ph, qu, v, x, y",
   "lesson_ref": "Tiếng Việt 1, tập một, Bài 26–30",
   "order": 0.2,
-  "cover": "images/qua.svg",
+  "cover": "images/qua.webp",
   "grade": "1",
   "objectives": [
     "Ghép chữ và dấu thành tiếng: phở, quà, vở, xe, vé"
@@ -25,7 +25,7 @@
       ],
       "join": "+",
       "meaning": "Bát phở.",
-      "image": "images/pho.svg",
+      "image": "images/pho.webp",
       "audio_tron": "audio/t1_tron.mp3",
       "audio": "audio/t1.mp3",
       "audio_slow": "audio/t1_cham.mp3"
@@ -40,7 +40,7 @@
       ],
       "join": "+",
       "meaning": "Gói quà.",
-      "image": "images/qua.svg",
+      "image": "images/qua.webp",
       "audio_tron": "audio/t2_tron.mp3",
       "audio": "audio/t2.mp3",
       "audio_slow": "audio/t2_cham.mp3"
@@ -55,7 +55,7 @@
       ],
       "join": "+",
       "meaning": "Quyển vở.",
-      "image": "images/vo.svg",
+      "image": "images/vo.webp",
       "audio_tron": "audio/t3_tron.mp3",
       "audio": "audio/t3.mp3",
       "audio_slow": "audio/t3_cham.mp3"
@@ -69,7 +69,7 @@
       ],
       "join": "+",
       "meaning": "Xe đạp.",
-      "image": "images/xe.svg",
+      "image": "images/xe.webp",
       "audio_tron": "audio/t4_tron.mp3",
       "audio": "audio/t4.mp3",
       "audio_slow": "audio/t4_cham.mp3"
@@ -84,7 +84,7 @@
       ],
       "join": "+",
       "meaning": "Tấm vé.",
-      "image": "images/ve.svg",
+      "image": "images/ve.webp",
       "audio_tron": "audio/t5_tron.mp3",
       "audio": "audio/t5.mp3",
       "audio_slow": "audio/t5_cham.mp3"
@@ -96,7 +96,7 @@
       "type": "single_choice",
       "prompt": "Em chọn chữ còn thiếu.",
       "label": "xe",
-      "image": "images/xe.svg",
+      "image": "images/xe.webp",
       "frame": [
         "?",
         "e"
@@ -129,7 +129,7 @@
       "type": "single_choice",
       "prompt": "Em chọn chữ còn thiếu.",
       "label": "vở",
-      "image": "images/vo.svg",
+      "image": "images/vo.webp",
       "frame": [
         "?",
         "ơ",
@@ -163,7 +163,7 @@
       "type": "single_choice",
       "prompt": "Em chọn dấu còn thiếu.",
       "label": "quà",
-      "image": "images/qua.svg",
+      "image": "images/qua.webp",
       "frame": [
         "qu",
         "a",
@@ -199,7 +199,7 @@
       "type": "single_choice",
       "prompt": "Em chọn dấu còn thiếu.",
       "label": "vé",
-      "image": "images/ve.svg",
+      "image": "images/ve.webp",
       "frame": [
         "v",
         "e",
@@ -235,7 +235,7 @@
       "type": "single_choice",
       "prompt": "Em chọn chữ còn thiếu.",
       "label": "phở",
-      "image": "images/pho.svg",
+      "image": "images/pho.webp",
       "frame": [
         "?",
         "ơ",

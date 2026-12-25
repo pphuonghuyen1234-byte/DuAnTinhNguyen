@@ -34,7 +34,7 @@ test('bài mẫu hợp lệ', async () => {
 });
 test('E01 thiếu manifest', async () => { const e = await sample(); e.delete('manifest.json'); await rejects(e, 'E01'); });
 test('E02 sai sha256', async () => { const e = await sample(); const a = e.get('audio/bo.mp3').slice(); a[50] ^= 1; e.set('audio/bo.mp3', a); await rejects(e, 'E02'); });
-test('E03 thiếu file', async () => { const e = await sample(); e.delete('images/me.svg'); await rejects(e, 'E03'); });
+test('E03 thiếu file', async () => { const e = await sample(); e.delete('images/me.webp'); await rejects(e, 'E03'); });
 test('E03 bài dùng tệp không có trong manifest', async () => { const e = await sample(); editLesson(e, (l) => { l.vocabulary[0].audio = 'audio/la.mp3'; }); await rejects(e, 'E03'); });
 test('E04 thiếu lời giải thích cho đáp án sai', async () => { const e = await sample(); editLesson(e, (l) => { delete l.questions[0].explain_wrong.a; }); await rejects(e, 'E04'); });
 test('E04 đáp án đúng không tồn tại', async () => { const e = await sample(); editLesson(e, (l) => { l.questions[0].correct = 'z'; }); await rejects(e, 'E04'); });
@@ -46,7 +46,7 @@ test('đóng ZIP rồi mở lại được, có thư mục bọc ngoài', async 
 });
 test('E07 không phải ZIP', async () => { await assert.rejects(readZip(new Uint8Array([1, 2, 3]), 3), (x) => x.code === 'E07'); });
 test('so sánh phiên bản theo số', () => { assert.ok(cmpVersion('1.10.0', '1.9.0') > 0); assert.equal(cmpVersion('1.0.0', '1.0.0'), 0); });
-test('cả bốn bài mẫu hợp lệ, đủ bốn môn', async () => {
+test('mọi bài mẫu hợp lệ, đủ bốn môn và Vui khám phá', async () => {
   const root = new URL('../public/sample-lessons/', import.meta.url), subjects = new Set();
   for (const { id } of JSON.parse(await readFile(new URL('index.json', root), 'utf8'))) {
     const d = new URL(id + '/', root), raw = new Uint8Array(await readFile(new URL('manifest.json', d))), e = new Map([['manifest.json', raw]]);
@@ -55,5 +55,5 @@ test('cả bốn bài mẫu hợp lệ, đủ bốn môn', async () => {
     subjects.add(b.lesson.subject_id);
     assert.ok(!b.warnings.some((w) => w.startsWith('E05')), id);
   }
-  assert.deepEqual([...subjects].sort(), ['ky-nang-song', 'tieng-anh', 'tieng-viet', 'toan']);
+  assert.deepEqual([...subjects].sort(), ['ky-nang-song', 'tieng-anh', 'tieng-viet', 'toan', 'vui-kham-pha']);
 });

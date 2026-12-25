@@ -17,7 +17,7 @@
       "meaning": "Hai cộng một bằng ba.",
       "example": "Có 2 quả, thêm 1 quả, được 3 quả.",
       "img": "c21",
-      "image": "images/c21.svg",
+      "image": "images/c21.webp",
       "audio": "audio/c21.mp3",
       "audio_slow": "audio/c21_cham.mp3",
       "audio_example": "audio/c21_cau.mp3",
@@ -30,7 +30,7 @@
       "meaning": "Ba cộng hai bằng năm.",
       "example": "Có 3 quả, thêm 2 quả, được 5 quả.",
       "img": "c32",
-      "image": "images/c32.svg",
+      "image": "images/c32.webp",
       "audio": "audio/c32.mp3",
       "audio_slow": "audio/c32_cham.mp3",
       "audio_example": "audio/c32_cau.mp3",
@@ -43,7 +43,7 @@
       "meaning": "Bốn cộng hai bằng sáu.",
       "example": "Có 4 quả, thêm 2 quả, được 6 quả.",
       "img": "c42",
-      "image": "images/c42.svg",
+      "image": "images/c42.webp",
       "audio": "audio/c42.mp3",
       "audio_slow": "audio/c42_cham.mp3",
       "audio_example": "audio/c42_cau.mp3",
@@ -56,7 +56,7 @@
       "meaning": "Bốn cộng ba bằng bảy.",
       "example": "Có 4 quả, thêm 3 quả, được 7 quả.",
       "img": "c43",
-      "image": "images/c43.svg",
+      "image": "images/c43.webp",
       "audio": "audio/c43.mp3",
       "audio_slow": "audio/c43_cham.mp3",
       "audio_example": "audio/c43_cau.mp3",
@@ -69,7 +69,7 @@
       "meaning": "Năm cộng ba bằng tám.",
       "example": "Có 5 quả, thêm 3 quả, được 8 quả.",
       "img": "c53",
-      "image": "images/c53.svg",
+      "image": "images/c53.webp",
       "audio": "audio/c53.mp3",
       "audio_slow": "audio/c53_cham.mp3",
       "audio_example": "audio/c53_cau.mp3",
@@ -82,7 +82,7 @@
       "meaning": "Sáu cộng bốn bằng mười.",
       "example": "Có 6 quả, thêm 4 quả, được 10 quả.",
       "img": "c64",
-      "image": "images/c64.svg",
+      "image": "images/c64.webp",
       "audio": "audio/c64.mp3",
       "audio_slow": "audio/c64_cham.mp3",
       "audio_example": "audio/c64_cau.mp3",
@@ -95,7 +95,7 @@
       "id": "q1",
       "type": "single_choice",
       "prompt": "3 + 2 = ?",
-      "image": "images/c32.svg",
+      "image": "images/c32.webp",
       "audio": "audio/q1.mp3",
       "options": [
         {
@@ -128,7 +128,7 @@
       "id": "q2",
       "type": "single_choice",
       "prompt": "4 + 3 = ?",
-      "image": "images/c43.svg",
+      "image": "images/c43.webp",
       "audio": "audio/q2.mp3",
       "options": [
         {
@@ -161,7 +161,7 @@
       "id": "q3",
       "type": "single_choice",
       "prompt": "6 + 4 = ?",
-      "image": "images/c64.svg",
+      "image": "images/c64.webp",
       "audio": "audio/q3.mp3",
       "options": [
         {
@@ -194,7 +194,7 @@
       "id": "q4",
       "type": "single_choice",
       "prompt": "4 + 2 = ?",
-      "image": "images/c42.svg",
+      "image": "images/c42.webp",
       "audio": "audio/q4.mp3",
       "options": [
         {
@@ -227,7 +227,7 @@
       "id": "q5",
       "type": "single_choice",
       "prompt": "5 + 3 = ?",
-      "image": "images/c53.svg",
+      "image": "images/c53.webp",
       "audio": "audio/q5.mp3",
       "options": [
         {

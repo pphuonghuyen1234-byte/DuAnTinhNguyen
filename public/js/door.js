@@ -14,8 +14,8 @@ export const topline = (to, extra = '') => `<div class="topline"><a class="bic" 
 /* ---------- Hai ô lớn ---------- */
 export async function door(main) {
   main.innerHTML = `<section class="door"><h1>Em là ai?</h1><div class="squares">
-      <a class="square kidsq" href="#/hoc-sinh"><img src="img/hoc-sinh.svg" alt="" width="240" height="170"><b>Học sinh</b></a>
-      <a class="square teachsq" href="#/giao-vien"><img src="img/giao-vien.svg" alt="" width="240" height="170"><b>Giáo viên</b></a></div>
+      <a class="square kidsq" href="#/hoc-sinh"><img src="assets/illustrations/trang-dau/hoc-sinh.webp" alt="" width="717" height="655"><b>Học sinh</b></a>
+      <a class="square teachsq" href="#/giao-vien"><img src="assets/illustrations/trang-dau/giao-vien.webp" alt="" width="726" height="658"><b>Giáo viên</b></a></div>
     <nav class="foot"><a href="#/gioi-thieu">Về Bản Sáng</a></nav></section>`;
 }
 

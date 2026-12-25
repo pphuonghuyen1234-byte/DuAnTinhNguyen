@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "bundle_id": "KN12-RT-01",
-  "bundle_version": "1.5.0",
+  "bundle_version": "1.6.0",
   "created_at": "2026-12-22",
   "title": "Rửa tay sạch",
   "subject": "Kĩ năng sống",
@@ -214,46 +214,46 @@
       "sha256": "760b47d579f767c63e42244a45f8d5d69bf7d922d833e9569084e9fba007dbcd"
     },
     {
-      "path": "images/an.svg",
+      "path": "images/an.webp",
       "type": "image",
-      "size_bytes": 480,
-      "sha256": "57a90d93cf8f119b77e54778bab1e1025697f3653262abdccfc9243bc0e15e8d"
+      "size_bytes": 6796,
+      "sha256": "28f504ef19ebade27b70266402ae14f13a2d758d83d987bb91a248a9b2ba3e76"
     },
     {
-      "path": "images/cha.svg",
+      "path": "images/cha.webp",
       "type": "image",
-      "size_bytes": 1709,
-      "sha256": "077ab1c8acbe5b44902f119de7da6152c79ac56fce27c42acc17170d115e074b"
+      "size_bytes": 10362,
+      "sha256": "9651d960412ba7235a4e23228682cf989a66f3868999bba663900bff7e3c8442"
     },
     {
-      "path": "images/lau.svg",
+      "path": "images/lau.webp",
       "type": "image",
-      "size_bytes": 696,
-      "sha256": "17a175be7b52079229b128e635ccc0e9cf3a99d5adf98f816f4f3d096e731578"
+      "size_bytes": 7980,
+      "sha256": "a434b521e5e4b86ccf96bf6680be8ec2ae2ef23a80cd9f6b193a0968f894b895"
     },
     {
-      "path": "images/uot.svg",
+      "path": "images/uot.webp",
       "type": "image",
-      "size_bytes": 935,
-      "sha256": "37a425a585a2c60ef75b74b0f69f44763e1b3ade92a676fd74772d4c8ac72b5a"
+      "size_bytes": 6858,
+      "sha256": "49d8ade6fe1ef8b92d9fe88c45ceb845111bd4877cbeb5917aaf2a42bb0f161d"
     },
     {
-      "path": "images/xa.svg",
+      "path": "images/xa.webp",
       "type": "image",
-      "size_bytes": 997,
-      "sha256": "ab6b2d5c2e0f5d07322b381e5c48317f6cbfdd6e3c2de35ce4136ff4e0bcd86a"
+      "size_bytes": 7942,
+      "sha256": "3be9dfe25e6b2b0f9cf1d561d39940ee4277a08b73987594a17bc6fc1943e61a"
     },
     {
-      "path": "images/xar.svg",
+      "path": "images/xar.webp",
       "type": "image",
-      "size_bytes": 1266,
-      "sha256": "81649fa9929dd51a990d19402232bcdcb5367e6321226d4d6cb11c4ced3fda11"
+      "size_bytes": 10480,
+      "sha256": "0617095090a20c1b03730a4c2ba33c8250ad638b62b3a2552f43ff52a9dd6520"
     },
     {
       "path": "lesson.json",
       "type": "lesson",
-      "size_bytes": 7535,
-      "sha256": "e288a37f01f47cd0a74b9ef161adff77f3264560527b4257728fa816dc00cbd0"
+      "size_bytes": 7551,
+      "sha256": "2cce8cc194f9efb2f7eb8778293656da7de9b81ab64e59c1171468d8d466e908"
     },
     {
       "path": "pdf/KN12-RT-01_A4.pdf",
@@ -268,7 +268,7 @@
     "notes": "Bản nháp, chưa duyệt chính thức. Giọng đọc là giọng máy, cần thu âm lại."
   },
   "license": {
-    "images": "Hình vẽ của dự án Bản Sáng",
+    "images": "Hình minh họa của nhóm Bản Sáng, tạo bằng công cụ AI",
     "audio": "Giọng tổng hợp Supertonic 3 (Supertone Inc.), giọng nữ số 1"
   }
 }

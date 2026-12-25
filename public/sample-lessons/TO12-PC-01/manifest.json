@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "bundle_id": "TO12-PC-01",
-  "bundle_version": "1.5.0",
+  "bundle_version": "1.6.0",
   "created_at": "2026-12-22",
   "title": "Cộng trong phạm vi 10",
   "subject": "Toán",
@@ -238,46 +238,46 @@
       "sha256": "c8539f44cc856e074ac881f68bfea68973ca0a34b1330bff787ab2d1ba1ea27e"
     },
     {
-      "path": "images/c21.svg",
+      "path": "images/c21.webp",
       "type": "image",
-      "size_bytes": 503,
-      "sha256": "187c0d27f7f20e0666066aa89d4245a5fddf786d0ef80ecc243a37c6ec266f65"
+      "size_bytes": 4040,
+      "sha256": "5423332ea09e409d71017167b6f8f56eba9efcb8b0028f0e3b4b5a7082f0f8b2"
     },
     {
-      "path": "images/c32.svg",
+      "path": "images/c32.webp",
       "type": "image",
-      "size_bytes": 702,
-      "sha256": "6209928092d928b0fdfb1416fd0a333184d5174fb9fa1200b31dcd5b04107915"
+      "size_bytes": 6178,
+      "sha256": "0f710d28ec420cec9cd037ff6596c1fa26d2d65048d6d88d4c8ad30b482aea55"
     },
     {
-      "path": "images/c42.svg",
+      "path": "images/c42.webp",
       "type": "image",
-      "size_bytes": 802,
-      "sha256": "e98c63953b543bd873995684f95cced6f843028c213c6197244032f869e28e2d"
+      "size_bytes": 7122,
+      "sha256": "0c89a5f88196a63a6a0a6f1677a3fa011391962c3e5e0859cf05ea3e6af5e0f7"
     },
     {
-      "path": "images/c43.svg",
+      "path": "images/c43.webp",
       "type": "image",
-      "size_bytes": 902,
-      "sha256": "76c0d4e0bcea09e20135b493f1664c510d582c91cacbd1c5837a927c975a4a56"
+      "size_bytes": 8140,
+      "sha256": "8dd1d536fc89f507e3f938309533dc1c49bfc51fa10fae9ac27bfc92480d33f5"
     },
     {
-      "path": "images/c53.svg",
+      "path": "images/c53.webp",
       "type": "image",
-      "size_bytes": 1001,
-      "sha256": "4df54be9533c9c2ff6c285eb406849b16cc3221e3f2afce8cfe3de7efe2d9d45"
+      "size_bytes": 9324,
+      "sha256": "3b8ea678726a26c82389a439fc8c7f706d76cfaa89bda54b148bb0da3506cea4"
     },
     {
-      "path": "images/c64.svg",
+      "path": "images/c64.webp",
       "type": "image",
-      "size_bytes": 1202,
-      "sha256": "d584ed4ccb92afb504c3f0118d921d7a90375f48e004fd070bd0a9f6ca6d6299"
+      "size_bytes": 11378,
+      "sha256": "d43b2b6a1b04436571a5913bac83850ab34c32389df252166adf39f47fabad6c"
     },
     {
       "path": "lesson.json",
       "type": "lesson",
-      "size_bytes": 7615,
-      "sha256": "046413a687b5268b638e41956561defd69f6f552eae2c699f64ffc724ceabac3"
+      "size_bytes": 7626,
+      "sha256": "7ada4efad4f22e2bb5a8c029387d276d90aae2ddea9fa07d3064939667305835"
     },
     {
       "path": "pdf/TO12-PC-01_A4.pdf",
@@ -292,7 +292,7 @@
     "notes": "Bản nháp, chưa duyệt chính thức. Giọng đọc là giọng máy, cần thu âm lại."
   },
   "license": {
-    "images": "Hình vẽ của dự án Bản Sáng",
+    "images": "Hình minh họa của nhóm Bản Sáng, tạo bằng công cụ AI",
     "audio": "Giọng tổng hợp Supertonic 3 (Supertone Inc.), giọng nữ số 1"
   }
 }

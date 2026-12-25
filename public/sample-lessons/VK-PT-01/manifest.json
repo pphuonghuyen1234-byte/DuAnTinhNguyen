@@ -1,0 +1,208 @@
+{
+  "schema_version": "1.0",
+  "bundle_id": "VK-PT-01",
+  "bundle_version": "1.0.0",
+  "created_at": "2026-12-25",
+  "title": "Phương tiện",
+  "subject": "Vui khám phá",
+  "grade": "1-2",
+  "language": "vi",
+  "estimated_minutes": 5,
+  "files": [
+    {
+      "path": "audio/may-bay.mp3",
+      "type": "audio",
+      "size_bytes": 8612,
+      "sha256": "5e972577a1c9cb2e520a47a97ed3329a228f4156149aedfaa51359ad3370546d"
+    },
+    {
+      "path": "audio/may-bay_hoi.mp3",
+      "type": "audio",
+      "size_bytes": 20941,
+      "sha256": "b8f6a56378af1e64c0d3ad69d3f9d5b979733607ab4755be3dfdff461f73498d"
+    },
+    {
+      "path": "audio/o-to.mp3",
+      "type": "audio",
+      "size_bytes": 9030,
+      "sha256": "ca8d0028776e75dbb7689c78cf89ba618ab7e893823217a4024a03dde8b2faf1"
+    },
+    {
+      "path": "audio/o-to_hoi.mp3",
+      "type": "audio",
+      "size_bytes": 10493,
+      "sha256": "213734999d0a09e55ae13343fbcb6598f7819a8fed4bba7e99a223e431529c69"
+    },
+    {
+      "path": "audio/tau-hoa.mp3",
+      "type": "audio",
+      "size_bytes": 9030,
+      "sha256": "d445bcc1ef4d06eb42bf489704733a5f08ababf4427201b5f2bbb62a2a535a57"
+    },
+    {
+      "path": "audio/tau-hoa_hoi.mp3",
+      "type": "audio",
+      "size_bytes": 15299,
+      "sha256": "8de6b42d96f75c9e935a1c6eda90bb10e8b409d02b5392780805007caf446942"
+    },
+    {
+      "path": "audio/tau-thuy.mp3",
+      "type": "audio",
+      "size_bytes": 9030,
+      "sha256": "9545aa3aae9014b76125290a6e15e067648cb300a5cbd8fae74907dd6e4a40e3"
+    },
+    {
+      "path": "audio/tau-thuy_hoi.mp3",
+      "type": "audio",
+      "size_bytes": 20106,
+      "sha256": "35e978b5a574d14d4ceaf049c6dd4825571d9706d984c92a91e7d22d10717bba"
+    },
+    {
+      "path": "audio/thuyen-buom.mp3",
+      "type": "audio",
+      "size_bytes": 9030,
+      "sha256": "4f0467dba1c805583f8e22d58e96749b286aee10f76e23f9fa1096123f1d71ad"
+    },
+    {
+      "path": "audio/thuyen-buom_hoi.mp3",
+      "type": "audio",
+      "size_bytes": 19688,
+      "sha256": "fc257ec023816c140dcd33a044cd3c1b3571c121f43ab0361e7247adf9bc0f83"
+    },
+    {
+      "path": "audio/truwc-thawng.mp3",
+      "type": "audio",
+      "size_bytes": 9866,
+      "sha256": "2b04b4cc8bdc229c99110391905e6f9559afc241cedb94e975c071d0bcaee369"
+    },
+    {
+      "path": "audio/truwc-thawng_hoi.mp3",
+      "type": "audio",
+      "size_bytes": 19479,
+      "sha256": "3ae0bba8b0d901ff34b0b9bc530d9c45363d3747318697c915ba78fcd17f1fca"
+    },
+    {
+      "path": "audio/xe-buyt.mp3",
+      "type": "audio",
+      "size_bytes": 9866,
+      "sha256": "ee4cae1c7eced10fcba277d2b74d3f8a9482e6ada504d076d88d1713ff6d65c2"
+    },
+    {
+      "path": "audio/xe-buyt_hoi.mp3",
+      "type": "audio",
+      "size_bytes": 17598,
+      "sha256": "e74ee080ffac5352f040dd69554b6e98e1228564bca35069f210ae597118312d"
+    },
+    {
+      "path": "audio/xe-ddap.mp3",
+      "type": "audio",
+      "size_bytes": 9657,
+      "sha256": "0898f5be4471279ade02dd74ec4761f90ed6b9d8e7228ffd66581d0bd79c820b"
+    },
+    {
+      "path": "audio/xe-ddap_hoi.mp3",
+      "type": "audio",
+      "size_bytes": 19270,
+      "sha256": "786cdce669f7fc63cf1a6ec2305801b91267327a043636d1e22dd694dd0a559e"
+    },
+    {
+      "path": "audio/xe-may.mp3",
+      "type": "audio",
+      "size_bytes": 9239,
+      "sha256": "fcc6c65b15e098f380490d05eaf5e80757f270a617b3ead4b4eea795163cd650"
+    },
+    {
+      "path": "audio/xe-may_hoi.mp3",
+      "type": "audio",
+      "size_bytes": 10075,
+      "sha256": "68908a0e87a74b9b677bfa67196c896740bb8f70a9fb8d1ec2665acb245ec2ed"
+    },
+    {
+      "path": "audio/xe-tai.mp3",
+      "type": "audio",
+      "size_bytes": 9239,
+      "sha256": "371bc228e023e50415a82c2b4b02a251f5cb00202e18908803a73700abe1c3d3"
+    },
+    {
+      "path": "audio/xe-tai_hoi.mp3",
+      "type": "audio",
+      "size_bytes": 20106,
+      "sha256": "dd1e7ef8569eab807aee4c887900db7e6940b7ceadbb1a53e326588f45a6ebc9"
+    },
+    {
+      "path": "images/may-bay.webp",
+      "type": "image",
+      "size_bytes": 24210,
+      "sha256": "1ed24107957462a38bf95d515ddd4bc72183227b80f7339ed25811b1b684a311"
+    },
+    {
+      "path": "images/o-to.webp",
+      "type": "image",
+      "size_bytes": 11348,
+      "sha256": "9f13cedefb51c1b0ffb20011e2d1b975d34be9cf3b86a11542cf8bf6b3411d60"
+    },
+    {
+      "path": "images/tau-hoa.webp",
+      "type": "image",
+      "size_bytes": 22124,
+      "sha256": "f3d95bc23c5838139e0d08e1547f5f83a5e12b229c3b9170be7a9d86544723ad"
+    },
+    {
+      "path": "images/tau-thuy.webp",
+      "type": "image",
+      "size_bytes": 22608,
+      "sha256": "3cfb37ee32db4be57912a5a7b17c60cbdb8b13a69387d7afd0157c64e2ca791c"
+    },
+    {
+      "path": "images/thuyen-buom.webp",
+      "type": "image",
+      "size_bytes": 16384,
+      "sha256": "f0d5f5dc41069ffa53cfadcd288e96160dd19be099266ffb76269ca2888491da"
+    },
+    {
+      "path": "images/truwc-thawng.webp",
+      "type": "image",
+      "size_bytes": 19464,
+      "sha256": "ba26eb25ee5174a1cdf8786effac8d76851358e795b62c0d8374d0f7fc8f2a2e"
+    },
+    {
+      "path": "images/xe-buyt.webp",
+      "type": "image",
+      "size_bytes": 12904,
+      "sha256": "61a73a0581e2d7821f8e3e360310107810d95ef47cb93d6eb4d242761f5f88b3"
+    },
+    {
+      "path": "images/xe-ddap.webp",
+      "type": "image",
+      "size_bytes": 27600,
+      "sha256": "d3de98bc2fe7b096f9bc972383eb416f052f08ebb5275a07ac5cf913d0e1466e"
+    },
+    {
+      "path": "images/xe-may.webp",
+      "type": "image",
+      "size_bytes": 20134,
+      "sha256": "21b1ca9a2a9d7ee1d77e1c068de5d094b8711820b7b79b22463eb2f5d53015ef"
+    },
+    {
+      "path": "images/xe-tai.webp",
+      "type": "image",
+      "size_bytes": 11242,
+      "sha256": "48d62e4764cf9edcafedeecd0ba53a28f3a8f12882f5c6ea0dbdc6b313c763a4"
+    },
+    {
+      "path": "lesson.json",
+      "type": "lesson",
+      "size_bytes": 18459,
+      "sha256": "2d93b4a67fc81267fa1e4b7533c5600588a74caf843b3db3424ef66ed0a90ddb"
+    }
+  ],
+  "qa": {
+    "reviewed_by_teacher": false,
+    "reviewed_by_native_speaker": false,
+    "notes": "Bản nháp, chưa duyệt chính thức. Giọng đọc tạm, sẽ thay bằng giọng Tâm Nguyễn."
+  },
+  "license": {
+    "images": "Hình minh họa của nhóm Bản Sáng, tạo bằng công cụ AI",
+    "audio": "Giọng tổng hợp Supertonic 3 (Supertone Inc.), dùng tạm"
+  }
+}

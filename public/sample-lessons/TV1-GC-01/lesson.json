@@ -8,7 +8,7 @@
   "group": "a, b, c, e, ê",
   "lesson_ref": "Tiếng Việt 1, tập một, Bài 1–5",
   "order": 0.05,
-  "cover": "images/baf.svg",
+  "cover": "images/baf.webp",
   "grade": "1",
   "objectives": [
     "Ghép chữ và dấu thành tiếng: ba, bà, cá, bé, bế"
@@ -39,7 +39,7 @@
       ],
       "join": "+",
       "meaning": "Bà của em.",
-      "image": "images/baf.svg",
+      "image": "images/baf.webp",
       "audio_tron": "audio/t2_tron.mp3",
       "audio": "audio/t2.mp3",
       "audio_slow": "audio/t2_cham.mp3"
@@ -54,7 +54,7 @@
       ],
       "join": "+",
       "meaning": "Con cá.",
-      "image": "images/cas.svg",
+      "image": "images/cas.webp",
       "audio_tron": "audio/t3_tron.mp3",
       "audio": "audio/t3.mp3",
       "audio_slow": "audio/t3_cham.mp3"
@@ -69,7 +69,7 @@
       ],
       "join": "+",
       "meaning": "Em bé.",
-      "image": "images/bes.svg",
+      "image": "images/bes.webp",
       "audio_tron": "audio/t4_tron.mp3",
       "audio": "audio/t4.mp3",
       "audio_slow": "audio/t4_cham.mp3"
@@ -84,7 +84,7 @@
       ],
       "join": "+",
       "meaning": "Mẹ bế bé.",
-      "image": "images/bees.svg",
+      "image": "images/bees.webp",
       "audio_tron": "audio/t5_tron.mp3",
       "audio": "audio/t5.mp3",
       "audio_slow": "audio/t5_cham.mp3"
@@ -129,7 +129,7 @@
       "type": "single_choice",
       "prompt": "Em chọn dấu còn thiếu.",
       "label": "bà",
-      "image": "images/baf.svg",
+      "image": "images/baf.webp",
       "frame": [
         "b",
         "a",
@@ -165,7 +165,7 @@
       "type": "single_choice",
       "prompt": "Em chọn dấu còn thiếu.",
       "label": "cá",
-      "image": "images/cas.svg",
+      "image": "images/cas.webp",
       "frame": [
         "c",
         "a",
@@ -201,7 +201,7 @@
       "type": "single_choice",
       "prompt": "Em chọn chữ còn thiếu.",
       "label": "bé",
-      "image": "images/bes.svg",
+      "image": "images/bes.webp",
       "frame": [
         "b",
         "?",
@@ -235,7 +235,7 @@
       "type": "single_choice",
       "prompt": "Em chọn chữ còn thiếu.",
       "label": "bế",
-      "image": "images/bees.svg",
+      "image": "images/bees.webp",
       "frame": [
         "b",
         "?",

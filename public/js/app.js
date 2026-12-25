@@ -25,6 +25,7 @@ export function paintBar() {
   b.textContent = text;
   const a = state.student && animalOf(state.student), w = $('#who');
   document.body.classList.toggle('kid', !!a);
+  document.body.classList.toggle('at-door', /^#?\/?$/.test(location.hash));
   document.body.classList.toggle('front', !/giao-vien/.test(location.hash));   // trạng thái kĩ thuật chỉ hiện ở Cổng giáo viên
   $('#home').hidden = !a;
   if (!a || !state.lesson) dots([]);

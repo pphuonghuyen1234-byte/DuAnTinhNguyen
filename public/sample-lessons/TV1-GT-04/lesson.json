@@ -8,7 +8,7 @@
   "group": "m, n, g, gi, gh, nh, ng, ngh",
   "lesson_ref": "Tiếng Việt 1, tập một, Bài 16–20",
   "order": 0.15,
-  "cover": "images/gheg.svg",
+  "cover": "images/gheg.webp",
   "grade": "1",
   "objectives": [
     "Ghép hai tiếng thành từ: ghế gỗ, bé ngủ, nghỉ hè, bố mẹ"
@@ -23,7 +23,7 @@
         "gỗ"
       ],
       "meaning": "Ghế làm bằng gỗ.",
-      "image": "images/gheg.svg",
+      "image": "images/gheg.webp",
       "audio": "audio/w1.mp3",
       "audio_slow": "audio/w1_cham.mp3"
     },
@@ -35,7 +35,7 @@
         "ngủ"
       ],
       "meaning": "Bé đang ngủ.",
-      "image": "images/bengu.svg",
+      "image": "images/bengu.webp",
       "audio": "audio/w2.mp3",
       "audio_slow": "audio/w2_cham.mp3"
     },
@@ -47,7 +47,7 @@
         "hè"
       ],
       "meaning": "Em được nghỉ hè.",
-      "image": "images/nghihe.svg",
+      "image": "images/nghihe.webp",
       "audio": "audio/w3.mp3",
       "audio_slow": "audio/w3_cham.mp3"
     },
@@ -59,7 +59,7 @@
         "mẹ"
       ],
       "meaning": "Bố mẹ của em.",
-      "image": "images/bome.svg",
+      "image": "images/bome.webp",
       "audio": "audio/w4.mp3",
       "audio_slow": "audio/w4_cham.mp3"
     }
@@ -70,7 +70,7 @@
       "type": "single_choice",
       "prompt": "Em chọn tiếng còn thiếu.",
       "label": "ghế gỗ",
-      "image": "images/gheg.svg",
+      "image": "images/gheg.webp",
       "frame": [
         "ghế",
         "?"
@@ -109,7 +109,7 @@
       "type": "single_choice",
       "prompt": "Em chọn tiếng còn thiếu.",
       "label": "bé ngủ",
-      "image": "images/bengu.svg",
+      "image": "images/bengu.webp",
       "frame": [
         "bé",
         "?"
@@ -148,7 +148,7 @@
       "type": "single_choice",
       "prompt": "Em chọn tiếng còn thiếu.",
       "label": "nghỉ hè",
-      "image": "images/nghihe.svg",
+      "image": "images/nghihe.webp",
       "frame": [
         "?",
         "hè"
@@ -187,7 +187,7 @@
       "type": "single_choice",
       "prompt": "Em chọn tiếng còn thiếu.",
       "label": "bố mẹ",
-      "image": "images/bome.svg",
+      "image": "images/bome.webp",
       "frame": [
         "bố",
         "?"
@@ -226,7 +226,7 @@
       "type": "single_choice",
       "prompt": "Em chọn tiếng còn thiếu.",
       "label": "ghế gỗ",
-      "image": "images/gheg.svg",
+      "image": "images/gheg.webp",
       "frame": [
         "?",
         "gỗ"

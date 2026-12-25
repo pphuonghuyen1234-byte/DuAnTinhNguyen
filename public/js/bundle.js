@@ -59,7 +59,7 @@ function checkLesson(l, m, listed) {
     const w = `questions[${i}]`;
     need(isStr(q?.id) && isStr(q.prompt), `${w} cần id, prompt`);
     need(!ids.has('q' + q.id), `${w} trùng id`); ids.add('q' + q.id);
-    need(Array.isArray(q.options) && q.options.length >= 2 && q.options.length <= 4, `${w} cần 2–4 lựa chọn`);
+    need(Array.isArray(q.options) && q.options.length >= 2 && q.options.length <= (l.kind === 'game' ? 12 : 4), `${w} cần 2–4 lựa chọn`);
     q.options.forEach((o) => { need(isStr(o?.id) && isStr(o.text), `${w}.options`); ref(o.image, w); });
     need(new Set(q.options.map((o) => o.id)).size === q.options.length, `${w}.options trùng id`);
     need(q.options.some((o) => o.id === q.correct), `${w}.correct không khớp lựa chọn nào`);

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "bundle_id": "TV1-CT-01",
-  "bundle_version": "2.1.0",
+  "bundle_version": "2.2.0",
   "created_at": "2026-12-22",
   "title": "Luyện chính tả: c hay k, g hay gh, ng hay ngh",
   "subject": "Tiếng Việt",
@@ -226,46 +226,46 @@
       "sha256": "fa92e134467e96401bedc8edfd0744218e603a74b3af2e36d52738c141ca6852"
     },
     {
-      "path": "images/cas.svg",
+      "path": "images/cas.webp",
       "type": "image",
-      "size_bytes": 2447,
-      "sha256": "af7eb761c669ed4581c3eb67bf2f466059abcaac96e8e61091d23a3ebc111550"
+      "size_bytes": 10946,
+      "sha256": "f2d32437f0a8c6e38a818cf60e91c910495ec91fbc79325f6efc5733bccc8bc0"
     },
     {
-      "path": "images/ga.svg",
+      "path": "images/ga.webp",
       "type": "image",
-      "size_bytes": 2783,
-      "sha256": "4adfc5db6c91b904b5c485aeffc038949e4aeb88f56b05218484dde34daa7120"
+      "size_bytes": 12996,
+      "sha256": "b2ad6d160ca49a06c4fedeca9771114e4c20dfc5c154a41ca98525121b5fe113"
     },
     {
-      "path": "images/ghe.svg",
+      "path": "images/ghe.webp",
       "type": "image",
-      "size_bytes": 1918,
-      "sha256": "042376212148386141336041fc56f853c1c2bc37ca1623f4592697337fac432c"
+      "size_bytes": 8260,
+      "sha256": "e011b435bdd9f78b8106b7f17ae2c1061b6ba3aa5d414efae3ff378c203d946a"
     },
     {
-      "path": "images/ke.svg",
+      "path": "images/ke.webp",
       "type": "image",
-      "size_bytes": 668,
-      "sha256": "aefc93041faf56d3b7ad9159e23ab19e9576fc213661887b518311daeab9732c"
+      "size_bytes": 8868,
+      "sha256": "bac66ba8bb506d9a45961bd2f4d2709f3dc65cc9f044f1c34baf18e87b60d1cd"
     },
     {
-      "path": "images/nghe.svg",
+      "path": "images/nghe.webp",
       "type": "image",
-      "size_bytes": 4651,
-      "sha256": "6efe9fd2acec2f8dc1263ee4ab4136688e9f94d310b953f3248386a14cfe5b3e"
+      "size_bytes": 11378,
+      "sha256": "6c6cb78db9bcf4a5f0d8ce6d825e1bc19ca5a1f3d3769f558905003c7efe7fd3"
     },
     {
-      "path": "images/ngo.svg",
+      "path": "images/ngo.webp",
       "type": "image",
-      "size_bytes": 6003,
-      "sha256": "5a714a24b42ff88d474bf38a87d1f52c82d8ef0ac719f52d918a5c5baa60a432"
+      "size_bytes": 14298,
+      "sha256": "c74e4f0dc6cdc4ceb7e2539a13069d977c72a3d94da0fdbf979b17bb102b5ae8"
     },
     {
       "path": "lesson.json",
       "type": "lesson",
-      "size_bytes": 7268,
-      "sha256": "15f833005ddfc237e7938a8e20b6d0213bf2c8a9a2772687f7bdbf8e2ea722cf"
+      "size_bytes": 7281,
+      "sha256": "2fabb63222c6a348d0d64232da965813d4a60ea726ebcd6eb7f4ef700131ee47"
     },
     {
       "path": "pdf/TV1-CT-01_A4.pdf",
@@ -280,7 +280,7 @@
     "notes": "Bản nháp, chưa có giáo viên duyệt. Đọc âm và đánh vần theo Sách giáo viên Tiếng Việt 1, tập một (Kết nối tri thức). Giọng Tâm Nguyễn (ElevenLabs)."
   },
   "license": {
-    "images": "Noto Emoji (Google, Apache 2.0) và hình vẽ của dự án Bản Sáng",
+    "images": "Hình minh họa của nhóm Bản Sáng, tạo bằng công cụ AI",
     "audio": "Giọng Tâm Nguyễn, tạo bằng ElevenLabs (elevenlabs.io), dùng phi thương mại"
   }
 }
