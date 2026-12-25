@@ -2,7 +2,7 @@
 import { $, $$, esc, uid, toast } from './util.js';
 import * as db from './db.js';
 import * as audio from './audio.js';
-import { ANIMALS } from './animals.js';
+import { GUEST } from './animals.js';
 import { animalOf, roster } from './roster.js';
 import { state, go, paintBar, keepAwake, dots } from './app.js';
 import { topline, hello, names } from './door.js';
@@ -104,12 +104,12 @@ export async function guest(main, alive, quiet, atHome = !roster().students.leng
   main.innerHTML = `<section class="home">${atHome ? hello('Em là bạn nào?') : topline('#/')}
     <h1>Em chọn thẻ của mình</h1><p class="lead">Lần sau em vẫn chọn đúng thẻ này nhé!</p>
         ${groups > 1 ? `<div class="tabs center" role="group" aria-label="Nhóm thẻ">${GROUPS.slice(0, groups).map((g, i) => `<button class="tab g${i}" aria-pressed="${i === group}" data-g="${i}">Nhóm ${g}</button>`).join('')}</div>` : ''}
-    <div class="animals g${group}">${ANIMALS.map((a, i) => `<button class="animal" data-code="${codeOf(group * 12 + i)}"><span class="pic">${a.svg}</span><b>${esc(a.name)}</b><small>${+codeOf(group * 12 + i).slice(3)}</small></button>`).join('')}</div>
+    <div class="animals g${group}">${GUEST.map((a, i) => `<button class="animal" data-code="${codeOf(group * 12 + i)}"><span class="pic">${a.svg}</span><b>${esc(a.name)}</b><small>${+codeOf(group * 12 + i).slice(3)}</small></button>`).join('')}</div>
     ${state.lessons.length ? '' : state.loading ? '<p class="note">Đang tải bài học…</p>' : '<p class="note bad">Máy chưa có bài học. Nhờ thầy cô mở Cổng giáo viên để nạp bài.</p>'}
     ${atHome ? '<nav class="foot"><a href="#/gioi-thieu">Về Bản Sáng</a></nav>' : ''}
   </section>`;
   $$('.animal', main).forEach((b, i) => {
-    $('.pic', b).style.background = ANIMALS[i].bg;
+    $('.pic', b).style.background = GUEST[i].bg;
     b.onclick = async () => {
       if (!state.lessons.length) return toast(state.loading ? 'Bài đang tải, em chờ một chút nhé.' : 'Máy chưa có bài học. Nhờ thầy cô nạp bài.', state.loading ? '' : 'bad');
       state.student = b.dataset.code;

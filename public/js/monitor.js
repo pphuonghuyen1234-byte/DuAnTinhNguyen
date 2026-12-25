@@ -1,8 +1,7 @@
 // Hai tab theo dõi của giáo viên: Tổng quan và Học sinh.
 import { $, $$, esc, toast, ask, download, fmtDate, fmtDuration } from './util.js';
 import * as db from './db.js';
-import { ANIMALS } from './animals.js';
-import { roster, inClass, currentClass, setClass, renameClass, nameOf, animalOf, find, patch, removeStudent, tidy } from './roster.js';
+import { roster, inClass, currentClass, setClass, renameClass, nameOf, animalOf, find, patch, swapAnimal, removeStudent, tidy } from './roster.js';
 import { classStats, studentStats } from './insight.js';
 import { xlsx } from './xlsx.js';
 import { state, go } from './app.js';
@@ -95,7 +94,7 @@ async function one(el, alive, d) {
   $('#bk').onclick = () => { open = ''; again(); };
   if (inList) {
     $('#rn').onclick = async () => { const n = tidy(await ask({ title: 'Sửa tên gọi', body: `Đang là ${inList.name}.`, ok: 'Lưu', input: { label: 'Tên gọi mới' } })); if (n) { await patch(id, { name: n }); again(); } };
-    $('#av').onclick = async () => { await patch(id, { avatar: (inList.avatar + 1) % ANIMALS.length }); again(); };
+    $('#av').onclick = async () => { await swapAnimal(id); again(); };
   }
   $('#rm').onclick = async () => {
     if (!(await ask({ title: `Xóa ${nameOf(id)}?`, body: 'Tên, lượt học và câu trả lời của em sẽ bị xóa khỏi máy này, không khôi phục được.', ok: 'Xóa', danger: true, mustType: 'XOA' }))) return;
