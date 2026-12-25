@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "bundle_id": "VK-MS-01",
-  "bundle_version": "1.1.0",
+  "bundle_version": "1.2.0",
   "created_at": "2026-12-25",
   "title": "Màu sắc",
   "subject": "Vui khám phá",
@@ -168,8 +168,8 @@
     {
       "path": "images/mau-trawng.webp",
       "type": "image",
-      "size_bytes": 7928,
-      "sha256": "ab7f4f4b1bc769b01090f744a71c92bb82c1bd3bfb0aab0af330b3ce20b57ac7"
+      "size_bytes": 9602,
+      "sha256": "ba3e99c307f5893f679281ad5b0a92df467358e614a395dfd64df5c4c9b6ccc1"
     },
     {
       "path": "images/mau-vang.webp",

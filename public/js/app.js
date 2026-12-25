@@ -3,9 +3,9 @@ import { $, ask, toast, esc } from './util.js';
 import * as db from './db.js';
 import { validateBundle, cmpVersion } from './bundle.js';
 import { stop as stopAudio, forget } from './audio.js';
-import { guest, choose, subject, learn, quiz, leaveStudent, inSession } from './student.js';
-import { door, names, addNames } from './door.js';
-import { loadRoster, animalOf, nameOf } from './roster.js';
+import { front, guest, choose, subject, learn, quiz, leaveStudent, inSession } from './student.js';
+import { names, addNames } from './door.js';
+import { loadRoster, roster, animalOf, nameOf } from './roster.js';
 import { teacher, lockTeacher } from './teacher.js';
 import { about } from './about.js';
 import { clearFireworks } from './fireworks.js';
@@ -25,7 +25,7 @@ export function paintBar() {
   b.textContent = text;
   const a = state.student && animalOf(state.student), w = $('#who');
   document.body.classList.toggle('kid', !!a);
-  document.body.classList.toggle('at-door', /^#?\/?$/.test(location.hash));
+  $('.brand').href = /^#?\/?$/.test(location.hash) ? '#/gioi-thieu' : '#/';     // ở trang đầu, bấm tên Bản Sáng để tới trang giới thiệu và chỗ thầy cô đăng nhập
   document.body.classList.toggle('front', !/giao-vien/.test(location.hash));   // trạng thái kĩ thuật chỉ hiện ở Cổng giáo viên
   $('#home').hidden = !a;
   if (!a || !state.lesson) dots([]);
@@ -38,7 +38,7 @@ export function dots(list, label = '') {
   el.innerHTML = list.map((c) => `<i class="${c}"></i>`).join('');
   if (label) el.setAttribute('aria-label', label); else el.removeAttribute('aria-label');
 }
-$('#home').onclick = () => { stopAudio(); go(state.lesson ? '#/mon' : state.subject ? '#/chon-bai' : '#/hoc-sinh'); };
+$('#home').onclick = () => { stopAudio(); go(state.lesson ? '#/mon' : state.subject ? '#/chon-bai' : roster().students.length ? '#/hoc-sinh' : '#/'); };
 export const setSyncing = (v) => { state.syncing = v; paintBar(); };
 
 $('#who').onclick = async () => {
@@ -125,7 +125,7 @@ async function keepSeeding() {
 }
 
 /* ---------- Định tuyến ---------- */
-const routes = { '': door, 'hoc-sinh': names, 'them-ten': addNames, thu: guest, 'chon-bai': choose, mon: subject, hoc: learn, 'bai-tap': quiz, 'giao-vien': teacher, 'gioi-thieu': about };
+const routes = { '': front, 'hoc-sinh': names, 'them-ten': addNames, thu: guest, 'chon-bai': choose, mon: subject, hoc: learn, 'bai-tap': quiz, 'giao-vien': teacher, 'gioi-thieu': about };
 let rendering = 0;
 export async function render() {
   const my = ++rendering;
@@ -134,12 +134,12 @@ export async function render() {
   const name = location.hash.replace(/^#\/?/, '').split('/')[0];
   if (name !== 'giao-vien' && name !== 'them-ten') lockTeacher();
   if (name === 'hoc-sinh' || name === '') state.fromTeacher = false;
-  if (/^(chon-bai|mon|hoc|bai-tap)$/.test(name) && !state.student) return void location.replace('#/hoc-sinh');
+  if (/^(chon-bai|mon|hoc|bai-tap)$/.test(name) && !state.student) return void location.replace(roster().students.length ? '#/hoc-sinh' : '#/');
   if ((name === 'mon' && !state.subject) || (/^(hoc|bai-tap)$/.test(name) && !inSession())) return void location.replace('#/chon-bai');
   if (!/^(chon-bai|mon|hoc|bai-tap)$/.test(name) && state.student) await leaveStudent(false);
   const main = $('#main');
   try {
-    await (routes[name] || door)(main, () => my === rendering);
+    await (routes[name] || front)(main, () => my === rendering);
   } catch (e) {
     console.error(e);
     main.innerHTML = `<div class="card pad"><h1>Chưa mở được trang này</h1><p>${esc(e.message)}</p><a class="btn primary" href="#/">Về trang đầu</a></div>`;
@@ -152,8 +152,8 @@ let refreshing;
 function refresh() {
   clearTimeout(refreshing);
   refreshing = setTimeout(async () => {
-    const name = location.hash.replace(/^#\/?/, '').split('/')[0], fn = { thu: guest, 'chon-bai': choose, mon: subject }[name];
-    if (!fn || (name !== 'thu' && !state.student) || (name === 'mon' && !state.subject)) return;
+    const name = location.hash.replace(/^#\/?/, '').split('/')[0], fn = { '': front, thu: guest, 'chon-bai': choose, mon: subject }[name];
+    if (!fn || (name !== 'thu' && name !== '' && !state.student) || (name === 'mon' && !state.subject)) return;
     const my = rendering, y = scrollY;
     await fn($('#main'), () => my === rendering, true);
     if (my === rendering) scrollTo(0, y);

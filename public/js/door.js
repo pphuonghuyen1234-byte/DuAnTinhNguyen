@@ -1,4 +1,4 @@
-// Cửa vào: Học sinh hay Giáo viên, em chọn tên, cô đưa danh sách lớp.
+// Em chọn tên, cô đưa danh sách lớp.
 import { $, $$, esc, toast, download } from './util.js';
 import { xlsx } from './xlsx.js';
 import { readFile, readText, group, className } from './listfile.js';
@@ -10,14 +10,6 @@ import { reckon } from './rewards.js';
 
 const BACK = '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>';
 export const topline = (to, extra = '') => `<div class="topline"><a class="bic" href="${to}" aria-label="Quay lại">${BACK}</a>${extra}</div>`;
-
-/* ---------- Hai ô lớn ---------- */
-export async function door(main) {
-  main.innerHTML = `<section class="door"><h1>Em là ai?</h1><div class="squares">
-      <a class="square kidsq" href="#/hoc-sinh"><img src="assets/illustrations/trang-dau/hoc-sinh.webp" alt="" width="717" height="655"><b>Học sinh</b></a>
-      <a class="square teachsq" href="#/giao-vien"><img src="assets/illustrations/trang-dau/giao-vien.webp" alt="" width="726" height="658"><b>Giáo viên</b></a></div>
-    <nav class="foot"><a href="#/gioi-thieu">Về Bản Sáng</a></nav></section>`;
-}
 
 /* ---------- Em tên gì? ---------- */
 export async function names(main, alive = () => true) {
@@ -41,7 +33,7 @@ function enter(id) {
   if (!state.lessons.length) return toast(state.loading ? 'Bài đang tải, em chờ một chút nhé.' : 'Máy chưa có bài học. Nhờ thầy cô nạp bài.', state.loading ? '' : 'bad');
   state.student = id;
   keepAwake();
-  go('#/chon-bai');
+  go(state.subject ? '#/mon' : '#/chon-bai');       // đã chọn môn ở trang đầu thì vào thẳng môn đó
 }
 
 /* ---------- Danh sách lớp: đưa file, dán, hoặc nhập từng em ---------- */

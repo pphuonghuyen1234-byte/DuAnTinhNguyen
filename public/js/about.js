@@ -1,9 +1,10 @@
 // Trang giới thiệu cho nhà trường và đối tác.
 export async function about(main) {
   main.innerHTML = `<article class="about">
+    <section class="teachin"><img src="assets/illustrations/trang-dau/co-giao.webp" alt="" width="420" height="305"><div><h2>Dành cho thầy cô</h2><p>Đưa danh sách lớp, xem kết quả từng em, nạp bài mới.</p><a class="btn dark big" href="#/giao-vien">Thầy cô đăng nhập</a></div></section>
     <header class="hero"><h1>Bài học cho học sinh tiểu học ở nơi chưa có mạng</h1>
-      <p>Bản Sáng là dự án phi lợi nhuận, hỗ trợ học sinh tiểu học vùng cao ôn tập trên máy dùng chung của trường. Bốn môn đầu tiên: Tiếng Việt, Toán, Kĩ năng sống và Tiếng Anh.</p>
-      <div class="row"><a class="btn primary big" href="#/">Xem thử bài mẫu</a><a class="btn light big" href="#/giao-vien">Mở phần Giáo viên</a></div></header>
+      <p>Bản Sáng là dự án phi lợi nhuận, hỗ trợ học sinh tiểu học vùng cao ôn tập trên máy dùng chung của trường. Có Tiếng Việt, Toán, Kĩ năng sống, Tiếng Anh và trò chơi Vui khám phá.</p>
+      <div class="row"><a class="btn primary big" href="#/">Vào học</a></div></header>
     <section class="status"><h2>Dự án đang ở đâu</h2><ul>
       <li>Đây là bản MVP thử nghiệm, chưa có trường pilot xác nhận.</li>
       <li>Chưa có số liệu về hiệu quả học tập.</li>
