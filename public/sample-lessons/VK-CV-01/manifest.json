@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
   "bundle_id": "VK-CV-01",
-  "bundle_version": "1.1.0",
+  "bundle_version": "1.2.0",
   "created_at": "2026-12-25",
-  "title": "Con vật",
+  "title": "Con vật quen thuộc",
   "subject": "Vui khám phá",
   "grade": "1-2",
   "language": "vi",
@@ -228,8 +228,8 @@
     {
       "path": "lesson.json",
       "type": "lesson",
-      "size_bytes": 25605,
-      "sha256": "ca0d057202be3b0325a73c078f4c883979a63dbc2ed420b866ba4082b3d99501"
+      "size_bytes": 25643,
+      "sha256": "37db67dcbaf6ee58672a7f96ebbcdece4361ca55219fe3648bd9c207fa0e268c"
     }
   ],
   "qa": {

@@ -8,7 +8,7 @@
   "play": "Trốn tìm",
   "guide": "Chạm vào con vật để nghe",
   "rounds": 6,
-  "title": "Con vật",
+  "title": "Con vật quen thuộc",
   "order": 2,
   "cover": "images/con-tho.webp",
   "grade": "1-2",
@@ -931,5 +931,6 @@
       },
       "audio": "audio/con-voi_hoi.mp3"
     }
-  ]
+  ],
+  "folder": "Con vật"
 }

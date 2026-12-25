@@ -8,8 +8,8 @@
   "play": "Tìm trên trời",
   "guide": "Chạm vào thẻ để nghe tên",
   "rounds": 6,
-  "title": "Trên trời",
-  "order": 2.2,
+  "title": "Động vật biết bay",
+  "order": 2.3,
   "cover": "images/dai-bang.webp",
   "grade": "1-2",
   "objectives": [
@@ -475,5 +475,6 @@
       },
       "audio": "audio/chuon-chuon_hoi.mp3"
     }
-  ]
+  ],
+  "folder": "Con vật"
 }

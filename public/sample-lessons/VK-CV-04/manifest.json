@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
   "bundle_id": "VK-CV-04",
-  "bundle_version": "1.0.0",
+  "bundle_version": "1.1.0",
   "created_at": "2026-12-25",
-  "title": "Dưới nước",
+  "title": "Động vật dưới nước",
   "subject": "Vui khám phá",
   "grade": "1-2",
   "language": "vi",
@@ -192,8 +192,8 @@
     {
       "path": "lesson.json",
       "type": "lesson",
-      "size_bytes": 19575,
-      "sha256": "dc21f9eded5135832477ce15188d2166113eff0299967507f42aa5791cba470e"
+      "size_bytes": 19614,
+      "sha256": "d04c8a51d189e5756a55884e8913441acb5b520c4d2064880d918afb46ae8141"
     }
   ],
   "qa": {

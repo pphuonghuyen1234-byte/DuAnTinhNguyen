@@ -138,18 +138,23 @@ export async function choose(main, alive, quiet) {
 
 /** Tên nhóm đứng trước bài đầu tiên của nhóm, ví dụ "a, b, c, e, ê". */
 const head = (l, before) => { const g = l.lesson.group || ''; return g !== (before?.lesson.group || '') ? `<h2 class="grp">${esc(g || 'Từ quanh em')}</h2>` : ''; };
-/** Trang riêng của môn: kéo xuống để chọn bài. */
+/** Trang có bài này: bài nằm trong một mục (ví dụ Con vật) thì về mục đó. */
+export const listOf = (l) => (l?.folder ? '#/mon/muc' : '#/mon');
+/** Trang riêng của môn: kéo xuống để chọn bài. Các bài cùng "folder" gom vào một ô, bấm vào mới hiện từng bài. */
 export async function subject(main, alive, quiet) {
   if (!quiet) await closeLesson();
-  const s = allSubjects.find((x) => x.id === state.subject), list = inSubject(s), done = await doneEver();
+  const s = allSubjects.find((x) => x.id === state.subject), all = inSubject(s), done = await doneEver();
+  const inside = /^#\/mon\/./.test(location.hash) ? state.folder : '', same = (l) => all.filter((x) => x.lesson.folder === l.lesson.folder);
+  const list = inside ? all.filter((l) => l.lesson.folder === inside) : all.filter((l) => !l.lesson.folder || same(l)[0] === l);
   const pics = await Promise.all(list.map(async (l) => {
     const u = await audio.fileUrl(l.bundle_id, l.lesson.cover) || await audio.fileUrl(l.bundle_id, l.lesson.vocabulary[0]?.image);
     return u ? `<img src="${u}" alt="" draggable="false">` : s.icon;
   }));
   if (!alive()) return;
-  main.innerHTML = `<section class="choose"><h1>${esc(s.name)}</h1><div class="list">${list.map((l, i) => `${head(l, list[i - 1])}<button class="les" data-i="${i}" data-id="${esc(l.bundle_id)}"><span class="pic">${pics[i]}</span><span class="nm"><small>Bài ${i + 1}</small><b>${esc(l.lesson.short || l.lesson.title)}</b></span>${done.has(l.bundle_id) ? star : ''}</button>`).join('')}</div>${state.loading ? '<p class="note">Đang tải thêm bài…</p>' : ''}</section>`;
-  $$('.les', main).forEach((el) => { el.style.background = s.bg; el.onclick = async () => { await startSession(list[el.dataset.i]); go('#/hoc'); }; });
-  if (!quiet && s.id !== 'khac') audio.playApp(`audio/${s.id}.mp3`).catch(() => {});
+  const box = (l) => (inside ? '' : l.lesson.folder);
+  main.innerHTML = `<section class="choose"><h1>${esc(inside || s.name)}</h1><div class="list">${list.map((l, i) => `${head(l, list[i - 1])}<button class="les" data-i="${i}" data-id="${esc(l.bundle_id)}"><span class="pic">${pics[i]}</span><span class="nm"><small>Bài ${i + 1}</small><b>${esc(box(l) || l.lesson.short || l.lesson.title)}</b>${box(l) ? `<span class="more">${same(l).length} bài</span>` : ''}</span>${(box(l) ? same(l) : [l]).every((x) => done.has(x.bundle_id)) ? star : ''}</button>`).join('')}</div>${state.loading ? '<p class="note">Đang tải thêm bài…</p>' : ''}</section>`;
+  $$('.les', main).forEach((el) => { el.style.background = s.bg; el.onclick = async () => { const l = list[el.dataset.i]; if (box(l)) { state.folder = l.lesson.folder; scrollTo(0, 0); return go('#/mon/muc'); } state.folder = l.lesson.folder || ''; await startSession(l); go('#/hoc'); }; });
+  if (!quiet && !inside && s.id !== 'khac') audio.playApp(`audio/${s.id}.mp3`).catch(() => {});
 }
 
 /* ---------- Chữ cái, ghép chữ, ghép từ ---------- */
@@ -397,7 +402,7 @@ export async function quiz(main, alive) {
     paintStars(now);
     if (newStar || more > 0) { fireworks(bonus ? 4 : 2, audio.bang); $('#stars').classList.add('up'); setTimeout(() => $('#stars').classList.remove('up'), 1200); }
     $('#hand').onclick = () => leaveStudent();
-    $('#more').onclick = () => go('#/mon');
+    $('#more').onclick = () => go(listOf(L));
     quietPush();
   };
   await show();

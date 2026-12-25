@@ -8,7 +8,7 @@ export async function about(main) {
     <section class="status"><h2>Dự án đang ở đâu</h2><ul>
       <li>Đây là bản MVP thử nghiệm, chưa có trường pilot xác nhận.</li>
       <li>Chưa có số liệu về hiệu quả học tập.</li>
-      <li>Tiếng Việt lớp 1 có bảng chữ cái, học chữ, ghép chữ, ghép từ đến Bài 30 của sách; ba môn còn lại mỗi môn một bài, đều cho lớp 1 và 2. Mục Vui khám phá có bảy trò chơi: màu sắc, con vật, con vật trên rừng, trên trời, dưới nước, loại quả, phương tiện. Các lớp 3, 4, 5 chưa có bài.</li>
+      <li>Tiếng Việt lớp 1 có bảng chữ cái, học chữ, ghép chữ, ghép từ đến Bài 30 của sách; ba môn còn lại mỗi môn một bài, đều cho lớp 1 và 2. Mục Vui khám phá có bảy trò chơi: màu sắc, loại quả, phương tiện và bốn bài con vật (quen thuộc, dưới nước, trong rừng, biết bay). Các lớp 3, 4, 5 chưa có bài.</li>
       <li>Bài mẫu chưa được giáo viên tiểu học duyệt. Giọng đọc hiện là giọng máy: bài Tiếng Việt tạo bằng ElevenLabs (elevenlabs.io), các bài khác và phần trò chơi bằng Supertonic 3.</li>
       <li>Hình minh họa của nhóm Bản Sáng, phần lớn tạo bằng công cụ AI.</li>
       <li>Không có AI chấm chữa. Nội dung song ngữ chỉ bật khi có người bản ngữ kiểm duyệt.</li></ul></section>

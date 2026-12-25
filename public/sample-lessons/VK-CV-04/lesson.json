@@ -8,8 +8,8 @@
   "play": "Tìm dưới nước",
   "guide": "Chạm vào thẻ để nghe tên",
   "rounds": 6,
-  "title": "Dưới nước",
-  "order": 2.3,
+  "title": "Động vật dưới nước",
+  "order": 2.1,
   "cover": "images/ca-heo.webp",
   "grade": "1-2",
   "objectives": [
@@ -689,5 +689,6 @@
       },
       "audio": "audio/rua-bien_hoi.mp3"
     }
-  ]
+  ],
+  "folder": "Con vật"
 }

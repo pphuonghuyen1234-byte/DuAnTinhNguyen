@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
   "bundle_id": "VK-CV-02",
-  "bundle_version": "1.0.0",
+  "bundle_version": "1.1.0",
   "created_at": "2026-12-25",
-  "title": "Trên rừng",
+  "title": "Động vật trong rừng",
   "subject": "Vui khám phá",
   "grade": "1-2",
   "language": "vi",
@@ -192,8 +192,8 @@
     {
       "path": "lesson.json",
       "type": "lesson",
-      "size_bytes": 18857,
-      "sha256": "c413198a1755d321880f4249bb06ff8462c30bd61ba9e17dfcd3cf7f822b418b"
+      "size_bytes": 18896,
+      "sha256": "a377d7a85d5d2c82f24e5c06016875f05772152c8f5d91fe2db9c6d75de571d1"
     }
   ],
   "qa": {

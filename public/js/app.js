@@ -3,7 +3,7 @@ import { $, ask, toast, esc } from './util.js';
 import * as db from './db.js';
 import { validateBundle, cmpVersion } from './bundle.js';
 import { stop as stopAudio, forget } from './audio.js';
-import { front, guest, choose, subject, learn, quiz, leaveStudent, inSession } from './student.js';
+import { front, guest, choose, subject, listOf, learn, quiz, leaveStudent, inSession } from './student.js';
 import { addNames } from './door.js';
 import { loadRoster, animalOf, nameOf } from './roster.js';
 import { teacher, lockTeacher } from './teacher.js';
@@ -39,7 +39,7 @@ export function dots(list, label = '') {
   el.innerHTML = list.map((c) => `<i class="${c}"></i>`).join('');
   if (label) el.setAttribute('aria-label', label); else el.removeAttribute('aria-label');
 }
-$('#home').onclick = () => { stopAudio(); go(state.lesson ? '#/mon' : state.subject ? '#/chon-bai' : '#/'); };
+$('#home').onclick = () => { stopAudio(); go(state.lesson ? listOf(state.lesson) : /^#\/mon\/./.test(location.hash) ? '#/mon' : state.subject ? '#/chon-bai' : '#/'); };
 export const setSyncing = (v) => { state.syncing = v; paintBar(); };
 
 $('#who').onclick = async () => {

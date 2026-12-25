@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
   "bundle_id": "VK-CV-03",
-  "bundle_version": "1.0.0",
+  "bundle_version": "1.1.0",
   "created_at": "2026-12-25",
-  "title": "Trên trời",
+  "title": "Động vật biết bay",
   "subject": "Vui khám phá",
   "grade": "1-2",
   "language": "vi",
@@ -156,8 +156,8 @@
     {
       "path": "lesson.json",
       "type": "lesson",
-      "size_bytes": 13308,
-      "sha256": "7f5971fcb3f486a42ad7fc9d77d08e4b8561ae4350ddc26e080934b30ce275ec"
+      "size_bytes": 13345,
+      "sha256": "06bc93a7c2ee028f3bc84fb2f1dd01795d8f18ef9098d83fafe9523d78184c65"
     }
   ],
   "qa": {

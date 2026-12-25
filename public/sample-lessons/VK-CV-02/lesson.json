@@ -8,8 +8,8 @@
   "play": "Tìm trong rừng",
   "guide": "Chạm vào thẻ để nghe tên",
   "rounds": 6,
-  "title": "Trên rừng",
-  "order": 2.1,
+  "title": "Động vật trong rừng",
+  "order": 2.2,
   "cover": "images/con-ho.webp",
   "grade": "1-2",
   "objectives": [
@@ -689,5 +689,6 @@
       },
       "audio": "audio/con-ran_hoi.mp3"
     }
-  ]
+  ],
+  "folder": "Con vật"
 }
