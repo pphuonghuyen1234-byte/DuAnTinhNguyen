@@ -1,7 +1,8 @@
 // Hai tab theo dõi của giáo viên: Tổng quan và Học sinh.
 import { $, $$, esc, toast, ask, download, fmtDate, fmtDuration } from './util.js';
 import * as db from './db.js';
-import { roster, inClass, currentClass, setClass, renameClass, nameOf, animalOf, find, patch, swapAnimal, removeStudent, tidy } from './roster.js';
+import { roster, inClass, currentClass, setClass, renameClass, nameOf, animalOf, find, patch, removeStudent, tidy } from './roster.js';
+import { ANIMALS, DUNG, MUC } from './animals.js';
 import { classStats, studentStats } from './insight.js';
 import { xlsx } from './xlsx.js';
 import { state, go } from './app.js';
@@ -69,8 +70,22 @@ export function sheet(d, s) {
 
 /* ---------- Học sinh ---------- */
 const rowOf = (x) => `<button class="srow" data-s="${x.id}">${face(x.id)}<span class="t"><b>${esc(nameOf(x.id))}</b><small>${x.answers ? `${STAR} ${x.stars} sao, đúng ngay ${p(x.rate)}` : 'chưa học bài nào'}</small></span>${x.help ? `<em>${HELP[x.help]}</em>` : ''}</button>`;
+/** Thẻ của từng em: con vật, tên em ở dưới, rồi tới kết quả. */
+const cardOf = (x) => { const a = animalOf(x.id); return `<button class="kidcard tc" data-s="${x.id}"><span class="o" style="background:${a.bg}">${a.svg}${x.help ? `<em>${HELP[x.help]}</em>` : ''}</span><b>${esc(guest ? a.name : nameOf(x.id))}</b><small>${guest ? 'Học thử' : esc(a.name)}</small><small>${x.answers ? `${STAR} ${x.stars}, đúng ngay ${p(x.rate)}` : 'chưa học'}</small></button>`; };
+/** Cô chọn con vật khác cho em, chỉ hiện con mà bạn cùng lớp chưa dùng, chia theo 4 mục. */
+function pickAnimal(s) {
+  const d = $('#dialog'), used = new Set(inClass(s.class).map((x) => x.avatar)), free = DUNG.filter((i) => !used.has(i));
+  return new Promise((done) => {
+    let got = -1;
+    d.innerHTML = `<div class="pick"><h2>Đổi con vật cho ${esc(s.name)}</h2><p>${free.length ? 'Các con chưa có bạn nào trong lớp dùng.' : 'Lớp đã dùng hết bộ hình.'}</p><div class="kho">${MUC.map((m, k) => { const l = free.filter((i) => ANIMALS[i].muc === k); return l.length ? `<h3>${m}</h3><div class="con">${l.map((i) => `<button data-k="${i}" style="background:${ANIMALS[i].bg}" aria-label="${esc(ANIMALS[i].name)}">${ANIMALS[i].svg}</button>`).join('')}</div>` : ''; }).join('')}</div><div class="row end"><button class="btn ghost" id="dlg-no">Giữ nguyên</button></div></div>`;
+    $$('.con button', d).forEach((b) => { b.onclick = () => { got = +b.dataset.k; d.close(); }; });
+    $('#dlg-no', d).onclick = () => d.close();
+    d.onclose = () => done(got);
+    d.showModal();
+  });
+}
 let open = '';
-const bindRows = (el, alive) => $$('.srow', el).forEach((b) => { b.onclick = () => { open = b.dataset.s; paneStudents(el, alive); scrollTo(0, 0); }; });
+const bindRows = (el, alive) => $$('.srow,.tc', el).forEach((b) => { b.onclick = () => { open = b.dataset.s; paneStudents(el, alive); scrollTo(0, 0); }; });
 export async function paneStudents(el, alive, fresh) {
   if (fresh) open = '';
   const d = await load();
@@ -78,7 +93,7 @@ export async function paneStudents(el, alive, fresh) {
   if (open) return one(el, alive, d);
   if (!d.ids.length && !roster().classes.length) return startEmpty(el);
   const s = classStats(d.ids, d.sessions, d.attempts, d.lessons);
-  el.innerHTML = `${picker(d)}<div class="card">${s.students.length ? `<div class="rows">${s.students.map(rowOf).join('')}</div><p class="hint">Xếp theo tên, không phải xếp hạng.</p>` : '<p>Lớp này chưa có em nào.</p>'}</div>${guest || !d.c ? '' : '<div class="row after"><button class="btn small ghost" id="ren">Đổi tên lớp</button></div>'}`;
+  el.innerHTML = `${picker(d)}${s.students.length ? `<p class="hint">${s.students.length} em, xếp theo tên. Bấm vào thẻ để xem kết quả hoặc đổi con vật.</p><div class="kids tcs">${s.students.map(cardOf).join('')}</div>` : '<div class="card"><p>Lớp này chưa có em nào.</p></div>'}${guest || !d.c ? '' : '<div class="row after"><button class="btn small ghost" id="ren">Đổi tên lớp</button></div>'}`;
   bindPicker(() => paneStudents(el, alive));
   bindRows(el, alive);
   if ($('#ren')) $('#ren').onclick = async () => { const n = await ask({ title: `Đổi tên ${d.c.name}`, body: 'Kết quả của các em vẫn giữ nguyên.', ok: 'Lưu', input: { label: 'Tên lớp mới' } }); if (n) { await renameClass(d.c.id, n); paneStudents(el, alive); } };
@@ -90,11 +105,11 @@ async function one(el, alive, d) {
     ${x.answers ? `<div class="grid2"><div class="card"><h2>Đúng ngay lần đầu</h2>${x.subjects.map((q) => `<div class="meter"><span>${esc(q.name)}</span><i><u style="width:${q.rate}%" class="${q.rate < 50 ? 'lo' : ''}"></u></i><b>${q.rate}%</b><small>${q.n} câu</small></div>`).join('')}</div>
       <div class="card"><h2>Hay nhầm</h2>${x.mixups.length ? `<p class="tags">${x.mixups.map((m) => `<span>${esc(m.right)} và ${esc(m.wrong)} <small>${m.n} lần</small></span>`).join('')}</p>` : '<p>Chưa có câu nào chọn sai.</p>'}</div></div>` : ''}
     ${x.recent.length ? `<div class="card"><h2>Sổ sao và điểm</h2><p class="hint">Tự ghi mỗi khi em học. Học lại bài cũ thì chỉ cộng phần cao hơn lần trước.</p><ul class="recent">${x.recent.slice(0, 15).map((r) => `<li><b>${lessonName(r)}</b>${gain(r)}<span>${fmtDate(r.ts)}, ${fmtDuration(r.ms)}${r.n ? `, đúng ngay ${r.ok}/${r.n} câu` : ', mới nghe bài'}${r.completed ? '' : ', chưa xong'}</span></li>`).join('')}</ul></div>` : '<div class="card"><p>Em chưa học bài nào trên máy này.</p></div>'}
-    <div class="row after">${inList ? `<button class="btn small ghost" id="rn">Sửa tên</button><button class="btn small ghost" id="av">Đổi con vật khác</button>` : ''}<button class="btn small danger" id="rm">Xóa em và kết quả</button></div>`;
+    <div class="row after">${inList ? `<button class="btn small ghost" id="rn">Sửa tên</button><button class="btn small ghost" id="av">Đổi con vật</button>` : ''}<button class="btn small danger" id="rm">Xóa em và kết quả</button></div>`;
   $('#bk').onclick = () => { open = ''; again(); };
   if (inList) {
     $('#rn').onclick = async () => { const n = tidy(await ask({ title: 'Sửa tên gọi', body: `Đang là ${inList.name}.`, ok: 'Lưu', input: { label: 'Tên gọi mới' } })); if (n) { await patch(id, { name: n }); again(); } };
-    $('#av').onclick = async () => { await swapAnimal(id); again(); };
+    $('#av').onclick = async () => { const k = await pickAnimal(inList); if (k >= 0) { await patch(id, { avatar: k }); again(); } };
   }
   $('#rm').onclick = async () => {
     if (!(await ask({ title: `Xóa ${nameOf(id)}?`, body: 'Tên, lượt học và câu trả lời của em sẽ bị xóa khỏi máy này, không khôi phục được.', ok: 'Xóa', danger: true, mustType: 'XOA' }))) return;

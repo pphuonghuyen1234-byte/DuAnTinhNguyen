@@ -1,12 +1,19 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync } from 'node:fs';
+import { clean } from '../public/js/roster.js';
 import { ANIMALS, GUEST, DUNG, MUC, nextAnimal } from '../public/js/animals.js';
 const lop = (n, seed = 0) => { const u = []; for (let k = 0; k < n; k++) u.push(nextAnimal(u, (k * 37 + seed) % DUNG.length)); return u; };
 test('12 thẻ đầu giữ nguyên chỗ, vì em đã lưu số thứ tự', () => assert.deepEqual(GUEST.map((a) => a.name), ['Gấu Nâu', 'Chim Sẻ', 'Sóc Nhỏ', 'Thỏ Trắng', 'Hươu Con', 'Voi Con', 'Nhím Nhỏ', 'Hổ Con', 'Cáo Nhỏ', 'Rùa Con', 'Cú Nhỏ', 'Khỉ Con']));
-test('có đủ 90 con, đủ hình, tên không trùng', () => {
-  assert.equal(ANIMALS.length, 90); assert.equal(new Set(ANIMALS.map((a) => a.name)).size, 90);
-  for (const a of ANIMALS) { const src = a.svg.match(/src="([^"]+)"/)[1]; assert.ok(existsSync(new URL('../public/' + src, import.meta.url)), src); assert.ok(MUC[a.muc] && a.loai); }
+const RIENG = ANIMALS.filter((a) => a.gop === undefined);
+test('64 con khác nhau, đủ hình, tên không trùng; 26 chỗ đã gộp vẫn giữ số thứ tự', () => {
+  assert.equal(ANIMALS.length, 90); assert.equal(RIENG.length, 64); assert.equal(new Set(RIENG.map((a) => a.name)).size, 64); assert.equal(new Set(RIENG.map((a) => a.svg)).size, 64);
+  for (const a of RIENG) { const src = a.svg.match(/src="([^"]+)"/)[1]; assert.ok(existsSync(new URL('../public/' + src, import.meta.url)), src); assert.ok(MUC[a.muc] && a.loai); }
+  for (const a of ANIMALS) if (a.gop !== undefined) assert.equal(ANIMALS[a.gop].gop, undefined);
+});
+test('em đang giữ con đã gộp thì được đổi, cả lớp vẫn không trùng', () => {
+  const id = (n) => 'HS-0000000' + n, d = clean({ classes: [{ id: 'AAAAAAAA', name: 'Lớp 1A' }], students: [11, 58, 70, 36].map((avatar, n) => ({ id: id(n + 1), name: 'Em ' + n, class: 'AAAAAAAA', avatar })) });
+  const v = d.students.map((s) => s.avatar); assert.equal(v[0], 11); assert.equal(new Set(v).size, 4); for (const i of v) assert.equal(ANIMALS[i].gop, undefined);
 });
 test('lớp 45 em: không trùng hình, không trùng loài', () => { for (let s = 0; s < 40; s++) { const u = lop(45, s); assert.equal(new Set(u).size, 45); assert.equal(new Set(u.map((i) => ANIMALS[i].loai)).size, 45); } });
 test('lớp đông hơn thì vẫn không trùng hình cho tới khi hết bộ', () => { const u = lop(DUNG.length); assert.equal(new Set(u).size, DUNG.length); assert.equal(lop(DUNG.length + 5).length, DUNG.length + 5); });

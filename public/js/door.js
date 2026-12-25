@@ -2,7 +2,7 @@
 import { $, $$, esc, toast, download } from './util.js';
 import { xlsx } from './xlsx.js';
 import { readFile, readText, group, className } from './listfile.js';
-import { roster, inClass, currentClass, setClass, addClass, addStudents, animalOf } from './roster.js';
+import { roster, inClass, currentClass, setClass, addClass, addStudents, animalOf, find } from './roster.js';
 import { state, go, keepAwake } from './app.js';
 import { needTeacher } from './teacher.js';
 import * as db from './db.js';
@@ -22,16 +22,29 @@ export async function names(main, alive = () => true) {
   main.innerHTML = `<section class="names">${hello('Em bấm vào tên mình nhé!')}
     ${many ? `<div class="tabs center" role="group" aria-label="Lớp">${roster().classes.map((x) => `<button class="tab" data-c="${x.id}" aria-pressed="${x === c}">${esc(x.name)}</button>`).join('')}</div>` : ''}
     <h1>Em tên gì?${c && !many ? ` <span class="chip2">${esc(c.name)}</span>` : ''}</h1>
-    ${list.length ? `<div class="kids">${list.map((s) => { const a = animalOf(s.id); return `<button class="kidcard" data-id="${s.id}"><span class="face">${a.svg}</span><b>${esc(s.name)}</b>${stars(s.id)}</button>`; }).join('')}</div>` : '<p class="note center">Lớp chưa có tên bạn nào. Nhờ cô thầy nhập tên giúp em nhé.</p>'}
+    ${list.length ? `<div class="kids">${list.map((s) => { const a = animalOf(s.id); return `<button class="kidcard" data-id="${s.id}"><span class="o">${a.svg}</span><b>${esc(s.name)}</b>${stars(s.id)}</button>`; }).join('')}</div>` : '<p class="note center">Lớp chưa có tên bạn nào. Nhờ cô thầy nhập tên giúp em nhé.</p>'}
     <div class="stack"><a class="btn big ${list.length ? 'ghost' : 'primary'}" href="#/them-ten">Không thấy tên em</a><a class="btn big ghost" href="#/thu">Học thử, không cần tên</a></div><nav class="foot"><a href="#/gioi-thieu">Về Bản Sáng</a></nav></section>`;
   $$('.kidcard', main).forEach((b) => {
-    const a = animalOf(b.dataset.id);
-    $('.face', b).style.background = a.bg;
-    b.onclick = () => enter(b.dataset.id);
+    $('.o', b).style.background = animalOf(b.dataset.id).bg;
+    b.onclick = async () => { if (await isMe(b.dataset.id)) enter(b.dataset.id); };
   });
   $$('.tab', main).forEach((b) => { b.onclick = async () => { await setClass(b.dataset.c); names(main); }; });
 }
-/** Chọn tên là vào học luôn, con vật đã được gán sẵn. */
+/** Hỏi lại trước khi vào học, để em không vào nhầm tên bạn. */
+function isMe(id) {
+  if (!state.lessons.length) return true;                     // enter() sẽ báo máy chưa có bài
+  const s = find(id), a = animalOf(id), d = $('#dialog');
+  return new Promise((done) => {
+    let ok = false;
+    d.innerHTML = `<div class="me"><span class="kidcard"><span class="o">${a.svg}</span><b>${esc(s.name)}</b></span><h2>Em là ${esc(s.name)} phải không?</h2><div class="stack"><button class="btn primary big" id="dlg-ok">Đúng rồi</button><button class="btn ghost big" id="dlg-no">Chọn lại</button></div></div>`;
+    $('.o', d).style.background = a.bg;
+    $('#dlg-ok', d).onclick = () => { ok = true; d.close(); };
+    $('#dlg-no', d).onclick = () => d.close();
+    d.onclose = () => done(ok);
+    d.showModal();
+  });
+}
+/** Con vật đã được gán sẵn, vào học luôn. */
 function enter(id) {
   if (!state.lessons.length) return toast(state.loading ? 'Bài đang tải, em chờ một chút nhé.' : 'Máy chưa có bài học. Nhờ thầy cô nạp bài.', state.loading ? '' : 'bad');
   state.student = id;

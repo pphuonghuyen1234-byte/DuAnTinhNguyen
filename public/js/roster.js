@@ -21,6 +21,13 @@ export function clean(d) {
   const ids = new Set(classes.map((c) => c.id));
   const students = d.students.filter((s) => s && /^HS-[0-9A-Z]{8}$/.test(s.id) && ids.has(s.class) && tidy(s.name))
     .map((s) => ({ id: s.id, name: tidy(s.name), class: s.class, avatar: Number.isInteger(s.avatar) && ANIMALS[s.avatar] ? s.avatar : DUNG[stamp(s.id).animal], ts: +s.ts || 0 }));
+  // Em đang giữ con vật đã gộp thì nhận con được giữ lại; bạn cùng lớp dùng con đó rồi thì nhận con khác.
+  for (const s of students) {
+    const to = ANIMALS[s.avatar].gop;
+    if (to === undefined) continue;
+    const used = students.filter((x) => x !== s && x.class === s.class).map((x) => x.avatar);
+    s.avatar = used.includes(to) || ANIMALS[to].kho ? nextAnimal(used.filter((i) => ANIMALS[i].gop === undefined), to) : to;
+  }
   return { classes, students, cur: ids.has(d.cur) ? d.cur : classes[0]?.id || '' };
 }
 
@@ -68,11 +75,6 @@ export async function addStudents(names, cid) {
   }
   R.students.push(...added); await save();
   return { added, dup };
-}
-/** Đổi sang con vật khác mà bạn cùng lớp chưa dùng. */
-export async function swapAnimal(id) {
-  const s = find(id);
-  if (s) await patch(id, { avatar: nextAnimal(inClass(s.class).filter((x) => x.id !== id).map((x) => x.avatar), DUNG.indexOf(s.avatar) + 1, s.avatar) });
 }
 export async function patch(id, v) { const s = find(id); if (s) { Object.assign(s, v); await save(); } }
 /** Xóa em khỏi lớp cùng toàn bộ kết quả học. */
