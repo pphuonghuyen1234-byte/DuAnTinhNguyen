@@ -8,9 +8,10 @@ function run(bundle, marks, { completed = true, student = 'HS-01', demo } = {}) 
   return { s: { id, student, bundle_id: bundle, ts, completed, demo }, a: [...marks].flatMap((m, i) => m === '.' ? [] : m === '1' ? [{ session: id, student, question: 'q' + (i + 1), correct: true, try: 1, ts: ts + i, demo }] : [{ session: id, student, question: 'q' + (i + 1), correct: false, try: 1, ts: ts + i, demo }, { session: id, student, question: 'q' + (i + 1), correct: true, try: 2, ts: ts + i + .5, demo }]) };
 }
 const R = (...runs) => { const w = reckon('HS-01', runs.map((r) => r.s), runs.flatMap((r) => r.a)); return [w.stars, w.points]; };
-test('xong bài được 1 sao, đúng ngay 5 câu thêm 1 điểm', () => { assert.deepEqual(R(run('A', '11111')), [1, 1]); assert.deepEqual(R(run('A', '11011')), [1, 0]); });
-test('bài 6 câu, đúng ngay 5 câu là được điểm', () => assert.deepEqual(R(run('A', '110111')), [1, 1]));
-test('học lại không cộng thêm sao, nhưng lấy được điểm còn thiếu', () => assert.deepEqual(R(run('A', '10111'), run('A', '11111'), run('A', '11111')), [1, 1]));
-test('đủ 5 điểm đổi 1 sao, điểm đếm lại', () => { const five = ['A', 'B', 'C', 'D', 'E'].map((b) => run(b, '11111')); assert.deepEqual(R(...five), [6, 0]); assert.deepEqual(R(...five, run('F', '11111')), [7, 1]); });
-test('học dở hôm trước, hôm sau học tiếp là một lượt', () => { assert.deepEqual(R(run('A', '111..', { completed: false }), run('A', '...11')), [1, 1]); assert.deepEqual(R(run('A', '110..', { completed: false }), run('A', '..111')), [1, 0]); });
-test('không tính bài dở, thẻ khác, dữ liệu giả lập', () => assert.deepEqual(R(run('A', '11111', { completed: false }), run('B', '11111', { student: 'HS-02' }), run('C', '11111', { demo: true })), [0, 0]));
+test('đúng 3 câu liền được 1 điểm', () => { assert.deepEqual(R(run('A', '11100')), [1, 1]); assert.deepEqual(R(run('A', '11011')), [1, 0]); assert.deepEqual(R(run('A', '01110')), [1, 1]); });
+test('6 câu đúng liền được 2 điểm', () => assert.deepEqual(R(run('A', '111111')), [1, 2]));
+test('chưa xong bài vẫn có điểm, chưa có sao', () => assert.deepEqual(R(run('A', '111', { completed: false })), [0, 1]));
+test('học lại không cộng dồn, lấy lượt nhiều điểm nhất', () => assert.deepEqual(R(run('A', '11011'), run('A', '11111'), run('A', '11111')), [1, 1]));
+test('đủ 5 điểm đổi 1 sao, điểm đếm lại', () => { const five = ['A', 'B', 'C', 'D', 'E'].map((b) => run(b, '11111')); assert.deepEqual(R(...five), [6, 0]); assert.deepEqual(R(...five, run('F', '111111')), [7, 2]); });
+test('học dở hôm trước, hôm sau học tiếp vẫn giữ chuỗi', () => assert.deepEqual(R(run('A', '011..', { completed: false }), run('A', '...10')), [1, 1]));
+test('không tính thẻ khác, dữ liệu giả lập', () => assert.deepEqual(R(run('B', '11111', { student: 'HS-02' }), run('C', '11111', { demo: true })), [0, 0]));

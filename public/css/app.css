@@ -139,6 +139,7 @@ dialog{border:0;border-radius:22px;padding:26px;max-width:460px;width:calc(100% 
 .cheer{width:64px;height:64px;flex:none;animation:hop .5s ease-in-out 4}.cheer svg{width:100%;height:100%}.done .pic{animation:hop .6s ease-in-out 3}
 .gift{display:flex;justify-content:center;gap:12px}.gift .sao{width:92px;height:92px;stroke-width:.6;animation:pop .7s}.done .won{font-size:25px;font-weight:700;margin:4px 0 16px}.done h1{margin-bottom:10px}
 .pts{display:flex;gap:10px;justify-content:center}.pts i{width:34px;height:34px;border-radius:50%;background:#fff;border:3px solid var(--line)}.pts .on{background:var(--leaf);border-color:var(--leaf)}.pts .new{animation:pop .7s .4s both}.done .how{font-size:20px;margin:10px 0 22px}
+.run{display:flex;align-items:center;gap:7px;margin-top:7px}.run i{width:18px;height:18px;border-radius:50%;background:#fff;border:2.5px solid var(--leaf)}.run .on{background:#F2A51E;border-color:#C97F08}.run em{font-style:normal;font-weight:800;color:var(--moss);background:#FFD978;border-radius:12px;padding:1px 10px;margin-left:4px;animation:pop .6s}
 @keyframes hop{50%{transform:translateY(-16px) scale(1.06)}}@keyframes pop{0%{transform:scale(.3)}60%{transform:scale(1.3)}}
 @media(max-width:760px){
  .kid .bar .steps i{flex-basis:20px}.cheer{width:52px;height:52px}.stars{padding:4px 10px 4px 6px;font-size:19px}.gift .sao{width:76px;height:76px}.done{padding-top:4px}.done .pic{width:150px;height:150px;margin-bottom:12px;padding:16px}

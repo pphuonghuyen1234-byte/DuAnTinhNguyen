@@ -6,7 +6,7 @@ import { ANIMALS } from './animals.js';
 import { state, go, paintBar, keepAwake, dots } from './app.js';
 import { quietPush } from './lan.js';
 import { allSubjects, subjectOf } from './subjects.js';
-import { reckon, NEED } from './rewards.js';
+import { reckon, NEED, RUN } from './rewards.js';
 import { fireworks, clearFireworks } from './fireworks.js';
 
 export const GROUPS = ['Xanh', 'Vàng', 'Đỏ', 'Tím'];
@@ -287,7 +287,9 @@ async function handsFree(main, alive, done) {
 
 /* ---------- 4. Bài tập ---------- */
 export async function quiz(main, alive) {
-  const L = state.lesson, P = ses.progress;
+  const L = state.lesson, P = ses.progress, start = await rewards();
+  let total = start.total;
+  if (!alive()) return;
   const nextQ = () => L.questions.findIndex((q) => !P.done.includes(q.id));
   const show = async () => {
     const i = nextQ();
@@ -320,10 +322,11 @@ export async function quiz(main, alive) {
         const gap = $('.gap', main), right = q.options.find((o) => o.id === choice);
         if (gap) { gap.innerHTML = glyph(right.tone || right.text); gap.classList.add('full'); }
         $$('.opt', main).forEach((x) => { x.disabled = true; });
-        const lastOne = nextQ() < 0;
-        fb.innerHTML = `<div class="fb ok"><span class="cheer">${animalOf(state.student).svg}</span><p><b>Đúng rồi, bé giỏi quá!</b>${q.explain_right ? ` ${esc(q.explain_right)}` : ''}</p><button class="btn round dark" id="go" aria-label="${lastOne ? 'Hoàn thành' : 'Câu tiếp theo'}">${ICON.next}</button></div>`;
+        const lastOne = nextQ() < 0, w = await rewards(), up = w.total > total, run = up ? RUN : w.streak(L.bundle_id);
+        total = w.total; paintStars(w);
+        fb.innerHTML = `<div class="fb ok"><span class="cheer">${animalOf(state.student).svg}</span><p><b>Đúng rồi, bé giỏi quá!</b>${q.explain_right ? ` ${esc(q.explain_right)}` : ''}<span class="run" role="img" aria-label="${run} câu đúng liền">${Array.from({ length: RUN }, (_, k) => `<i class="${k < run ? 'on' : ''}"></i>`).join('')}${up ? '<em>+1 điểm</em>' : ''}</span></p><button class="btn round dark" id="go" aria-label="${lastOne ? 'Hoàn thành' : 'Câu tiếp theo'}">${ICON.next}</button></div>`;
         const here = $('#go');
-        fireworks(1, audio.bang);
+        fireworks(up ? 2 : 1, audio.bang);
         // Khen trước, rồi đọc lại đáp án. Em bấm sang câu khác thì thôi, không đọc đè.
         praise().then(() => { if (alive() && here.isConnected && (q.audio_right || q.explain_right)) say({ path: q.audio_right, text: q.explain_right, rate: 1 }); });
         here.onclick = () => { here.remove(); clearFireworks(); audio.stop(); show(); };
@@ -343,7 +346,7 @@ export async function quiz(main, alive) {
     const was = await rewards();
     ses.rec.completed = true; await touch();
     const now = await rewards(), id = L.bundle_id;
-    const newStar = !was.lessons.has(id), newPoint = !was.pointed.has(id) && now.pointed.has(id), bonus = newPoint && now.points === 0;
+    const newStar = !was.lessons.has(id), more = now.total - start.total, bonus = Math.floor(now.total / NEED) > Math.floor(start.total / NEED), lit = bonus && !now.points ? NEED : now.points;
     await db.clearProgress(state.student, L.bundle_id);
     const a = animalOf(state.student);
     if (!alive()) return;
@@ -351,12 +354,12 @@ export async function quiz(main, alive) {
     main.innerHTML = `<section class="done"><div class="pic">${a.svg}</div><h1>${bonus ? `Đủ ${NEED} điểm rồi!` : 'Em học xong rồi!'}</h1>
       <div class="gift">${ICON.star}${bonus && newStar ? ICON.star : ''}</div>
       <p class="won">${bonus ? `Em được ${newStar ? 2 : 1} ngôi sao` : newStar ? 'Em được 1 ngôi sao' : 'Bài này em đã có sao'}</p>
-      ${L.questions.length >= NEED ? `<div class="pts" role="img" aria-label="${bonus ? NEED : now.points} trên ${NEED} điểm">${Array.from({ length: NEED }, (_, k) => `<i class="${k < (bonus ? NEED : now.points) ? 'on' : ''}${newPoint && k === (bonus ? NEED : now.points) - 1 ? ' new' : ''}"></i>`).join('')}</div>
-      <p class="how">${newPoint ? `Đúng ngay ${NEED} câu, thêm 1 điểm` : now.pointed.has(id) ? 'Bài này em đã có điểm' : `Lần sau đúng ngay ${NEED} câu, em được 1 điểm`}</p>` : ''}
+      <div class="pts" role="img" aria-label="${lit} trên ${NEED} điểm">${Array.from({ length: NEED }, (_, k) => `<i class="${k < lit ? 'on' : ''}${k < lit && k >= lit - more ? ' new' : ''}"></i>`).join('')}</div>
+      <p class="how">${more > 0 ? `Em được thêm ${more} điểm` : `Đúng ${RUN} câu liền, em được 1 điểm`}</p>
       <div class="row center"><button class="btn primary big" id="more">Học tiếp</button><button class="btn ghost big" id="hand">Đưa máy cho bạn</button></div></section>`;
     $('.pic', main).style.background = a.bg;
     paintStars(now);
-    if (newStar || newPoint) { fireworks(bonus ? 4 : 2, audio.bang); $('#stars').classList.add('up'); setTimeout(() => $('#stars').classList.remove('up'), 1200); }
+    if (newStar || more > 0) { fireworks(bonus ? 4 : 2, audio.bang); $('#stars').classList.add('up'); setTimeout(() => $('#stars').classList.remove('up'), 1200); }
     $('#hand').onclick = () => leaveStudent();
     $('#more').onclick = () => go('#/mon');
     quietPush();
