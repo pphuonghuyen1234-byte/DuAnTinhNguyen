@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "bundle_id": "VK-PT-01",
-  "bundle_version": "1.0.0",
+  "bundle_version": "1.1.0",
   "created_at": "2026-12-25",
   "title": "Phương tiện",
   "subject": "Vui khám phá",
@@ -132,68 +132,68 @@
     {
       "path": "images/may-bay.webp",
       "type": "image",
-      "size_bytes": 24210,
-      "sha256": "1ed24107957462a38bf95d515ddd4bc72183227b80f7339ed25811b1b684a311"
+      "size_bytes": 10784,
+      "sha256": "4e404c7c847456ec7342598afa8d3e50c26b470dfec97f1c254c0a9f09ad8e63"
     },
     {
       "path": "images/o-to.webp",
       "type": "image",
-      "size_bytes": 11348,
-      "sha256": "9f13cedefb51c1b0ffb20011e2d1b975d34be9cf3b86a11542cf8bf6b3411d60"
+      "size_bytes": 7610,
+      "sha256": "3e6218576ee5883d5593438bbdb32d7c7d0ad19c3978bf448b8bc0925d472d14"
     },
     {
       "path": "images/tau-hoa.webp",
       "type": "image",
-      "size_bytes": 22124,
-      "sha256": "f3d95bc23c5838139e0d08e1547f5f83a5e12b229c3b9170be7a9d86544723ad"
+      "size_bytes": 13100,
+      "sha256": "57819d3598641eb3b406d0c938e3d96002ef66166f3731a36d2c8202850b6b9d"
     },
     {
       "path": "images/tau-thuy.webp",
       "type": "image",
-      "size_bytes": 22608,
-      "sha256": "3cfb37ee32db4be57912a5a7b17c60cbdb8b13a69387d7afd0157c64e2ca791c"
+      "size_bytes": 9502,
+      "sha256": "a7840a0927d0c01f9611916457cd8693b583e8067b553eb99471837f7fa38ea0"
     },
     {
       "path": "images/thuyen-buom.webp",
       "type": "image",
-      "size_bytes": 16384,
-      "sha256": "f0d5f5dc41069ffa53cfadcd288e96160dd19be099266ffb76269ca2888491da"
+      "size_bytes": 9622,
+      "sha256": "6f6ee2b2ef3d23e17c159a06eb19da3dc345e48be0f8f50619d6c1cc6c4ff738"
     },
     {
       "path": "images/truwc-thawng.webp",
       "type": "image",
-      "size_bytes": 19464,
-      "sha256": "ba26eb25ee5174a1cdf8786effac8d76851358e795b62c0d8374d0f7fc8f2a2e"
+      "size_bytes": 9080,
+      "sha256": "6df3315ad1588294055657355cfdd2df446d2526a9af401755a2212dbb888536"
     },
     {
       "path": "images/xe-buyt.webp",
       "type": "image",
-      "size_bytes": 12904,
-      "sha256": "61a73a0581e2d7821f8e3e360310107810d95ef47cb93d6eb4d242761f5f88b3"
+      "size_bytes": 7932,
+      "sha256": "1f324e0cf3077bc19acaa4f1657338645860e6c1fec24e1f6609c8b5cb77ee35"
     },
     {
       "path": "images/xe-ddap.webp",
       "type": "image",
-      "size_bytes": 27600,
-      "sha256": "d3de98bc2fe7b096f9bc972383eb416f052f08ebb5275a07ac5cf913d0e1466e"
+      "size_bytes": 11648,
+      "sha256": "fcdc1e5707386ce8651b5a6a74b925a2da84c5bace5bbc899143b5f1b3924be1"
     },
     {
       "path": "images/xe-may.webp",
       "type": "image",
-      "size_bytes": 20134,
-      "sha256": "21b1ca9a2a9d7ee1d77e1c068de5d094b8711820b7b79b22463eb2f5d53015ef"
+      "size_bytes": 10492,
+      "sha256": "e4fa35e85f9de2c64bce17ed680ef4d3ac7d894eaf7085109492702844e1fec5"
     },
     {
       "path": "images/xe-tai.webp",
       "type": "image",
-      "size_bytes": 11242,
-      "sha256": "48d62e4764cf9edcafedeecd0ba53a28f3a8f12882f5c6ea0dbdc6b313c763a4"
+      "size_bytes": 6898,
+      "sha256": "7b660b1e371a1a9af87264c782370a1d14bea11982253553affc3cd5e23d2495"
     },
     {
       "path": "lesson.json",
       "type": "lesson",
-      "size_bytes": 18459,
-      "sha256": "2d93b4a67fc81267fa1e4b7533c5600588a74caf843b3db3424ef66ed0a90ddb"
+      "size_bytes": 18476,
+      "sha256": "f7a0672f3d2490c9257246241790400f0887c1655374e927051ca4a88c6a3813"
     }
   ],
   "qa": {

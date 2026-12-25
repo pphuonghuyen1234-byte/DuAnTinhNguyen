@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "bundle_id": "VK-MS-01",
-  "bundle_version": "1.0.0",
+  "bundle_version": "1.1.0",
   "created_at": "2026-12-25",
   "title": "Màu sắc",
   "subject": "Vui khám phá",
@@ -132,62 +132,62 @@
     {
       "path": "images/mau-cam.webp",
       "type": "image",
-      "size_bytes": 12846,
-      "sha256": "cfc62d33fc10ef6858ab4507f3ee6a2aa55b6627f73856be6b08d5c86c9d241b"
+      "size_bytes": 14220,
+      "sha256": "cc44ccb3f568f36680d56c454d7149b36d5cdc91b0e22c21c4ecb0b282c2c379"
     },
     {
       "path": "images/mau-dden.webp",
       "type": "image",
-      "size_bytes": 11486,
-      "sha256": "0201e581e8c9454470c57b4e13a9698830df345bcdb3c32079319e03e48054f4"
+      "size_bytes": 12592,
+      "sha256": "c7d8a8fc97eb23c9c77dd8811f48913439bfc9be07afebbdce7b29758d44e5ad"
     },
     {
       "path": "images/mau-ddo.webp",
       "type": "image",
-      "size_bytes": 12872,
-      "sha256": "c459924f592f6be8800bca49f1b1d7544ad324ac79aeb1de0ee5e263674e2386"
+      "size_bytes": 14092,
+      "sha256": "9859cbdf177832c17dc8d31037732e2b7eeb381d3884959c160c4e8675e44b9c"
     },
     {
       "path": "images/mau-hong.webp",
       "type": "image",
-      "size_bytes": 11520,
-      "sha256": "df9c16dc63acbabef0158c670e995533a27e72ff9b87bc4723f1735de1c6057c"
+      "size_bytes": 12764,
+      "sha256": "d17044c951e0111423d8dbef5a1725a488115025d57297eb211f5fe3f9095197"
     },
     {
       "path": "images/mau-nau.webp",
       "type": "image",
-      "size_bytes": 12250,
-      "sha256": "99c0a45fab3b6e914f0c6a677d1bedbd30968e02518cd1a0fd25fb8f65feb208"
+      "size_bytes": 13418,
+      "sha256": "5b64cde27bccaa4604bf08fb691f896b0d78940c8f8f7b4cbd7c091d6a1ae683"
     },
     {
       "path": "images/mau-tim.webp",
       "type": "image",
-      "size_bytes": 12552,
-      "sha256": "11590461e97ef6a3adc6ee0aa134ac41c2e7fc77b49a92ee16fc640fe5400f08"
+      "size_bytes": 13664,
+      "sha256": "526cce49eecdacfa7c0e5997b106b2ba5e3dec573e0a45d71b131242dabc74d3"
     },
     {
       "path": "images/mau-trawng.webp",
       "type": "image",
-      "size_bytes": 11872,
-      "sha256": "55df25b91b39afaa02fef434a17611118a643ffd7b38ec87542807da7382b5d7"
+      "size_bytes": 7928,
+      "sha256": "ab7f4f4b1bc769b01090f744a71c92bb82c1bd3bfb0aab0af330b3ce20b57ac7"
     },
     {
       "path": "images/mau-vang.webp",
       "type": "image",
-      "size_bytes": 12246,
-      "sha256": "503727d453a7321e5b4afa54de2d07bea18ef43f39946460cd5f63f6e0b7569e"
+      "size_bytes": 13752,
+      "sha256": "ff085d270055dfa5869fb7753aaeccba19d91669f709c37b01e02e290678f8fd"
     },
     {
       "path": "images/mau-xanh-duwowng.webp",
       "type": "image",
-      "size_bytes": 12834,
-      "sha256": "848975201b233dd848cd6de97e3edfbe7adc5392ef4d571052fb5a5654c8cd24"
+      "size_bytes": 14068,
+      "sha256": "b1cdca28c6769a4b26e532749112f46471e6da1604a721aa7b37d71b5349d5a1"
     },
     {
       "path": "images/mau-xanh-la.webp",
       "type": "image",
-      "size_bytes": 12222,
-      "sha256": "57927c661b6a716686a0dd1dccc5351f59ca9da816ea381c53eecb721b720259"
+      "size_bytes": 13454,
+      "sha256": "dabd46e8f988025065f4c26fabe3afd7c58e087d4f734e3ed9d532391daf8e3f"
     },
     {
       "path": "lesson.json",

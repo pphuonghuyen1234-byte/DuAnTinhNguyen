@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "bundle_id": "VK-CV-01",
-  "bundle_version": "1.0.0",
+  "bundle_version": "1.1.0",
   "created_at": "2026-12-25",
   "title": "Con vật",
   "subject": "Vui khám phá",
@@ -156,74 +156,74 @@
     {
       "path": "images/con-bo.webp",
       "type": "image",
-      "size_bytes": 18588,
-      "sha256": "1beb9c930bf197319fdd4cd48f5be7ee62c0b1827314cb50dd840e2236132801"
+      "size_bytes": 17766,
+      "sha256": "df35e4f2e1f47d37ef2798d364c8b34cc58a0501000195c24c0d59d534f31222"
     },
     {
       "path": "images/con-cho.webp",
       "type": "image",
-      "size_bytes": 23570,
-      "sha256": "221ebcfd3c706523dcc39e518ccc733b2fcd983f4c8948a851b6cae10d389fbb"
+      "size_bytes": 24196,
+      "sha256": "bb3b55fa420e65699da339675c93c22cce1e98df8315189a082af301f762f02f"
     },
     {
       "path": "images/con-de.webp",
       "type": "image",
-      "size_bytes": 23512,
-      "sha256": "3c7ebebf08ac260179cf141a1cfa2552c5d695d113fbda44deb226d2eb95dc4e"
+      "size_bytes": 24080,
+      "sha256": "b35330e3755bb5d7818edc7a7277bbff058aa328b1e32811d51fd0673c641fba"
     },
     {
       "path": "images/con-ga.webp",
       "type": "image",
-      "size_bytes": 21270,
-      "sha256": "e927d2614608650a58b009a5dfb2a48230ceed1ed8323a9fc38c2a5c2706281d"
+      "size_bytes": 21976,
+      "sha256": "552687a02a693ea4ce7feb1d06e3ff6188e3a4caccdce4bd363d4ecee8c9c37f"
     },
     {
       "path": "images/con-khi.webp",
       "type": "image",
-      "size_bytes": 19284,
-      "sha256": "7fcec681864bd9124562112044b05a33e42676306cf9e4da86779ffeab445ca7"
+      "size_bytes": 21892,
+      "sha256": "231e8de85ec5baa81a964beb960dce9ee60e5e4d5aecfb626a778a0216ce0a2e"
     },
     {
       "path": "images/con-lown.webp",
       "type": "image",
-      "size_bytes": 20284,
-      "sha256": "34f61e7faf78b6d435e30dbe7c7a2cd4137b5b08cd001803f03532c5f2fc6f10"
+      "size_bytes": 21180,
+      "sha256": "63beca721291425466a4e2fa72edcff7f3068770c0aeb04d9cc30ab06be317fd"
     },
     {
       "path": "images/con-meo.webp",
       "type": "image",
-      "size_bytes": 15820,
-      "sha256": "ffabd41433318ea53af85889550679d11c97a6b258feaf76b05c137415216519"
+      "size_bytes": 16516,
+      "sha256": "cbf31527cf57927fc81bd3229edf1784c55440056eda311b6f9d28e9ea97adda"
     },
     {
       "path": "images/con-nguwa.webp",
       "type": "image",
-      "size_bytes": 22300,
-      "sha256": "daee229d387570d5a79d438cd52d1eb275f03520b1278aab1f2d6053e79e7858"
+      "size_bytes": 22932,
+      "sha256": "fcd3126a5814538a89e08054b7e870f90c020f25fa6d2d15b15a66c14ee2b8f2"
     },
     {
       "path": "images/con-tho.webp",
       "type": "image",
-      "size_bytes": 17536,
-      "sha256": "e11cbb77f503f1403e6c0c3c1f9aef69f3ce1e541f719dae6646938d82a8570f"
+      "size_bytes": 18394,
+      "sha256": "54a0c662b7b29363873381bf8cbbca237c128b043f2946b0aeb2ca566b224cf5"
     },
     {
       "path": "images/con-trau.webp",
       "type": "image",
-      "size_bytes": 22320,
-      "sha256": "43154cf03146425dc5f5b7f6c34ad87b1ca0529eedc09d795a692a5865506bb7"
+      "size_bytes": 23216,
+      "sha256": "f0c3c84df9ade82cbe2c2a4deafce276769ecd64a0d95b69c09cdeafca2013d9"
     },
     {
       "path": "images/con-vit.webp",
       "type": "image",
-      "size_bytes": 17952,
-      "sha256": "fc3d3f51b1c5fb0179f7d76afccfd88100e4f3378d84f31c3917eff29fd350bb"
+      "size_bytes": 18666,
+      "sha256": "c21b8e382f45a879437c4672fc8f67eac067223aebd5d34247a79468164428df"
     },
     {
       "path": "images/con-voi.webp",
       "type": "image",
-      "size_bytes": 16272,
-      "sha256": "24a622b367ac19b24ef9b2fb6f029de4d5fafac55843e6615e06490974c0f466"
+      "size_bytes": 20092,
+      "sha256": "c652d4a2fc065a892a67c217094d285d72fd4a9657d28154a4b67c0c685801dc"
     },
     {
       "path": "lesson.json",

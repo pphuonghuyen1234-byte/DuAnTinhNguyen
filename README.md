@@ -131,4 +131,4 @@ App lưu tên gọi ở lớp (do giáo viên nhập khi phụ huynh đã đồn
 
 Hình gốc đã cắt nền nằm trong `assets/illustrations/`, chia theo chủ đề. Hình dùng trên web là bản WebP đã thu nhỏ: hình bài học nằm trong từng gói bài, hình con vật đại diện, môn học và trang đầu nằm trong `public/assets/illustrations/`.
 
-Bài có `"kind": "game"` là trò chơi, `game` nhận `bong`, `tron`, `cho`, `xe`; mỗi lượt lấy ngẫu nhiên `rounds` câu.
+Bài có `"kind": "game"` là trò chơi, `game` nhận `bong`, `tron`, `cho`, `the`; mỗi lượt lấy ngẫu nhiên `rounds` câu.

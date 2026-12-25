@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "bundle_id": "VK-LQ-01",
-  "bundle_version": "1.0.0",
+  "bundle_version": "1.1.0",
   "created_at": "2026-12-25",
   "title": "Loại quả",
   "subject": "Vui khám phá",
@@ -132,62 +132,62 @@
     {
       "path": "images/qua-cam.webp",
       "type": "image",
-      "size_bytes": 13052,
-      "sha256": "9500c736fff8bbfa08b29a75f910defc6088653fd581568c091d2d09d338a13d"
+      "size_bytes": 13784,
+      "sha256": "7749672bcc6e8b6d1f88bd27eb758269723495c3d6e3687c5d62d254e9f2a9e7"
     },
     {
       "path": "images/qua-chuoi.webp",
       "type": "image",
-      "size_bytes": 17736,
-      "sha256": "ba36ac3271103310bce95fa3ed450eaefff38e22a079f8818058abe117123d48"
+      "size_bytes": 18112,
+      "sha256": "3a11f91c963165733b3957eb3f0d93212009ba788ecd7de68ed6be9267b2d398"
     },
     {
       "path": "images/qua-dau-tay.webp",
       "type": "image",
-      "size_bytes": 15164,
-      "sha256": "15bee4cc878dc7866c124ff73b2c9ceeab9b6e915aeb5967ff7623326e69926c"
+      "size_bytes": 15722,
+      "sha256": "3d328e96c2ae2272c8fa70103e843448d2e9bb653e9b301319604bd4a16ff574"
     },
     {
       "path": "images/qua-ddao.webp",
       "type": "image",
-      "size_bytes": 13506,
-      "sha256": "03745784ef3537570784115534209056bf01ee39a5431cad249132d29c4382cb"
+      "size_bytes": 14098,
+      "sha256": "09f8e41662e013e8be12b9ed4def12150c8e85aeeacc17929013a4ac56f76321"
     },
     {
       "path": "images/qua-duwa-hau.webp",
       "type": "image",
-      "size_bytes": 15626,
-      "sha256": "00a4501c369c2990503c7fef569d5e261192ef1da0a3f8df7ede33f8cc0ae033"
+      "size_bytes": 16396,
+      "sha256": "079c03948163512f0b2da55e8e90b62e76ee98d188dfcf16b9fedc4ceac8cd8c"
     },
     {
       "path": "images/qua-duwa.webp",
       "type": "image",
-      "size_bytes": 17752,
-      "sha256": "984ab9f103babf313a52e30111008fd295fc8b4dd84aa20543c86cd3ea2656c1"
+      "size_bytes": 18256,
+      "sha256": "5c0d31fb8e53ceec5a0cc869dc5c57a46939ab42ddb23ec7577c086c4994eedb"
     },
     {
       "path": "images/qua-nho.webp",
       "type": "image",
-      "size_bytes": 17290,
-      "sha256": "5c5e0658fc47e7bc70459e6f232285b60897517796d37c4e37b452e26b8b0700"
+      "size_bytes": 18080,
+      "sha256": "fca961d2e6f8010c8aec58c62d45b11c71e102ef9d771ed2142eae781fd49dca"
     },
     {
       "path": "images/qua-tao.webp",
       "type": "image",
-      "size_bytes": 5616,
-      "sha256": "43cf23408bcc1797956cebeb1dec593b24c954fa8ccdb248137a4fc614644f81"
+      "size_bytes": 5422,
+      "sha256": "064c9386018ac9fdae653062146dee4eefa8e0d6aed975a2c6b1e21eaea342ff"
     },
     {
       "path": "images/qua-thom.webp",
       "type": "image",
-      "size_bytes": 19766,
-      "sha256": "ec9b1a3d3aa3beb1b683ec72ee8d0ee5a667ace5846d20bc91957fd8a03036cc"
+      "size_bytes": 20310,
+      "sha256": "a7412eae7c237d116c283ad6c85bf571dd4e92797504bf5f1c6c2ca31b1922f4"
     },
     {
       "path": "images/qua-xoai.webp",
       "type": "image",
-      "size_bytes": 14602,
-      "sha256": "56d530234d5e0d03f64bb9592546e4118f4a4a717e67ec596f9226b6f489be81"
+      "size_bytes": 15174,
+      "sha256": "42f015992dd460a939e717227c6432514727eb1d1fdbeda1eca61050426c46e8"
     },
     {
       "path": "lesson.json",

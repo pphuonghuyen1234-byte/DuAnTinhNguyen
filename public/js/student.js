@@ -316,6 +316,7 @@ export async function quiz(main, alive) {
     const fb = $('#fb'), lastOne = nextQ() < 0, w = await rewards(), up = w.total > total, run = up ? RUN : w.streak(L.bundle_id), text = play ? '' : q.explain_right;
     total = w.total; paintStars(w);
     if (!alive()) return;
+    fb.className = '';
     fb.innerHTML = `<div class="fb ok"><span class="cheer">${animalOf(state.student).svg}</span><p><b>Đúng rồi, bé giỏi quá!</b>${text ? ` ${esc(text)}` : ''}<span class="run" role="img" aria-label="${run} câu đúng liền">${Array.from({ length: RUN }, (_, k) => `<i class="${k < run ? 'on' : ''}"></i>`).join('')}${up ? '<em>+1 điểm</em>' : ''}</span></p><button class="btn round dark" id="go" aria-label="${lastOne ? 'Hoàn thành' : 'Câu tiếp theo'}">${ICON.next}</button></div>`;
     const here = $('#go');
     fireworks(up ? 2 : 1, audio.bang);
@@ -331,6 +332,7 @@ export async function quiz(main, alive) {
   const K = play && { ...kit(), answer: record, right: cheer,
     wrong: async (q, id) => {             // đọc tên hình vừa chạm, rồi nhắc lại câu hỏi
       const fb = $('#fb'), v = L.vocabulary.find((x) => x.id === id);
+      fb.className = 'in';                // gợi ý nằm dưới cảnh, không che hình
       fb.innerHTML = `<div class="fb"><p>${esc(q.explain_wrong[id])}</p></div>`;
       const box = fb.firstElementChild, on = () => alive() && box.isConnected;
       await say({ path: v.audio, text: v.word, rate: 1 });

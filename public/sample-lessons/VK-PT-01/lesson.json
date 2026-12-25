@@ -4,9 +4,9 @@
   "subject_id": "vui-kham-pha",
   "subject": "Vui khám phá",
   "kind": "game",
-  "game": "xe",
-  "play": "Xe chạy qua",
-  "guide": "Chạm vào xe để nghe",
+  "game": "the",
+  "play": "Tìm phương tiện",
+  "guide": "Chạm vào hình để nghe",
   "rounds": 6,
   "title": "Phương tiện",
   "order": 4,
@@ -22,80 +22,80 @@
       "word": "xe đạp",
       "meaning": "xe đạp",
       "image": "images/xe-ddap.webp",
-      "lane": "duong",
-      "audio": "audio/xe-ddap.mp3"
+      "audio": "audio/xe-ddap.mp3",
+      "bg": "#f7ddda"
     },
     {
       "id": "xe-may",
       "word": "xe máy",
       "meaning": "xe máy",
       "image": "images/xe-may.webp",
-      "lane": "duong",
-      "audio": "audio/xe-may.mp3"
+      "audio": "audio/xe-may.mp3",
+      "bg": "#fbeecb"
     },
     {
       "id": "o-to",
       "word": "ô tô",
       "meaning": "ô tô",
       "image": "images/o-to.webp",
-      "lane": "duong",
-      "audio": "audio/o-to.mp3"
+      "audio": "audio/o-to.mp3",
+      "bg": "#e9e3f1"
     },
     {
       "id": "xe-buyt",
       "word": "xe buýt",
       "meaning": "xe buýt",
       "image": "images/xe-buyt.webp",
-      "lane": "duong",
-      "audio": "audio/xe-buyt.mp3"
+      "audio": "audio/xe-buyt.mp3",
+      "bg": "#faefcf"
     },
     {
       "id": "xe-tai",
       "word": "xe tải",
       "meaning": "xe tải",
       "image": "images/xe-tai.webp",
-      "lane": "duong",
-      "audio": "audio/xe-tai.mp3"
+      "audio": "audio/xe-tai.mp3",
+      "bg": "#deecd6"
     },
     {
       "id": "tau-hoa",
       "word": "tàu hỏa",
       "meaning": "tàu hỏa",
       "image": "images/tau-hoa.webp",
-      "lane": "ray",
-      "audio": "audio/tau-hoa.mp3"
+      "audio": "audio/tau-hoa.mp3",
+      "bg": "#dbe8e9"
     },
     {
       "id": "may-bay",
       "word": "máy bay",
       "meaning": "máy bay",
       "image": "images/may-bay.webp",
-      "lane": "troi",
-      "audio": "audio/may-bay.mp3"
+      "audio": "audio/may-bay.mp3",
+      "bg": "#d7ebf6"
     },
     {
       "id": "truwc-thawng",
       "word": "trực thăng",
       "meaning": "trực thăng",
       "image": "images/truwc-thawng.webp",
-      "lane": "troi",
-      "audio": "audio/truwc-thawng.mp3"
+      "audio": "audio/truwc-thawng.mp3",
+      "bg": "#dbeaf0"
     },
     {
       "id": "thuyen-buom",
       "word": "thuyền buồm",
       "meaning": "thuyền buồm",
       "image": "images/thuyen-buom.webp",
-      "lane": "nuoc",
-      "audio": "audio/thuyen-buom.mp3"
+      "audio": "audio/thuyen-buom.mp3",
+      "bg": "#ddedf6"
     },
     {
       "id": "tau-thuy",
       "word": "tàu thủy",
       "meaning": "tàu thủy",
       "image": "images/tau-thuy.webp",
-      "lane": "nuoc",
-      "audio": "audio/tau-thuy.mp3"
+      "audio": "audio/tau-thuy.mp3",
+      "bg": "#dcedf7"
     }
   ],
   "questions": [
