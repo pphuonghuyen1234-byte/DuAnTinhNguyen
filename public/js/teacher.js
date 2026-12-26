@@ -8,7 +8,7 @@ import { forget } from './audio.js';
 import { state, loadLessons, byOrder, setSyncing, fetchSample, sampleIds, seedSamples, render } from './app.js';
 import { allSubjects, subjectOf } from './subjects.js';
 import { playAll } from './student.js';
-import { paneOverview, paneStudents } from './monitor.js';
+import { paneOverview, paneStudents, paneCards } from './monitor.js';
 import { nameOf, roster, removeStudent, mergeRoster } from './roster.js';
 
 let unlocked = false, tab = 'tong-quan', since = 0, hub = null, hubCode = '', picked = '';
@@ -32,10 +32,11 @@ export async function needTeacher(main, alive, then) {
 }
 export async function teacher(main, alive) {
   if (!(await needTeacher(main, alive, render))) return;
+  if (state.openTab) { tab = state.openTab; state.openTab = ''; }
   main.innerHTML = `<section class="teacher"><div class="row between"><h1>Cổng giáo viên</h1><div class="tabs" role="group" aria-label="Mục">
-    ${[['tong-quan', 'Tổng quan'], ['hoc-sinh', 'Học sinh'], ['bao-cao', 'Từng bài'], ['nap', 'Nạp bài'], ['du-lieu', 'Dữ liệu']].map(([k, t]) => `<button class="tab" data-t="${k}" aria-pressed="${k === tab}">${t}</button>`).join('')}</div></div><div id="pane"></div></section>`;
+    ${[['tong-quan', 'Tổng quan'], ['hoc-sinh', 'Học sinh'], ['kho-the', 'Kho thẻ'], ['bao-cao', 'Từng bài'], ['nap', 'Nạp bài'], ['du-lieu', 'Dữ liệu']].map(([k, t]) => `<button class="tab" data-t="${k}" aria-pressed="${k === tab}">${t}</button>`).join('')}</div></div><div id="pane"></div></section>`;
   $$('.tab', main).forEach((b) => { b.onclick = () => { tab = b.dataset.t; teacher(main, alive); }; });
-  await ({ 'tong-quan': paneOverview, 'hoc-sinh': (e, a) => paneStudents(e, a, true), nap: paneLoad, 'bao-cao': paneReport, 'du-lieu': paneData })[tab]($('#pane'), alive);
+  await ({ 'tong-quan': paneOverview, 'hoc-sinh': (e, a) => paneStudents(e, a, true), 'kho-the': paneCards, nap: paneLoad, 'bao-cao': paneReport, 'du-lieu': paneData })[tab]($('#pane'), alive);
 }
 
 /* ---------- Nạp học liệu ---------- */

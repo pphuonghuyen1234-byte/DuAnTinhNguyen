@@ -85,6 +85,20 @@ function pickAnimal(s) {
     d.showModal();
   });
 }
+
+/* ---------- Kho thẻ: cả bộ con vật, đưa danh sách lên thì web tự chia ---------- */
+export async function paneCards(el, alive) {
+  const d = await load();
+  if (!alive()) return;
+  const kids = guest || !d.c ? [] : inClass(d.c.id), of = (i) => kids.filter((s) => s.avatar === i).map((s) => s.name);
+  const used = new Set(kids.map((s) => s.avatar)).size, all = ANIMALS.map((a, i) => ({ ...a, i })).filter((a) => a.gop === undefined);
+  el.innerHTML = `${roster().classes.length ? picker(d) : '<div class="row between tools"><span></span><a class="btn primary" id="add" href="#/them-ten">Đưa danh sách lớp</a></div>'}
+    <div class="card"><h2>Kho thẻ con vật</h2><p>${kids.length ? `${esc(d.c.name)} có ${kids.length} em, đã chia ${used} con vật. Còn ${DUNG.filter((i) => !of(i).length).length} con chưa dùng.` : 'Thầy cô đưa danh sách lớp lên, web tự chia cho mỗi em một thẻ. Trong một lớp không có hai em trùng con vật.'}</p></div>
+    ${MUC.map((m, k) => `<h2 class="grp">${m}</h2><div class="kids tcs">${all.filter((a) => a.muc === k).map((a) => { const n = of(a.i); return `<div class="kidcard tc${n.length ? ' on' : ''}${a.kho && !n.length ? ' off' : ''}"><span class="o" data-css="background:${a.bg}">${a.svg}</span><b>${esc(n.join(', ') || a.name)}</b><small>${n.length ? esc(a.name) : a.kho ? 'Không tự chia' : 'Chưa dùng'}</small></div>`; }).join('')}</div>`).join('')}
+    <p class="hint">Thẻ ghi "Không tự chia" là con vật có tên dễ bị bạn đem ra trêu, chỉ lưu trong kho.</p>`;
+  paint(el);
+  if ($('#cls')) bindPicker(() => paneCards(el, alive)); else $('#add').onclick = () => { state.fromTeacher = true; };
+}
 let open = '';
 const bindRows = (el, alive) => { paint(el); $$('.srow,.tc', el).forEach((b) => { b.onclick = () => { open = b.dataset.s; paneStudents(el, alive); scrollTo(0, 0); }; }); };
 export async function paneStudents(el, alive, fresh) {

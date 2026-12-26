@@ -114,7 +114,8 @@ export async function addNames(main, alive) {
       let add = 0, had = 0, first;
       for (const x of box) { const k = await addClass(x.cls), r = await addStudents(x.names, k.id); first ||= k; add += r.added.length; had += r.dup.length; }
       await setClass(first.id);
-      toast(`Đã thêm ${add} em vào ${box.length} lớp.${had ? ` ${had} em đã có sẵn nên giữ nguyên.` : ''}`);
+      if (state.fromTeacher) state.openTab = 'hoc-sinh';   // cô thấy ngay thẻ vừa chia
+      toast(`Đã chia thẻ con vật cho ${add} em, ${box.length} lớp.${had ? ` ${had} em đã có sẵn nên giữ nguyên.` : ''}`);
       go(back);
     };
     scrollTo(0, 0);

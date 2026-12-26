@@ -218,6 +218,7 @@ dialog{border:0;border-radius:22px;padding:26px;max-width:460px;width:calc(100% 
 @media(max-width:600px){.kids.tcs{grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}.tcs .kidcard{padding:5px 5px 9px;border-radius:20px}.tcs .o{border-radius:15px}.tc b{font-size:17px}.tc small{font-size:13px}}
 .les b{text-wrap:balance}@media(max-width:380px){.kid .bar .kidname{font-size:19px}}
 .les .more{display:block;font-size:19px;font-weight:600;color:var(--mute);margin-top:2px}
+.tc.on{border-color:var(--leaf)}.tc.off{opacity:.55}div.tc{cursor:default}.teacher .grp{margin:22px 0 0;font-size:22px}
 /* Thẻ con vật có tên, và ba cảnh tìm con vật */
 .gkeys.named .gkey{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;aspect-ratio:auto;padding:10px 6px 9px}
 .gkeys.named .gkey img{height:104px}.gkey b{font-size:20px;line-height:1.2;color:var(--moss)}.gkey.cur:not(.tinted) b{color:#fff}

@@ -2,7 +2,7 @@
 import { $, $$, esc, uid, toast } from './util.js';
 import * as db from './db.js';
 import * as audio from './audio.js';
-import { ANIMALS, DUNG, MUC } from './animals.js';
+import { ANIMALS, GUEST } from './animals.js';
 import { animalOf, roster } from './roster.js';
 import { state, go, paintBar, keepAwake, dots } from './app.js';
 import { topline, hello, names } from './door.js';
@@ -62,7 +62,7 @@ export async function leaveStudent(goHome = true) {
   ses = null; state.student = null; state.lesson = null; state.subject = null;
   clearFireworks(); $('#stars').hidden = true;
   quietPush();
-  if (goHome) go('#/'); else paintBar();
+  if (goHome) go(roster().students.length ? '#/' : '#/thu'); else paintBar();
 }
 
 /** Bấm nhầm bài thì quay lại chọn, phần đã học vẫn được lưu. */
@@ -94,15 +94,14 @@ const praise = () => audio.playApp('audio/khen1.mp3');
 
 /* ---------- 1. Học thử bằng thẻ hình, không cần tên ---------- */
 let group = 0;
-export async function guest(main, alive, quiet, atHome = !roster().students.length) {
+export async function guest(main, alive, quiet) {
   if (quiet && !$('.note', main)) return;   // trang thẻ không phụ thuộc bài học, khỏi vẽ lại
   if (state.student) await leaveStudent(false);
   if (!alive()) return;
-  main.innerHTML = `<section class="home">${atHome ? hello('Em là bạn nào?') : topline('#/')}
+  main.innerHTML = `<section class="home">${topline('#/')}
     <h1>Em chọn thẻ của mình</h1><p class="lead">Lần sau em vẫn chọn đúng thẻ này nhé!</p>
-    ${MUC.map((m, k) => `<h2 class="grp">${m}</h2><div class="animals">${DUNG.filter((i) => ANIMALS[i].muc === k).map((i) => `<button class="animal" data-code="${codeOf(i)}" data-i="${i}"><span class="pic">${ANIMALS[i].svg}</span><b>${esc(ANIMALS[i].name)}</b></button>`).join('')}</div>`).join('')}
+    <div class="animals">${GUEST.map((a, i) => `<button class="animal" data-code="${codeOf(i)}" data-i="${i}"><span class="pic">${a.svg}</span><b>${esc(a.name)}</b></button>`).join('')}</div>
     ${state.lessons.length ? '' : state.loading ? '<p class="note">Đang tải bài học…</p>' : '<p class="note bad">Máy chưa có bài học. Nhờ thầy cô mở Cổng giáo viên để nạp bài.</p>'}
-    ${atHome ? '<nav class="foot"><a href="#/gioi-thieu">Về Bản Sáng</a></nav>' : ''}
   </section>`;
   $$('.animal', main).forEach((b) => {
     $('.pic', b).style.background = ANIMALS[b.dataset.i].bg;
@@ -116,7 +115,15 @@ export async function guest(main, alive, quiet, atHome = !roster().students.leng
 }
 
 /* ---------- Trang đầu: lời chào và thẻ tên, bấm tên mình rồi mới vào học ---------- */
-export const front = (main, alive, quiet) => (roster().students.length ? names(main, alive) : guest(main, alive, quiet, true));
+export const front = (main, alive, quiet) => (roster().students.length ? names(main, alive) : waiting(main, alive));
+/** Chưa có danh sách lớp: thẻ con vật nằm ở kho của thầy cô, đưa danh sách lên mới chia cho từng em. */
+async function waiting(main, alive) {
+  if (state.student) await leaveStudent(false);
+  if (!alive()) return;
+  main.innerHTML = `<section class="home">${hello('Em đợi thầy cô phát thẻ nhé!')}
+    <h1>Chưa có thẻ tên</h1><p class="lead">Thầy cô đưa danh sách lớp lên, thẻ con vật có tên từng em sẽ hiện ở đây.</p>
+    <div class="stack"><a class="btn primary big" href="#/thu">Học thử</a></div><nav class="foot"><a href="#/gioi-thieu">Về Bản Sáng</a></nav></section>`;
+}
 
 /* ---------- 2. Chọn môn, chọn bài ---------- */
 const star = '<i class="star" aria-label="Đã học">★</i>';
